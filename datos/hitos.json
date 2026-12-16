@@ -1,0 +1,201 @@
+{
+ "meta": {
+  "esquema": [
+   "id",
+   "fecha",
+   "titulo",
+   "descripcion",
+   "eje_principal",
+   "vertical",
+   "territorio_id",
+   "fuente",
+   "url",
+   "nivel_fuente",
+   "estado"
+  ],
+  "nota": "Solo hitos con fuente verificable. Lotes 2026-11-12 y ICC 2026 (18-nov) fusionados. retos_relacionados = interpretación. Lote Pulso CTI (19-nov) fusionado. 2026-12-03: hito consolidado de MinCiencias (regalías, talento regional y Misión de Sabios); retos_relacionados vacío hasta que Vanessa defina el vínculo.",
+  "actualizado": "2026-12-03"
+ },
+ "hitos": [
+  {
+   "id": "hito-2026-11-12-icc-2026",
+   "fecha": "2026-11-12",
+   "titulo": "Sale el Índice de Competitividad de Ciudades (ICC) 2026: Medellín, segunda entre 44 ciudades",
+   "descripcion": "Nueva edición con 44 unidades, 76 indicadores y medición individual de Medellín, Bello, Itagüí, Envigado y Rionegro. Medellín obtiene 6,91 sobre 10. No es comparable con el ICC 2025.",
+   "eje_principal": "innovación",
+   "vertical": null,
+   "territorio_id": "mde-ciudad",
+   "fuente": "Colombia Compite (antes Consejo Privado de Competitividad) y Universidad del Rosario (SCORE)",
+   "url": "https://compite.com.co/indice-de-competitividad-de-ciudades/",
+   "nivel_fuente": "A",
+   "respaldo_oficial": true,
+   "fecha_nota": "Fecha de presentación (12-nov-2026, Valledupar) tomada de Forbes Colombia (Nivel B, 12-nov-2026); la página oficial no muestra fecha. Vanessa Calle recordaba el 6-nov: por confirmar con el comunicado de prensa.",
+   "retos_relacionados": [
+    "r-corredor",
+    "r-conocimiento",
+    "r-medicion"
+   ],
+   "estado": "aprobado",
+   "fecha_verificacion": "2026-11-18"
+  },
+  {
+   "id": "hito-2026-11-11-palomma-ronda",
+   "fecha": "2026-11-11",
+   "titulo": "Palomma (fintech de Medellín) anuncia ronda de US$14 M",
+   "descripcion": "Ronda entre pre-Serie A y Serie A para nuevos productos financieros y expansión internacional.",
+   "eje_principal": "emprendimiento",
+   "vertical": "fintech",
+   "territorio_id": "mde-ciudad",
+   "fuente": "Ruta N",
+   "url": "https://rutanmedellin.org/noticias/fintech-de-medell%C3%ADn-levanta-us14-millones-para-llevar-la-ia-y-los-servicios-financieros-al-sector-inmobiliario",
+   "nivel_fuente": "A",
+   "respaldo_oficial": true,
+   "noticia_id": "noticia-2026-11-11-palomma-ronda-14m",
+   "retos_relacionados": [
+    "r-capital",
+    "r-ia",
+    "r-global"
+   ],
+   "estado": "aprobado",
+   "fecha_verificacion": "2026-11-12"
+  },
+  {
+   "id": "hito-2026-11-10-horasis-medellin",
+   "fecha": "2026-11-10",
+   "fecha_fin": "2026-11-12",
+   "titulo": "Medellín, sede del Horasis Global Summit 2026 (primera vez en Colombia)",
+   "descripcion": "Cumbre internacional con la Universidad de Medellín como sede académica.",
+   "eje_principal": "innovación",
+   "vertical": null,
+   "territorio_id": "mde-ciudad",
+   "fuente": "Valora Analitik",
+   "url": "https://www.valoraanalitik.com/medellin-recibe-el-horasis-global-summit-2026-agenda-academica-y-detalles-del-encuentro-internacional/",
+   "nivel_fuente": "B",
+   "respaldo_oficial": false,
+   "noticia_id": "noticia-2026-11-11-horasis-global-summit-medellin",
+   "retos_relacionados": [
+    "r-global"
+   ],
+   "estado": "aprobado",
+   "fecha_verificacion": "2026-11-12"
+  },
+  {
+   "id": "hito-2026-11-18-ranking-oficial-innovacion",
+   "fecha": "2026-11-18",
+   "titulo": "Ruta N publica el primer Ranking Oficial de Innovación del Distrito (59 organizaciones)",
+   "descripcion": "Pulso CTI 2025 mide inversión, talento e innovación en ocho segmentos y destaca hasta cinco organizaciones por lectura, sin podio.",
+   "eje_principal": "innovación",
+   "vertical": null,
+   "territorio_id": "mde-ciudad",
+   "fuente": "Ruta N",
+   "url": "https://rutanmedellin.org/centro-pensamiento/rankings",
+   "nivel_fuente": "A",
+   "respaldo_oficial": true,
+   "noticia_id": "noticia-2026-11-18-ranking-oficial-innovacion-distrito",
+   "retos_relacionados": [
+    "r-medicion",
+    "r-conocimiento"
+   ],
+   "estado": "aprobado",
+   "fecha_verificacion": "2026-11-19"
+  },
+  {
+   "id": "hito-2026-11-04-iasp-generacion-tech",
+   "fecha": "2026-11-04",
+   "titulo": "Generación Tech, de Ruta N, gana el primer lugar en los premios IASP Inspiring Solutions",
+   "descripcion": "Reconocimiento internacional de la Asociación Internacional de Parques Científicos y Áreas de Innovación.",
+   "eje_principal": "ciencia",
+   "vertical": "edtech",
+   "territorio_id": "mde-ciudad",
+   "fuente": "Ruta N",
+   "url": "https://rutanmedellin.org/noticias/medell%C3%ADn-fue-reconocida-con-premio-internacional-en-francia-por-su-programa-generaci%C3%B3n-tech-de-ruta-n",
+   "nivel_fuente": "A",
+   "respaldo_oficial": true,
+   "noticia_id": "noticia-2026-11-04-iasp-generacion-tech",
+   "retos_relacionados": [
+    "r-talento",
+    "r-global"
+   ],
+   "estado": "aprobado",
+   "fecha_verificacion": "2026-11-19"
+  },
+  {
+   "id": "hito-2026-11-26-ide-2026",
+   "fecha": "2026-11-26",
+   "titulo": "Se publica el IDE 2026 de Prodem y GEN: Colombia, puesto 44 de 52 países",
+   "descripcion": "Nueva edición del índice de condiciones para el emprendimiento dinámico, con foco en inteligencia artificial. Entre los 12 países latinoamericanos del índice, Colombia queda séptima (cálculo propio).",
+   "eje_principal": "emprendimiento",
+   "vertical": "inteligencia artificial",
+   "territorio_id": "colombia",
+   "fuente": "Prodem (UNGS)",
+   "url": "https://prodem.ungs.edu.ar/publicaciones_prodem/ide-2026/",
+   "nivel_fuente": "A",
+   "respaldo_oficial": true,
+   "noticia_id": "noticia-2026-11-26-ide-2026-prodem-gen",
+   "retos_relacionados": [
+    "r-ia",
+    "r-capital"
+   ],
+   "estado": "aprobado",
+   "fecha_verificacion": "2026-11-27"
+  },
+  {
+   "id": "hito-2026-11-25-innpacta-2026",
+   "fecha": "2026-11-25",
+   "titulo": "Se entrega el Premio de Innovación INNpacta 2026: Comfama (Antioquia) gana en innovación abierta, gran empresa",
+   "descripcion": "Connect premia a las empresas, universidades e inventores más innovadores de Colombia en su segunda edición, con 448 postulaciones de 327 organizaciones.",
+   "eje_principal": "innovación",
+   "vertical": null,
+   "territorio_id": "colombia",
+   "fuente": "Portafolio (organiza Connect)",
+   "url": "https://www.portafolio.co/negocios/empresas/cotecmar-alpina-postobon-y-tincadia-entre-los-ganadores-del-premio-innovacion-que-innpacta-507063",
+   "nivel_fuente": "B",
+   "respaldo_oficial": false,
+   "noticia_id": "noticia-2026-11-25-innpacta-2026",
+   "retos_relacionados": [
+    "r-innovacion-abierta",
+    "r-conocimiento"
+   ],
+   "estado": "aprobado",
+   "fecha_verificacion": "2026-12-01"
+  },
+  {
+   "id": "hito-2026-12-02-minciencias-cauce-2026",
+   "fecha": "2026-12-02",
+   "fecha_fin": "2026-12-04",
+   "titulo": "Cumbre CAUCE 2026: MinCiencias presenta su Direccionamiento Estratégico 2026-2030",
+   "descripcion": "Evento del 2 al 4 de diciembre en Villamaría, Caldas. La ministra presentará la hoja de ruta del sector con cuatro principios: Convocar, Conectar, Habilitar y Medir. Las notas de MinCiencias del 2 y 3 de diciembre (regalías, talento regional y Misión de Sabios) hacen referencia a ese direccionamiento; el documento completo aún no está publicado.",
+   "eje_principal": "ciencia",
+   "vertical": null,
+   "territorio_id": "colombia",
+   "fuente": "MinCiencias",
+   "url": "https://minciencias.gov.co/sala_de_prensa/colombia-nueva-ruta-ciencia-cumbre-cauce-2026",
+   "nivel_fuente": "A",
+   "respaldo_oficial": true,
+   "noticia_id": "noticia-2026-12-01-minciencias-cumbre-cauce-2026",
+   "retos_relacionados": [
+    "r-conocimiento",
+    "r-global"
+   ],
+   "estado": "aprobado",
+   "fecha_verificacion": "2026-12-02"
+  },
+  {
+   "id": "hito-2026-12-02-minciencias-regalias-talento-sabios",
+   "fecha": "2026-12-02",
+   "titulo": "MinCiencias propone $20 de cada $100 de regalías para transferencia tecnológica, expone la fuga de talento regional y retoma la Misión de Sabios",
+   "descripcion": "Hoy solo el 3,3 % de las regalías analizadas llega a transferencia tecnológica. El Ministerio también muestra que 24 de 33 departamentos pierden talento científico y propone la meta de 0,7 % del PIB en I+D en 2030.",
+   "eje_principal": "ciencia",
+   "vertical": null,
+   "territorio_id": "colombia",
+   "fuente": "Ministerio de Ciencia, Tecnología e Innovación (MinCiencias)",
+   "url": "https://minciencias.gov.co/sala_de_prensa/minciencias-regalias-transferencia-tecnologica",
+   "nivel_fuente": "A",
+   "respaldo_oficial": true,
+   "noticia_id": "noticia-2026-12-02-minciencias-regalias-talento-sabios",
+   "retos_relacionados": [],
+   "estado": "aprobado",
+   "fecha_verificacion": "2026-12-03"
+  }
+ ]
+}

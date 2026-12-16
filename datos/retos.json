@@ -1,0 +1,2474 @@
+{
+ "meta": {
+  "actualizado": "2026-12-14",
+  "nota": "Retos, oportunidades y necesidades: interpretación de NODO Medellín a partir del cruce de informes. No son datos oficiales. Cada reto referencia hallazgos con ubicación en el informe.",
+  "tipologias": {
+   "universidades": "Universidades e instituciones de educación superior",
+   "empresas": "Empresas (ancla y medianas)",
+   "startups": "Startups y emprendedores",
+   "gobierno_local": "Gobierno local y regional",
+   "gobierno_nacional": "Gobierno nacional",
+   "cajas": "Cajas de compensación",
+   "gremios": "Cámaras y agremiaciones",
+   "centros": "Centros de investigación y desarrollo",
+   "financiadores": "Financiadores (inversionistas, banca, fondos)",
+   "apoyo": "Organizaciones de apoyo (incubadoras, aceleradoras)"
+  },
+  "enfoques": {
+   "ecosistema": "Ecosistema de emprendimiento e innovación",
+   "competitividad": "Competitividad y economía",
+   "ciudad": "Ciudad inteligente y sostenible",
+   "talento": "Talento y futuro del trabajo",
+   "agendas": "Planes y agendas de desarrollo"
+  },
+  "marcos": {
+   "agenda-antioquia-2040": "Agenda Antioquia 2040",
+   "plan-decenal-cti-2033": "Plan Decenal de CTI de Medellín 2024-2033",
+   "onu-agenda-2030": "Agenda 2030 (ONU)"
+  }
+ },
+ "retos": [
+  {
+   "id": "r-capital",
+   "titulo": "De un ecosistema con comunidad a uno con capital para escalar",
+   "tipo": "reto",
+   "eje_principal": "emprendimiento",
+   "vertical": null,
+   "horizonte": "Corto a mediano plazo (1-3 años)",
+   "pregunta": "¿Cómo logra Medellín que sus startups encuentren capital en etapas tempranas y de crecimiento sin depender de la capital del país?",
+   "implicacion": "Medellín tiene redes, programas y fondos de capital emprendedor, pero concentra más startups (30 %) que capital (18 %). Varios informes coinciden en que el financiamiento es el eslabón más débil: sin capital para crecer, el talento y los programas no se convierten en empresas grandes.",
+   "hallazgos": [
+    "h-isem-2",
+    "h-isem-4",
+    "h-isem-7",
+    "h-isem-8",
+    "h-gei-2",
+    "h-gei-3",
+    "h-gei-5",
+    "h-ctr-1",
+    "h-ctr-2",
+    "h-ctr-3",
+    "h-ctr-4",
+    "h-ctr-5",
+    "h-inc-4",
+    "h-lav-1",
+    "h-gu-3",
+    "h-gu-5",
+    "h-oecd-2",
+    "h-oecd-3",
+    "h-pm-10",
+    "h-pd-3",
+    "h-pd-4",
+    "h-onu-4",
+    "h-onu-5",
+    "h-icc26-3",
+    "h-ide-2",
+    "h-ide-5",
+    "h-lav26-1",
+    "h-lav26-2",
+    "h-lav26-4",
+    "h-mapa-3"
+   ],
+   "actores": [
+    {
+     "tipologia": "financiadores",
+     "nombre": "Financiadores (inversionistas, banca, fondos)",
+     "rol": "Crear vehículos de preseed y semilla, y coinversión con capital público y corporativo"
+    },
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Comprar, aliarse o invertir en startups locales (M&A y capital corporativo)"
+    },
+    {
+     "tipologia": "gobierno_nacional",
+     "nombre": "Gobierno nacional",
+     "rol": "Fondo de coinversión y reforma de la regulación financiera"
+    },
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Compras públicas y garantías que reduzcan el riesgo de la primera ronda"
+    },
+    {
+     "tipologia": "apoyo",
+     "nombre": "Organizaciones de apoyo (incubadoras, aceleradoras)",
+     "rol": "Preparar a las startups para inversión y conectar con fondos"
+    },
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Alimentar el flujo de spin-offs invertibles"
+    }
+   ],
+   "ideas_proyecto": [
+    "Fondo regional de preseed y semilla con coinversión público-privada",
+    "Mesa de M&A entre empresas ancla y startups de la ciudad",
+    "Línea de venture debt con la banca regional para startups con ingresos"
+   ],
+   "senales_alerta": [
+    "La brecha entre participación en startups y en capital no se cierra el próximo año",
+    "Aparecen rondas de etapa tardía lideradas desde otras ciudades"
+   ],
+   "preguntas_decidir": [
+    "¿Qué tipo de capital falta primero: preseed, semilla o etapas avanzadas?",
+    "¿Quién puede liderar la coinversión: lo público, las empresas ancla o los fondos?"
+   ],
+   "informes_ids": [
+    "ctr-2026",
+    "geial-regional-2026",
+    "guesss-2025",
+    "icc-2026",
+    "ide-2026",
+    "inc-2026",
+    "isem-2025",
+    "lavca-2025",
+    "lavca-2026",
+    "mapa-emprendimiento-2026",
+    "ocde-2026",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033",
+    "pmdi-2035"
+   ],
+   "n_informes": 11,
+   "alineado_marcos": [
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033"
+   ],
+   "alineado_agenda_2040": false,
+   "evidencia": "alta",
+   "enfoques": [
+    "ecosistema",
+    "competitividad",
+    "ciudad",
+    "agendas"
+   ],
+   "n_enfoques": 4,
+   "ods": [
+    {
+     "meta": "8.3",
+     "ods": "ODS 8",
+     "texto": "Políticas que apoyen el emprendimiento, la innovación y la formalización de las mipymes, con acceso a servicios financieros"
+    },
+    {
+     "meta": "9.3",
+     "ods": "ODS 9",
+     "texto": "Más acceso de las pequeñas empresas a servicios financieros y a cadenas de valor"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "ocde-2026",
+     "informe": "OCDE Perspectivas Económicas 2026 (Colombia)",
+     "enfoque": "competitividad",
+     "lectura": "Desde la macroeconomía: la OCDE prevé una tasa de política cercana a 12,75 % y una inversión débil por costos de financiamiento. En ese entorno el capital para startups se encarece y se vuelve más selectivo: pesan más los instrumentos que reducen el riesgo de la primera ronda."
+    },
+    {
+     "informe_id": "guesss-2025",
+     "informe": "GUESSS Colombia 2025-2026",
+     "enfoque": "ecosistema",
+     "lectura": "Desde el estudiante: solo el 9,3 % de los nacientes ha buscado financiamiento externo y quienes ya operan temen sobre todo quedarse sin dinero. La brecha de capital empieza antes de la primera ronda."
+    },
+    {
+     "informe_id": "pmdi-2035",
+     "informe": "Plan Maestro de Distrito Inteligente (PMDI) 2026-2035",
+     "enfoque": "ciudad",
+     "lectura": "Desde la ciudad: el Fondo Distrital de CTI está pensado como capital semilla para proyectos de los Laboratorios de Misión. Puede ser el ancla pública de un vehículo de coinversión."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "mde-am",
+    "colombia",
+    "latam",
+    "global"
+   ]
+  },
+  {
+   "id": "r-conocimiento",
+   "titulo": "Convertir las capacidades de conocimiento en resultados de mercado",
+   "tipo": "desafio",
+   "eje_principal": "innovación",
+   "vertical": null,
+   "horizonte": "Mediano a largo plazo (3-5 años)",
+   "pregunta": "¿Cómo se pasa de tener marcas, investigadores y universidades fuertes a patentes, transferencia tecnológica y productividad?",
+   "implicacion": "Medellín y Antioquia están entre las primeras del país en registro de marcas, pero el pilar de innovación se queda en el tercer lugar y sin cambio frente al año anterior. A nivel nacional y regional, los informes repiten que hay capacidades pero pocos resultados de mercado.",
+   "hallazgos": [
+    "h-isem-3",
+    "h-icc-2",
+    "h-idc-2",
+    "h-idc-3",
+    "h-inc-1",
+    "h-inc-5",
+    "h-gii-2",
+    "h-gei-3",
+    "h-m23-2",
+    "h-ag-2",
+    "h-ag-3",
+    "h-pm-9",
+    "h-pm-12",
+    "h-pd-7",
+    "h-onu-1",
+    "h-onu-6",
+    "h-icc26-4",
+    "h-icc26-12",
+    "h-ilia-3"
+   ],
+   "actores": [
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Convertir investigación en tecnología transferible y licenciable"
+    },
+    {
+     "tipologia": "centros",
+     "nombre": "Centros de investigación y desarrollo",
+     "rol": "Escalar prototipos con empresas y medir resultados de I+D"
+    },
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Plantear retos de innovación y comprar tecnología local"
+    },
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Instrumentos de compra pública de innovación"
+    },
+    {
+     "tipologia": "gobierno_nacional",
+     "nombre": "Gobierno nacional",
+     "rol": "Ajustes regulatorios para la transferencia de tecnología"
+    },
+    {
+     "tipologia": "gremios",
+     "nombre": "Cámaras y agremiaciones",
+     "rol": "Conectar demanda empresarial con oferta de conocimiento"
+    }
+   ],
+   "ideas_proyecto": [
+    "Ventanilla única de transferencia de tecnología entre universidades y empresas",
+    "Retos corporativos abiertos a grupos de investigación con pilotos pagados",
+    "Tablero local de resultados de I+D (patentes, licencias, spin-offs)"
+   ],
+   "senales_alerta": [
+    "El puntaje de innovación de Medellín sigue estancado en la próxima medición",
+    "Cae la productividad de la investigación frente a otras ciudades"
+   ],
+   "preguntas_decidir": [
+    "¿Qué sectores tienen demanda real para absorber tecnología local?",
+    "¿Cómo se mide el éxito: patentes, licencias, ventas o empleo?"
+   ],
+   "informes_ids": [
+    "agenda-antioquia-2040",
+    "geial-regional-2026",
+    "gii-2026",
+    "icc-2025",
+    "icc-2026",
+    "idc-2026",
+    "ilia-2026",
+    "inc-2026",
+    "isem-2025",
+    "modelo-emprendimiento-2023",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033",
+    "pmdi-2035"
+   ],
+   "n_informes": 9,
+   "alineado_marcos": [
+    "agenda-antioquia-2040",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033"
+   ],
+   "alineado_agenda_2040": true,
+   "evidencia": "alta",
+   "enfoques": [
+    "ecosistema",
+    "competitividad",
+    "ciudad",
+    "agendas"
+   ],
+   "n_enfoques": 4,
+   "ods": [
+    {
+     "meta": "9.5",
+     "ods": "ODS 9",
+     "texto": "Más investigación científica y capacidad tecnológica; más personas y más gasto en I+D"
+    },
+    {
+     "meta": "17.6",
+     "ods": "ODS 17",
+     "texto": "Cooperación regional e internacional en ciencia, tecnología e innovación"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "pmdi-2035",
+     "informe": "Plan Maestro de Distrito Inteligente (PMDI) 2026-2035",
+     "enfoque": "ciudad",
+     "lectura": "Desde la ciudad: el PMDI propone que el Estado sea comprador de tecnología temprana y que los retos de las misiones pasen a la red universitaria como proyectos de grado y doctorados aplicados. Es la demanda que le falta a la oferta de conocimiento."
+    },
+    {
+     "informe_id": "onu-agenda-2030",
+     "informe": "Agenda 2030 (ONU)",
+     "enfoque": "agendas",
+     "lectura": "Desde la Agenda 2030: la meta 9.5 mide el progreso en investigación por personas en I+D y gasto en I+D. Es el estándar global con el que se compara este reto."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "mde-am",
+    "antioquia",
+    "colombia",
+    "latam"
+   ]
+  },
+  {
+   "id": "r-innovacion-abierta",
+   "titulo": "Usar la innovación abierta como puente hacia las empresas medianas",
+   "tipo": "oportunidad",
+   "eje_principal": "tecnología",
+   "vertical": null,
+   "horizonte": "Corto plazo (0-2 años)",
+   "pregunta": "¿Cómo llevar la innovación abierta que ya funciona con grandes empresas hacia la mediana y pequeña empresa?",
+   "implicacion": "La estructura empresarial colombiana es dual: casi todas son microempresas de baja productividad. Medellín tiene una buena participación de medianas y grandes empresas y un puntaje alto en innovación abierta corporativa. Esa base es una ventaja para extender la adopción tecnológica.",
+   "hallazgos": [
+    "h-inc-2",
+    "h-icc-6",
+    "h-gei-4",
+    "h-gei-7",
+    "h-idc-4",
+    "h-idem-3",
+    "h-idem-7",
+    "h-pm-9",
+    "h-wef-6",
+    "h-pd-5",
+    "h-onu-2",
+    "h-onu-3",
+    "h-ilia-5",
+    "h-csai-1",
+    "h-csai-3",
+    "h-csai-4"
+   ],
+   "actores": [
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Anclar retos y compras en proveedores y startups locales"
+    },
+    {
+     "tipologia": "cajas",
+     "nombre": "Cajas de compensación",
+     "rol": "Llevar servicios de adopción tecnológica a pequeñas empresas afiliadas"
+    },
+    {
+     "tipologia": "gremios",
+     "nombre": "Cámaras y agremiaciones",
+     "rol": "Agrupar demandas por sector y abrir retos conjuntos"
+    },
+    {
+     "tipologia": "apoyo",
+     "nombre": "Organizaciones de apoyo (incubadoras, aceleradoras)",
+     "rol": "Intermediar entre retos corporativos y soluciones"
+    },
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Cofinanciar pilotos de adopción en pymes"
+    },
+    {
+     "tipologia": "startups",
+     "nombre": "Startups y emprendedores",
+     "rol": "Ofrecer soluciones listas para empresas medianas"
+    }
+   ],
+   "ideas_proyecto": [
+    "Programa de extensionismo tecnológico para pymes con retos de grandes empresas",
+    "Catálogo de soluciones locales validadas por empresas ancla",
+    "Voucher de adopción de IA y automatización para pymes"
+   ],
+   "senales_alerta": [
+    "Las empresas ancla reducen sus programas de innovación abierta",
+    "Aumenta la brecha de adopción entre grandes y pequeñas"
+   ],
+   "preguntas_decidir": [
+    "¿Qué sectores tienen más pymes listas para adoptar tecnología?",
+    "¿Quién cofinancia el primer piloto de cada pyme?"
+   ],
+   "informes_ids": [
+    "csai-2026",
+    "geial-regional-2026",
+    "icc-2025",
+    "idc-2026",
+    "idem-2026",
+    "ilia-2026",
+    "inc-2026",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033",
+    "pmdi-2035",
+    "wef-fow-2025"
+   ],
+   "n_informes": 9,
+   "alineado_marcos": [
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033"
+   ],
+   "alineado_agenda_2040": false,
+   "evidencia": "alta",
+   "enfoques": [
+    "ecosistema",
+    "competitividad",
+    "ciudad",
+    "talento",
+    "agendas"
+   ],
+   "n_enfoques": 5,
+   "ods": [
+    {
+     "meta": "8.2",
+     "ods": "ODS 8",
+     "texto": "Mayor productividad mediante diversificación, modernización tecnológica e innovación"
+    },
+    {
+     "meta": "9.b",
+     "ods": "ODS 9",
+     "texto": "Apoyar tecnología e innovación nacionales con un entorno normativo propicio"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "pmdi-2035",
+     "informe": "Plan Maestro de Distrito Inteligente (PMDI) 2026-2035",
+     "enfoque": "ciudad",
+     "lectura": "Desde la ciudad: el PMDI reconoce que el tejido son en su mayoría pymes con barreras severas de adopción digital y que, sin resolverlo, el territorio corre el riesgo de especializarse en servicios de bajo valor."
+    },
+    {
+     "informe_id": "wef-fow-2025",
+     "informe": "WEF Future of Jobs 2025",
+     "enfoque": "talento",
+     "lectura": "Desde el futuro del trabajo: en Colombia el 65 % de las empresas ve la brecha de habilidades como barrera clave. Adoptar tecnología sin talento que la use no funciona."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "mde-am",
+    "antioquia",
+    "colombia",
+    "latam"
+   ]
+  },
+  {
+   "id": "r-global",
+   "titulo": "Pasar de líder regional a ecosistema visible en el mundo",
+   "tipo": "desafio",
+   "eje_principal": "emprendimiento",
+   "vertical": null,
+   "horizonte": "Mediano plazo (2-4 años)",
+   "pregunta": "¿Cómo logra Medellín que su fortaleza regional se refleje en los rankings y en los mercados internacionales?",
+   "implicacion": "Medellín sube con fuerza en el ranking global de startups, pero en los índices de ciudad y de competitividad global queda lejos de los primeros puestos. Los apoyos para la internacionalización y la vinculación con redes fuera de la ciudad están entre sus puntajes más bajos.",
+   "hallazgos": [
+    "h-sb-1",
+    "h-imd-1",
+    "h-iese-1",
+    "h-ox-1",
+    "h-gei-5",
+    "h-ctr-3",
+    "h-lav-1",
+    "h-icc-7",
+    "h-pm-11",
+    "h-onu-6",
+    "h-icc26-3",
+    "h-icc26-17",
+    "h-ide-1",
+    "h-lav26-5",
+    "h-lav26-6",
+    "h-ilia-7",
+    "h-csai-2",
+    "h-csai-3"
+   ],
+   "actores": [
+    {
+     "tipologia": "apoyo",
+     "nombre": "Organizaciones de apoyo (incubadoras, aceleradoras)",
+     "rol": "Programas de internacionalización con mercados objetivo"
+    },
+    {
+     "tipologia": "startups",
+     "nombre": "Startups y emprendedores",
+     "rol": "Salir a mercados con casos de éxito visibles"
+    },
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Promoción internacional alineada con la oferta de ciencia y tecnología"
+    },
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Abrir canales para que startups usen sus operaciones internacionales"
+    },
+    {
+     "tipologia": "financiadores",
+     "nombre": "Financiadores (inversionistas, banca, fondos)",
+     "rol": "Fondos con vocación regional que sigan a las startups afuera"
+    },
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Redes de investigación y movilidad internacional"
+    }
+   ],
+   "ideas_proyecto": [
+    "Ruta de internacionalización por mercado, con aliados y financiadores",
+    "Programa de casos de éxito y embajadores del ecosistema",
+    "Misiones inversas: traer inversionistas a conocer el ecosistema"
+   ],
+   "senales_alerta": [
+    "Medellín sigue subiendo en startups pero baja en los índices de ciudad",
+    "Otras ciudades latinoamericanas la superan en rondas de capital"
+   ],
+   "preguntas_decidir": [
+    "¿Qué mercados internacionales conviene priorizar primero?",
+    "¿Cómo se mide visibilidad: rankings, rondas o ventas externas?"
+   ],
+   "informes_ids": [
+    "csai-2026",
+    "ctr-2026",
+    "geial-regional-2026",
+    "icc-2025",
+    "icc-2026",
+    "ide-2026",
+    "iese-2026",
+    "ilia-2026",
+    "imd-smartcity-2026",
+    "lavca-2025",
+    "lavca-2026",
+    "onu-agenda-2030",
+    "oxford-gci-2026",
+    "pmdi-2035",
+    "startupblink-2026"
+   ],
+   "n_informes": 12,
+   "alineado_marcos": [
+    "onu-agenda-2030"
+   ],
+   "alineado_agenda_2040": false,
+   "evidencia": "alta",
+   "enfoques": [
+    "ecosistema",
+    "competitividad",
+    "ciudad",
+    "agendas"
+   ],
+   "n_enfoques": 4,
+   "ods": [
+    {
+     "meta": "17.6",
+     "ods": "ODS 17",
+     "texto": "Cooperación regional e internacional en ciencia, tecnología e innovación"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "pmdi-2035",
+     "informe": "Plan Maestro de Distrito Inteligente (PMDI) 2026-2035",
+     "enfoque": "ciudad",
+     "lectura": "Desde las ciudades de referencia: Montreal articuló universidades, empresas y gobierno hasta posicionarse en IA. Es el modelo de hélices que el PMDI quiere para ganar visibilidad."
+    },
+    {
+     "informe_id": "onu-agenda-2030",
+     "informe": "Agenda 2030 (ONU)",
+     "enfoque": "agendas",
+     "lectura": "Desde la Agenda 2030: la meta 17.6 pone la cooperación internacional en ciencia, tecnología e innovación como medio para el desarrollo."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "mde-am",
+    "colombia",
+    "global",
+    "latam"
+   ]
+  },
+  {
+   "id": "r-talento",
+   "titulo": "Asegurar el talento desde la base educativa",
+   "tipo": "necesidad",
+   "eje_principal": "ciencia",
+   "vertical": null,
+   "horizonte": "Largo plazo (5+ años) con acciones de corto plazo",
+   "pregunta": "¿Cómo se garantiza que el talento científico y tecnológico no se pierda en la educación básica y media?",
+   "implicacion": "La educación superior de Medellín tiene fortalezas (inglés, formación para el trabajo), pero la educación básica y media está rezagada en deserción y calidad, y la educación femenina muestra baja calidad en pruebas. Sin base, el talento para ciencia y tecnología se vuelve cuello de botella. Nuevo (26-nov): la serie Antioquia Cómo Vamos 2026 muestra que el talento superior se concentra en el Valle de Aburrá (cobertura bruta de 98,1 % frente a 1,9 % en Suroeste y 3,6 % en Nordeste) y que la matrícula técnica y tecnológica cae en el departamento. El informe de Antioquia Cómo Vamos cuenta como una sola fuente.",
+   "hallazgos": [
+    "h-icc-4",
+    "h-icc-5",
+    "h-idc-4",
+    "h-bg-3",
+    "h-gei-5",
+    "h-isem-9",
+    "h-ag-5",
+    "h-pm-12",
+    "h-wef-7",
+    "h-pd-7",
+    "h-onu-7",
+    "h-icc26-6",
+    "h-icc26-16",
+    "h-acv26-valle-aburra",
+    "h-acv26-bajo-cauca",
+    "h-acv26-magdalena-medio",
+    "h-acv26-nordeste",
+    "h-acv26-norte",
+    "h-acv26-occidente",
+    "h-acv26-oriente",
+    "h-acv26-suroeste",
+    "h-acv26-uraba",
+    "h-acv26-valle-vacantes",
+    "h-acv26-uraba-vacantes",
+    "h-acv26-retos-tyt",
+    "h-mcv26-capital-humano",
+    "h-mcv26-educacion-base"
+   ],
+   "actores": [
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Reducir deserción y mejorar calidad en educación básica y media"
+    },
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Articular con colegios, vocaciones STEM y puentes a la educación superior"
+    },
+    {
+     "tipologia": "cajas",
+     "nombre": "Cajas de compensación",
+     "rol": "Programas extracurriculares de ciencia y tecnología para jóvenes"
+    },
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Formación dual y prácticas en áreas tecnológicas"
+    },
+    {
+     "tipologia": "gremios",
+     "nombre": "Cámaras y agremiaciones",
+     "rol": "Mapas de talento y demanda por competencias"
+    },
+    {
+     "tipologia": "centros",
+     "nombre": "Centros de investigación y desarrollo",
+     "rol": "Experiencias de investigación para jóvenes"
+    }
+   ],
+   "ideas_proyecto": [
+    "Ruta STEM desde grado 9 hasta primer empleo con empresas y universidades",
+    "Programa de retención escolar con aliados de la caja de compensación",
+    "Prácticas pagadas para estudiantes técnicos y tecnológicos"
+   ],
+   "senales_alerta": [
+    "La deserción y los resultados de Saber 11 no mejoran en la próxima medición",
+    "Las empresas reportan vacantes tecnológicas sin cubrir"
+   ],
+   "preguntas_decidir": [
+    "¿En qué grados se pierde más talento?",
+    "¿Qué competencias demandan primero las empresas?"
+   ],
+   "informes_ids": [
+    "acv-dinamica-laboral-2026",
+    "acv-retos-2026",
+    "agenda-antioquia-2040",
+    "brechas-genero-2026",
+    "geial-regional-2026",
+    "icc-2025",
+    "icc-2026",
+    "idc-2026",
+    "isem-2025",
+    "mcv-retos-2026",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033",
+    "pmdi-2035",
+    "wef-fow-2025"
+   ],
+   "n_informes": 10,
+   "alineado_marcos": [
+    "agenda-antioquia-2040",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033"
+   ],
+   "alineado_agenda_2040": true,
+   "evidencia": "alta",
+   "enfoques": [
+    "ecosistema",
+    "competitividad",
+    "ciudad",
+    "talento",
+    "agendas"
+   ],
+   "n_enfoques": 5,
+   "ods": [
+    {
+     "meta": "4.4",
+     "ods": "ODS 4",
+     "texto": "Más jóvenes y adultos con competencias técnicas y profesionales para el empleo y el emprendimiento"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "wef-fow-2025",
+     "informe": "WEF Future of Jobs 2025",
+     "enfoque": "talento",
+     "lectura": "Desde el empleo global: la brecha de habilidades es la primera barrera de transformación en 52 de 55 economías. El talento de base es el insumo de largo plazo."
+    },
+    {
+     "informe_id": "plan-decenal-cti-2033",
+     "informe": "Plan Decenal de CTI de Medellín 2024-2033",
+     "enfoque": "agendas",
+     "lectura": "Desde el plan de la ciudad: el Plan Decenal incluye una trayectoria de educación de calidad y vocaciones STEAM."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "mde-am",
+    "antioquia",
+    "colombia",
+    "latam",
+    "sub-valle-aburra",
+    "sub-bajo-cauca",
+    "sub-magdalena-medio",
+    "sub-nordeste",
+    "sub-norte",
+    "sub-occidente",
+    "sub-oriente",
+    "sub-suroeste",
+    "sub-uraba"
+   ]
+  },
+  {
+   "id": "r-verde",
+   "titulo": "Crecimiento verde y economía circular con tecnología",
+   "tipo": "oportunidad",
+   "eje_principal": "innovación",
+   "vertical": "cleantech y economía circular",
+   "horizonte": "Mediano plazo (2-4 años)",
+   "pregunta": "¿Cómo convierte Medellín su eficiencia energética en una ventaja para negocios verdes y tecnología climática?",
+   "implicacion": "Medellín es fuerte en eficiencia energética pero débil en negocios verdes y uso del agua. A nivel regional y nacional se señala que la sostenibilidad es el siguiente reto de los líderes. Hay una oportunidad de tecnología climática y economía circular.",
+   "hallazgos": [
+    "h-icc-3",
+    "h-idc-3",
+    "h-idc-4",
+    "h-inc-3",
+    "h-gei-1",
+    "h-ag-6",
+    "h-oecd-5",
+    "h-wef-8",
+    "h-pd-8",
+    "h-onu-9",
+    "h-onu-10",
+    "h-onu-11",
+    "h-icc26-5",
+    "h-icc26-14"
+   ],
+   "actores": [
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Adoptar economía circular y proveedores verdes"
+    },
+    {
+     "tipologia": "startups",
+     "nombre": "Startups y emprendedores",
+     "rol": "Soluciones de energía, agua y materiales"
+    },
+    {
+     "tipologia": "centros",
+     "nombre": "Centros de investigación y desarrollo",
+     "rol": "Validar tecnologías verdes en condiciones reales"
+    },
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Compras verdes y licenciamiento ágil"
+    },
+    {
+     "tipologia": "financiadores",
+     "nombre": "Financiadores (inversionistas, banca, fondos)",
+     "rol": "Financiamiento para proyectos verdes de escala"
+    },
+    {
+     "tipologia": "gremios",
+     "nombre": "Cámaras y agremiaciones",
+     "rol": "Agendas sectoriales de descarbonización"
+    }
+   ],
+   "ideas_proyecto": [
+    "Ruta de negocios verdes con empresas ancla como compradoras",
+    "Reto abierto de eficiencia en el uso del agua",
+    "Fondo semilla para tecnología climática"
+   ],
+   "senales_alerta": [
+    "Cambia el licenciamiento ambiental y se abre una ventana regulatoria",
+    "Medellín sigue bajando en negocios verdes frente a otras ciudades"
+   ],
+   "preguntas_decidir": [
+    "¿Qué cadena productiva local puede ser demandante de soluciones verdes?",
+    "¿Qué regulación habilita o frena a los negocios verdes?"
+   ],
+   "informes_ids": [
+    "agenda-antioquia-2040",
+    "geial-regional-2026",
+    "icc-2025",
+    "icc-2026",
+    "idc-2026",
+    "inc-2026",
+    "ocde-2026",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033",
+    "wef-fow-2025"
+   ],
+   "n_informes": 6,
+   "alineado_marcos": [
+    "agenda-antioquia-2040",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033"
+   ],
+   "alineado_agenda_2040": true,
+   "evidencia": "alta",
+   "enfoques": [
+    "ecosistema",
+    "competitividad",
+    "talento",
+    "agendas"
+   ],
+   "n_enfoques": 4,
+   "ods": [
+    {
+     "meta": "9.4",
+     "ods": "ODS 9",
+     "texto": "Modernizar infraestructura y reconvertir industrias con tecnologías limpias"
+    },
+    {
+     "meta": "12.2",
+     "ods": "ODS 12",
+     "texto": "Gestión sostenible y uso eficiente de los recursos naturales"
+    },
+    {
+     "meta": "13.2",
+     "ods": "ODS 13",
+     "texto": "Incorporar el cambio climático en políticas, estrategias y planes"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "ocde-2026",
+     "informe": "OCDE Perspectivas Económicas 2026 (Colombia)",
+     "enfoque": "competitividad",
+     "lectura": "Desde la macroeconomía: la OCDE recomienda acelerar la electrificación y las renovables no hidroeléctricas y retirar gradualmente los subsidios a combustibles fósiles. Eso abre demanda para tecnología climática."
+    },
+    {
+     "informe_id": "wef-fow-2025",
+     "informe": "WEF Future of Jobs 2025",
+     "enfoque": "talento",
+     "lectura": "Desde el empleo: los roles de ingeniería ambiental y de energías renovables están entre los de más rápido crecimiento."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "mde-am",
+    "antioquia",
+    "colombia",
+    "global"
+   ]
+  },
+  {
+   "id": "r-medicion",
+   "titulo": "Medir mejor para decidir mejor",
+   "tipo": "necesidad",
+   "eje_principal": "emprendimiento",
+   "vertical": null,
+   "horizonte": "Corto plazo (0-2 años)",
+   "pregunta": "¿Cómo se construye información confiable sobre el ecosistema para orientar decisiones de política y de inversión?",
+   "implicacion": "El informe más específico de emprendimiento reconoce que el país carece de datos regionales sobre inversión de impacto, incubadoras, empresas jóvenes y gacelas, y que las metas oficiales de información no se han cumplido. Medellín podría ser territorio piloto de medición.",
+   "hallazgos": [
+    "h-isem-5",
+    "h-isem-6",
+    "h-isem-8",
+    "h-inc-1",
+    "h-inc-4",
+    "h-idem-1",
+    "h-pm-7",
+    "h-pm-8",
+    "h-pd-6",
+    "h-icc26-1",
+    "h-icc26-17",
+    "h-oecdai-11"
+   ],
+   "actores": [
+    {
+     "tipologia": "gobierno_nacional",
+     "nombre": "Gobierno nacional",
+     "rol": "Observatorio y estadística de emprendimiento"
+    },
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Datos abiertos del ecosistema local"
+    },
+    {
+     "tipologia": "gremios",
+     "nombre": "Cámaras y agremiaciones",
+     "rol": "Encuestas periódicas con empresas"
+    },
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Observatorios y evaluación de impacto de programas"
+    },
+    {
+     "tipologia": "centros",
+     "nombre": "Centros de investigación y desarrollo",
+     "rol": "Metodologías de medición de resultados"
+    },
+    {
+     "tipologia": "apoyo",
+     "nombre": "Organizaciones de apoyo (incubadoras, aceleradoras)",
+     "rol": "Reportar resultados con estándares comunes"
+    }
+   ],
+   "ideas_proyecto": [
+    "Observatorio local del ecosistema con estándares comunes",
+    "Evaluación de impacto de programas de apoyo",
+    "Tablero de datos abiertos de rondas, empleo y supervivencia"
+   ],
+   "senales_alerta": [
+    "Se publica una nueva edición con cambios metodológicos que impiden comparar",
+    "Se cierra un programa sin evaluación"
+   ],
+   "preguntas_decidir": [
+    "¿Qué tres datos cambiarían decisiones el próximo año?",
+    "¿Quién custodia y publica los datos?"
+   ],
+   "informes_ids": [
+    "icc-2026",
+    "idem-2026",
+    "inc-2026",
+    "isem-2025",
+    "ocde-ia-adopcion-2026",
+    "plan-decenal-cti-2033",
+    "pmdi-2035"
+   ],
+   "n_informes": 6,
+   "alineado_marcos": [
+    "plan-decenal-cti-2033"
+   ],
+   "alineado_agenda_2040": false,
+   "evidencia": "alta",
+   "enfoques": [
+    "ecosistema",
+    "competitividad",
+    "ciudad",
+    "agendas"
+   ],
+   "n_enfoques": 4,
+   "ods": [],
+   "otros_enfoques": [
+    {
+     "informe_id": "pmdi-2035",
+     "informe": "Plan Maestro de Distrito Inteligente (PMDI) 2026-2035",
+     "enfoque": "ciudad",
+     "lectura": "Desde la ciudad: solo el 31 % de los proyectos del portafolio mide impacto sobre la población. Se mide producto, no cambio."
+    },
+    {
+     "informe_id": "plan-decenal-cti-2033",
+     "informe": "Plan Decenal de CTI de Medellín 2024-2033",
+     "enfoque": "agendas",
+     "lectura": "Desde el plan: propone medir en cuatro niveles, incluida la referenciación internacional con Cities in Motion, y advierte que un proyecto aislado no explica un cambio de ciudad."
+    },
+    {
+     "informe_id": "ocde-ia-adopcion-2026",
+     "informe": "OCDE AI Adoption 2026 (OECD AI Papers n.º 71)",
+     "enfoque": "competitividad",
+     "lectura": "Referencia metodológica (OCDE): la encuesta mide el uso deliberado de IA generativa por personas, no la IA incrustada en productos. Una cifra de «adopción de IA» cambia según quién la mide (personas, empresas, uso ocasional o diario). Conviene declarar siempre la definición."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "antioquia",
+    "colombia"
+   ]
+  },
+  {
+   "id": "r-universidades",
+   "titulo": "Universidades emprendedoras con modelo financiero propio",
+   "tipo": "reto",
+   "eje_principal": "emprendimiento",
+   "vertical": null,
+   "horizonte": "Mediano plazo (2-3 años)",
+   "pregunta": "¿Cómo logran las universidades sostener el emprendimiento sin depender de recursos externos?",
+   "implicacion": "Las universidades invierten mucho en las etapas tempranas, pero el retorno se privatiza y no vuelve al sistema. Pocas tienen presupuesto propio para emprendimiento, lo que limita su capacidad de generar spin-offs y startups de conocimiento.",
+   "hallazgos": [
+    "h-m23-1",
+    "h-m23-2",
+    "h-gei-3",
+    "h-isem-9",
+    "h-icc-5",
+    "h-gu-4",
+    "h-gu-9",
+    "h-gu-12",
+    "h-onu-1",
+    "h-onu-7",
+    "h-icc26-6",
+    "h-icc26-15"
+   ],
+   "actores": [
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Definir presupuesto propio y mecanismos de retorno"
+    },
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Cofinanciar spin-offs y centros de transferencia"
+    },
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Instrumentos de cofinanciación estables para universidades"
+    },
+    {
+     "tipologia": "financiadores",
+     "nombre": "Financiadores (inversionistas, banca, fondos)",
+     "rol": "Fondos que compartan retorno con universidades"
+    },
+    {
+     "tipologia": "apoyo",
+     "nombre": "Organizaciones de apoyo (incubadoras, aceleradoras)",
+     "rol": "Servicios de incubación a universidades pequeñas"
+    },
+    {
+     "tipologia": "cajas",
+     "nombre": "Cajas de compensación",
+     "rol": "Alianzas de formación emprendedora"
+    }
+   ],
+   "ideas_proyecto": [
+    "Esquema de participación de las universidades en el valor de sus spin-offs",
+    "Red de oficinas de transferencia compartida entre universidades pequeñas",
+    "Fondo semilla universitario cofinanciado"
+   ],
+   "senales_alerta": [
+    "Se reducen los recursos externos que sostienen programas universitarios",
+    "Cae el número de spin-offs"
+   ],
+   "preguntas_decidir": [
+    "¿Qué parte del retorno debe volver a la universidad?",
+    "¿Qué universidades están listas para un piloto?"
+   ],
+   "informes_ids": [
+    "geial-regional-2026",
+    "guesss-2025",
+    "icc-2025",
+    "icc-2026",
+    "isem-2025",
+    "modelo-emprendimiento-2023",
+    "onu-agenda-2030"
+   ],
+   "n_informes": 5,
+   "alineado_marcos": [
+    "onu-agenda-2030"
+   ],
+   "alineado_agenda_2040": false,
+   "evidencia": "alta",
+   "enfoques": [
+    "ecosistema",
+    "competitividad",
+    "agendas"
+   ],
+   "n_enfoques": 3,
+   "ods": [
+    {
+     "meta": "4.4",
+     "ods": "ODS 4",
+     "texto": "Más jóvenes y adultos con competencias técnicas y profesionales para el empleo y el emprendimiento"
+    },
+    {
+     "meta": "9.5",
+     "ods": "ODS 9",
+     "texto": "Más investigación científica y capacidad tecnológica; más personas y más gasto en I+D"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "guesss-2025",
+     "informe": "GUESSS Colombia 2025-2026",
+     "enfoque": "ecosistema",
+     "lectura": "Desde el estudiante: valoran muy bien su entorno universitario (Antioquia entre las mejores valoraciones) pero el 36,9 % de los nacientes no ha tomado cursos de emprendimiento. La oferta existe; falta cobertura."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "mde-am",
+    "antioquia",
+    "colombia"
+   ]
+  },
+  {
+   "id": "r-laboratorio",
+   "titulo": "Probar tecnología en condiciones reales de ciudad",
+   "tipo": "oportunidad",
+   "eje_principal": "tecnología",
+   "vertical": null,
+   "horizonte": "Corto a mediano plazo (1-3 años)",
+   "pregunta": "¿Cómo usa Medellín sus zonas de prueba para validar tecnología y atraer empresas e inversión?",
+   "implicacion": "Medellín tiene una zona de tratamiento especial para la innovación y programas de aceleración en expansión. Eso ofrece un diferenciador: validar tecnología en condiciones reales, con retos de ciudad en salud, movilidad, energía y agro.",
+   "hallazgos": [
+    "h-sb-3",
+    "h-ctr-3",
+    "h-icc-6",
+    "h-ag-3",
+    "h-pm-6",
+    "h-pm-10",
+    "h-pd-5",
+    "h-onu-2",
+    "h-icc26-13"
+   ],
+   "actores": [
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Abrir retos de ciudad y compras de pilotos"
+    },
+    {
+     "tipologia": "startups",
+     "nombre": "Startups y emprendedores",
+     "rol": "Validar soluciones con usuarios reales"
+    },
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Probar tecnología con retos propios"
+    },
+    {
+     "tipologia": "centros",
+     "nombre": "Centros de investigación y desarrollo",
+     "rol": "Evaluar y certificar resultados"
+    },
+    {
+     "tipologia": "financiadores",
+     "nombre": "Financiadores (inversionistas, banca, fondos)",
+     "rol": "Financiar pilotos de escalamiento"
+    },
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Vincular investigación con retos urbanos"
+    }
+   ],
+   "ideas_proyecto": [
+    "Catálogo anual de retos de ciudad listos para piloto",
+    "Fondo de pilotos con compra pública condicionada a resultados",
+    "Programa de validación para startups de otras ciudades"
+   ],
+   "senales_alerta": [
+    "No hay nuevos pilotos escalados en la zona de prueba",
+    "Otras ciudades crean zonas similares"
+   ],
+   "preguntas_decidir": [
+    "¿Qué retos de ciudad son prioritarios y medibles?",
+    "¿Cómo se pasa de piloto a contrato?"
+   ],
+   "informes_ids": [
+    "agenda-antioquia-2040",
+    "ctr-2026",
+    "icc-2025",
+    "icc-2026",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033",
+    "pmdi-2035",
+    "startupblink-2026"
+   ],
+   "n_informes": 4,
+   "alineado_marcos": [
+    "agenda-antioquia-2040",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033"
+   ],
+   "alineado_agenda_2040": true,
+   "evidencia": "alta",
+   "enfoques": [
+    "ecosistema",
+    "competitividad",
+    "ciudad",
+    "agendas"
+   ],
+   "n_enfoques": 4,
+   "ods": [
+    {
+     "meta": "9.b",
+     "ods": "ODS 9",
+     "texto": "Apoyar tecnología e innovación nacionales con un entorno normativo propicio"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "pmdi-2035",
+     "informe": "Plan Maestro de Distrito Inteligente (PMDI) 2026-2035",
+     "enfoque": "ciudad",
+     "lectura": "Desde la ciudad: los Laboratorios de Misión son la versión institucional de la zona de pruebas. El riesgo es quedarse en piloto: el 58 % de los proyectos tiene recursos para formularse y probarse, pero muchos no para operar."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "mde-am",
+    "antioquia"
+   ]
+  },
+  {
+   "id": "r-inclusion",
+   "titulo": "Cerrar la brecha de acceso a mercados y financiamiento para mujeres",
+   "tipo": "necesidad",
+   "eje_principal": "emprendimiento",
+   "vertical": null,
+   "horizonte": "Mediano plazo (2-4 años)",
+   "pregunta": "¿Cómo se convierte el buen resultado de Antioquia en liderazgo en acceso efectivo a financiamiento?",
+   "implicacion": "Antioquia es primera del país en el pilar de mercados y tiene buenos resultados en liderazgo, pero su acceso a servicios financieros y microcréditos es bajo y su índice general cayó de 2025 a 2026. Evidencia de un solo informe: es una señal para profundizar, no una conclusión cerrada.",
+   "hallazgos": [
+    "h-bg-1",
+    "h-bg-2",
+    "h-bg-3",
+    "h-bg-4",
+    "h-ag-7",
+    "h-gu-10",
+    "h-pd-7",
+    "h-onu-4",
+    "h-onu-8",
+    "h-lav26-7"
+   ],
+   "actores": [
+    {
+     "tipologia": "financiadores",
+     "nombre": "Financiadores (inversionistas, banca, fondos)",
+     "rol": "Productos de crédito y capital con enfoque de género"
+    },
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Programas de acceso a mercados con indicadores por sexo"
+    },
+    {
+     "tipologia": "cajas",
+     "nombre": "Cajas de compensación",
+     "rol": "Formación y crédito para emprendedoras"
+    },
+    {
+     "tipologia": "apoyo",
+     "nombre": "Organizaciones de apoyo (incubadoras, aceleradoras)",
+     "rol": "Acompañamiento con metas de inclusión"
+    },
+    {
+     "tipologia": "gremios",
+     "nombre": "Cámaras y agremiaciones",
+     "rol": "Redes de compra a empresas lideradas por mujeres"
+    },
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Formación y mentoría en ciencia y tecnología"
+    }
+   ],
+   "ideas_proyecto": [
+    "Línea de crédito y garantías para emprendedoras de base tecnológica",
+    "Compras corporativas a empresas lideradas por mujeres",
+    "Indicadores por sexo en todos los programas del ecosistema"
+   ],
+   "senales_alerta": [
+    "El índice de brechas de Antioquia sigue bajando",
+    "Los datos de acceso al crédito por sexo siguen sin publicarse"
+   ],
+   "preguntas_decidir": [
+    "¿Qué barrera pesa más: crédito, capital o redes?",
+    "¿Qué programa tiene hoy datos por sexo?"
+   ],
+   "informes_ids": [
+    "agenda-antioquia-2040",
+    "brechas-genero-2026",
+    "guesss-2025",
+    "lavca-2026",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033"
+   ],
+   "n_informes": 3,
+   "alineado_marcos": [
+    "agenda-antioquia-2040",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033"
+   ],
+   "alineado_agenda_2040": true,
+   "evidencia": "media",
+   "enfoques": [
+    "ecosistema",
+    "competitividad",
+    "agendas"
+   ],
+   "n_enfoques": 3,
+   "ods": [
+    {
+     "meta": "5.b",
+     "ods": "ODS 5",
+     "texto": "Usar la tecnología, en especial las TIC, para empoderar a las mujeres"
+    },
+    {
+     "meta": "8.3",
+     "ods": "ODS 8",
+     "texto": "Políticas que apoyen el emprendimiento, la innovación y la formalización de las mipymes, con acceso a servicios financieros"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "guesss-2025",
+     "informe": "GUESSS Colombia 2025-2026",
+     "enfoque": "ecosistema",
+     "lectura": "Desde el estudiante: las mujeres quieren emprender casi igual que los hombres (48,0 % vs 49,2 % a cinco años), pero solo el 10,2 % dirige un negocio en funcionamiento frente al 14,7 %. La brecha está en sostener, no en querer."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "antioquia",
+    "colombia",
+    "latam"
+   ]
+  },
+  {
+   "id": "r-ia",
+   "titulo": "Adopción de inteligencia artificial: ventaja hoy, riesgo de brecha mañana",
+   "tipo": "oportunidad",
+   "eje_principal": "tecnología",
+   "vertical": null,
+   "horizonte": "Corto plazo (0-2 años)",
+   "pregunta": "¿Cómo mantiene Medellín su ventaja en adopción de IA sin dejar atrás a las empresas y territorios más pequeños?",
+   "implicacion": "Medellín figura entre los ecosistemas latinoamericanos con mayor adopción de IA. Los informes advierten que la IA concentra capital y productividad en quienes ya van adelante, y que la distancia con los rezagados puede volverse estructural.",
+   "hallazgos": [
+    "h-gei-7",
+    "h-ctr-6",
+    "h-icc-6",
+    "h-wef-3",
+    "h-wef-8",
+    "h-gu-6",
+    "h-onu-3",
+    "h-icc26-16",
+    "h-icc26-3",
+    "h-ide-3",
+    "h-ide-4",
+    "h-ilia-1",
+    "h-ilia-2",
+    "h-ilia-5",
+    "h-lav26-3",
+    "h-mapa-2",
+    "h-oecdai-1",
+    "h-oecdai-2",
+    "h-oecdai-6",
+    "h-oecdai-7",
+    "h-oecdai-9"
+   ],
+   "actores": [
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Adoptar IA con proveedores locales"
+    },
+    {
+     "tipologia": "startups",
+     "nombre": "Startups y emprendedores",
+     "rol": "Soluciones de IA para sectores locales"
+    },
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Formación y laboratorios de IA aplicada"
+    },
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Reglas claras y compra pública de IA"
+    },
+    {
+     "tipologia": "centros",
+     "nombre": "Centros de investigación y desarrollo",
+     "rol": "Pilotos sectoriales y buenas prácticas"
+    },
+    {
+     "tipologia": "cajas",
+     "nombre": "Cajas de compensación",
+     "rol": "Alfabetización en IA para pequeñas empresas"
+    }
+   ],
+   "ideas_proyecto": [
+    "Programa de IA para pymes con casos sectoriales",
+    "Laboratorio abierto de IA aplicada con universidades y empresas",
+    "Guía local de adopción responsable de IA"
+   ],
+   "senales_alerta": [
+    "Las inversiones en IA se concentran en pocas empresas",
+    "Medellín pierde posición en adopción frente a otras ciudades"
+   ],
+   "preguntas_decidir": [
+    "¿Qué sectores se benefician primero?",
+    "¿Cómo se evita que la IA amplíe la brecha entre empresas?"
+   ],
+   "informes_ids": [
+    "ctr-2026",
+    "geial-regional-2026",
+    "guesss-2025",
+    "icc-2025",
+    "icc-2026",
+    "ide-2026",
+    "ilia-2026",
+    "lavca-2026",
+    "mapa-emprendimiento-2026",
+    "ocde-ia-adopcion-2026",
+    "onu-agenda-2030",
+    "wef-fow-2025"
+   ],
+   "n_informes": 10,
+   "alineado_marcos": [
+    "onu-agenda-2030"
+   ],
+   "alineado_agenda_2040": false,
+   "evidencia": "alta",
+   "enfoques": [
+    "ecosistema",
+    "competitividad",
+    "talento",
+    "agendas"
+   ],
+   "n_enfoques": 4,
+   "ods": [
+    {
+     "meta": "8.2",
+     "ods": "ODS 8",
+     "texto": "Mayor productividad mediante diversificación, modernización tecnológica e innovación"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "wef-fow-2025",
+     "informe": "WEF Future of Jobs 2025",
+     "enfoque": "talento",
+     "lectura": "Desde el empleo global: IA y big data lideran las habilidades de mayor crecimiento y el 86 % de los empleadores espera que la IA transforme su negocio a 2030."
+    },
+    {
+     "informe_id": "ocde-ia-adopcion-2026",
+     "informe": "OCDE AI Adoption 2026 (OECD AI Papers n.º 71)",
+     "enfoque": "competitividad",
+     "lectura": "Referencia internacional (62 países, OCDE): el uso de IA generativa es amplio (60 % a 75 % de adultos en la mayoría de países OCDE) pero superficial: solo 6 % la usa a diario para trabajar y 20 % de los empleados la usa para tareas centrales. Las barreras en economías avanzadas son de confianza (privacidad y sesgo). No mide Medellín ni Colombia."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "mde-am",
+    "antioquia",
+    "colombia",
+    "latam",
+    "global"
+   ]
+  },
+  {
+   "id": "r-micro",
+   "titulo": "Llevar tecnología, crédito y apoyo a la empresa micro",
+   "tipo": "necesidad",
+   "eje_principal": "tecnología",
+   "vertical": null,
+   "horizonte": "Corto a mediano plazo (1-3 años)",
+   "pregunta": "¿Cómo logra Antioquia que la empresa micro pase del uso básico de lo digital a usar herramientas que mejoren su productividad, y que conozca y use la oferta de apoyo?",
+   "implicacion": "Casi 9 de cada 10 empresas formales de Antioquia son micro, pero su desempeño es bajo: casi no usan herramientas digitales avanzadas, su acceso a crédito es limitado y de los apoyos disponibles pocos pasan de conocerse a usarse. Una ciudad que quiere escalar tecnología no puede dejar fuera a la base de su tejido empresarial.",
+   "hallazgos": [
+    "h-idem-1",
+    "h-idem-2",
+    "h-idem-3",
+    "h-idem-4",
+    "h-idem-5",
+    "h-idem-6",
+    "h-idem-7",
+    "h-idem-8",
+    "h-inc-2",
+    "h-ag-7",
+    "h-oecd-4",
+    "h-wef-6",
+    "h-pd-5",
+    "h-onu-4",
+    "h-onu-5",
+    "h-imca24-3"
+   ],
+   "actores": [
+    {
+     "tipologia": "cajas",
+     "nombre": "Cajas de compensación",
+     "rol": "Microaprendizaje móvil y acompañamiento en herramientas digitales para afiliadas micro"
+    },
+    {
+     "tipologia": "gremios",
+     "nombre": "Cámaras y agremiaciones",
+     "rol": "Llevar contabilidad y facturación electrónica y agrupar demandas por sector"
+    },
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Simplificar trámites de formalización y cofinanciar adopción digital"
+    },
+    {
+     "tipologia": "financiadores",
+     "nombre": "Financiadores (inversionistas, banca, fondos)",
+     "rol": "Crédito para digitalización y educación financiera con datos alternativos"
+    },
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Estudiantes y semilleros como agentes de adopción digital en el territorio"
+    },
+    {
+     "tipologia": "startups",
+     "nombre": "Startups y emprendedores",
+     "rol": "Soluciones simples y de bajo costo para contabilidad, ventas y pagos"
+    },
+    {
+     "tipologia": "apoyo",
+     "nombre": "Organizaciones de apoyo (incubadoras, aceleradoras)",
+     "rol": "Acompañamiento gradual y medición de uso efectivo de los servicios"
+    },
+    {
+     "tipologia": "gobierno_nacional",
+     "nombre": "Gobierno nacional",
+     "rol": "Figuras jurídicas simples que separen el patrimonio personal del empresarial"
+    }
+   ],
+   "ideas_proyecto": [
+    "Ruta de digitalización de la micro en tres niveles (básico, intermedio, avanzado) con microaprendizaje móvil",
+    "Paquete contabilidad y facturación electrónica con crédito atado al uso",
+    "Medición bienal de uso efectivo de la oferta de apoyo, no solo de conocimiento"
+   ],
+   "senales_alerta": [
+    "El uso efectivo de la oferta institucional sigue por debajo de 10 puntos en la próxima medición",
+    "La brecha entre formalizados y no formalizados se amplía"
+   ],
+   "preguntas_decidir": [
+    "¿Qué segmento de micro tiene más potencial de adopción digital en el corto plazo?",
+    "¿Quién financia la primera herramienta digital de una micro?"
+   ],
+   "informes_ids": [
+    "agenda-antioquia-2040",
+    "idem-2026",
+    "imca-2024",
+    "inc-2026",
+    "ocde-2026",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033",
+    "wef-fow-2025"
+   ],
+   "n_informes": 5,
+   "alineado_marcos": [
+    "agenda-antioquia-2040",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033"
+   ],
+   "alineado_agenda_2040": true,
+   "evidencia": "alta",
+   "enfoques": [
+    "competitividad",
+    "talento",
+    "agendas"
+   ],
+   "n_enfoques": 3,
+   "ods": [
+    {
+     "meta": "8.3",
+     "ods": "ODS 8",
+     "texto": "Políticas que apoyen el emprendimiento, la innovación y la formalización de las mipymes, con acceso a servicios financieros"
+    },
+    {
+     "meta": "9.3",
+     "ods": "ODS 9",
+     "texto": "Más acceso de las pequeñas empresas a servicios financieros y a cadenas de valor"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "ocde-2026",
+     "informe": "OCDE Perspectivas Económicas 2026 (Colombia)",
+     "enfoque": "competitividad",
+     "lectura": "Desde la macroeconomía: reducir el costo de la formalidad (incluidas cotizaciones de bajos ingresos) es una recomendación de la OCDE para ganar productividad. Es el mismo cuello de botella de la micro."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "antioquia",
+    "colombia",
+    "sub-valle-aburra"
+   ]
+  },
+  {
+   "id": "r-datos",
+   "titulo": "Datos abiertos e interoperables como infraestructura de innovación",
+   "tipo": "necesidad",
+   "eje_principal": "tecnología",
+   "vertical": null,
+   "horizonte": "Corto a mediano plazo (1-3 años)",
+   "pregunta": "¿Cómo logra Medellín que los datos que ya generan sus proyectos se conviertan en un activo que otros puedan usar para innovar?",
+   "implicacion": "El portafolio de 180 proyectos tecnológicos del Distrito genera bases de datos en dos de cada tres casos, pero solo cerca del 18 % tiene protocolos para abrirlas y cerca del 42 % corre sobre plataformas cerradas. Sin datos abiertos e interoperables, las startups y los investigadores no tienen materia prima y la ciudad paga más de una vez por herramientas parecidas (al menos 23 casos de duplicidad). Los informes de emprendimiento y de ciudad inteligente piden lo mismo: información abierta y confiable.",
+   "hallazgos": [
+    "h-pm-3",
+    "h-pm-4",
+    "h-pm-5",
+    "h-pm-11",
+    "h-pd-5",
+    "h-isem-5",
+    "h-isem-6",
+    "h-inc-4",
+    "h-imd-1"
+   ],
+   "actores": [
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Publicar datos con estándares abiertos y exigir apertura desde el diseño de cada proyecto"
+    },
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Compartir datos no sensibles y adoptar estándares de interoperabilidad"
+    },
+    {
+     "tipologia": "startups",
+     "nombre": "Startups y emprendedores",
+     "rol": "Construir productos sobre datos abiertos y APIs de la ciudad"
+    },
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Analítica sobre datos del territorio y formación de talento en datos"
+    },
+    {
+     "tipologia": "centros",
+     "nombre": "Centros de investigación y desarrollo",
+     "rol": "Custodia técnica y control de calidad de los datos"
+    },
+    {
+     "tipologia": "gobierno_nacional",
+     "nombre": "Gobierno nacional",
+     "rol": "Estándares nacionales de interoperabilidad y datos abiertos"
+    },
+    {
+     "tipologia": "gremios",
+     "nombre": "Cámaras y agremiaciones",
+     "rol": "Agrupar la demanda de datos sectoriales"
+    }
+   ],
+   "ideas_proyecto": [
+    "Catálogo abierto de datos del ecosistema CTI con APIs estándar",
+    "Cláusula de apertura de datos y de no dependencia de proveedor en toda contratación tecnológica del Distrito",
+    "Reto anual de analítica con datos abiertos para universidades y startups"
+   ],
+   "senales_alerta": [
+    "El porcentaje de proyectos con protocolo de apertura no sube en el próximo mapeo",
+    "Se contratan plataformas propietarias sin cláusulas de interoperabilidad"
+   ],
+   "preguntas_decidir": [
+    "¿Qué tres conjuntos de datos moverían más innovación local si se abrieran?",
+    "¿Quién custodia y mantiene los datos abiertos de forma permanente?"
+   ],
+   "informes_ids": [
+    "imd-smartcity-2026",
+    "inc-2026",
+    "isem-2025",
+    "plan-decenal-cti-2033",
+    "pmdi-2035"
+   ],
+   "n_informes": 4,
+   "alineado_marcos": [
+    "plan-decenal-cti-2033"
+   ],
+   "alineado_agenda_2040": false,
+   "evidencia": "alta",
+   "enfoques": [
+    "ecosistema",
+    "competitividad",
+    "ciudad",
+    "agendas"
+   ],
+   "n_enfoques": 4,
+   "ods": [],
+   "otros_enfoques": [
+    {
+     "informe_id": "pmdi-2035",
+     "informe": "Plan Maestro de Distrito Inteligente (PMDI) 2026-2035",
+     "enfoque": "ciudad",
+     "lectura": "Desde las ciudades de referencia: Nueva York obligó por ley a publicar más de 3.000 conjuntos de datos y Londres los centralizó en un portal; ambos activaron ecosistemas privados de innovación cívica."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "colombia",
+    "global"
+   ]
+  },
+  {
+   "id": "r-gobernanza",
+   "titulo": "Orquestar un ecosistema fragmentado: de proyectos sueltos a gobernanza compartida",
+   "tipo": "desafio",
+   "eje_principal": "innovación",
+   "vertical": null,
+   "horizonte": "Mediano plazo (2-4 años)",
+   "pregunta": "¿Cómo logra Medellín que sus actores de CTI trabajen coordinados, sin duplicar esfuerzos y sin depender de los ciclos de gobierno?",
+   "implicacion": "El PMDI mapeó 180 proyectos de 105 organizaciones: el sector público lidera el 41,7 %, las universidades el 22,2 %, las empresas el 15,6 % y la ciudadanía solo el 3,9 %. Encontró al menos 23 casos de herramientas duplicadas. El Plan Decenal de CTI y el PMDI responden con horizontes decenal, cuatrienal y anual, y con laboratorios de misión. Las ciudades de referencia (Curitiba, Montreal) muestran que la continuidad técnica es lo que supera los ciclos electorales. El reto es que esa coordinación llegue a la práctica.",
+   "hallazgos": [
+    "h-pm-1",
+    "h-pm-2",
+    "h-pm-3",
+    "h-pm-11",
+    "h-pm-13",
+    "h-pd-9",
+    "h-ctr-3",
+    "h-m23-2"
+   ],
+   "actores": [
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Coordinar el portafolio, evitar duplicidades y publicar el mapa de proyectos"
+    },
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Asumir retos de las misiones y compartir capacidades"
+    },
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Co-diseñar retos y compartir aprendizajes con el sistema"
+    },
+    {
+     "tipologia": "centros",
+     "nombre": "Centros de investigación y desarrollo",
+     "rol": "Articulador técnico y memoria institucional entre administraciones"
+    },
+    {
+     "tipologia": "apoyo",
+     "nombre": "Organizaciones de apoyo (incubadoras, aceleradoras)",
+     "rol": "Conectar iniciativas dispersas con demanda real"
+    },
+    {
+     "tipologia": "gremios",
+     "nombre": "Cámaras y agremiaciones",
+     "rol": "Llevar la demanda empresarial a mesas permanentes"
+    },
+    {
+     "tipologia": "cajas",
+     "nombre": "Cajas de compensación",
+     "rol": "Canalizar las necesidades de trabajadores y familias hacia el sistema"
+    }
+   ],
+   "ideas_proyecto": [
+    "Mapa público y actualizado de proyectos de CTI con responsables y estado",
+    "Mesa permanente de coordinación con actores públicos, privados, académicos y comunitarios",
+    "Canal formal para que organizaciones comunitarias propongan proyectos de innovación"
+   ],
+   "senales_alerta": [
+    "El próximo mapeo vuelve a encontrar herramientas duplicadas",
+    "El plan cuatrienal cambia de prioridades sin referencia al plan decenal"
+   ],
+   "preguntas_decidir": [
+    "¿Quién tiene el mandato y el presupuesto para coordinar?",
+    "¿Cómo se incluye a la ciudadanía sin frenar la ejecución?"
+   ],
+   "informes_ids": [
+    "ctr-2026",
+    "modelo-emprendimiento-2023",
+    "plan-decenal-cti-2033",
+    "pmdi-2035"
+   ],
+   "n_informes": 3,
+   "alineado_marcos": [
+    "plan-decenal-cti-2033"
+   ],
+   "alineado_agenda_2040": false,
+   "evidencia": "media",
+   "enfoques": [
+    "ecosistema",
+    "ciudad",
+    "agendas"
+   ],
+   "n_enfoques": 3,
+   "ods": [],
+   "otros_enfoques": [
+    {
+     "informe_id": "pmdi-2035",
+     "informe": "Plan Maestro de Distrito Inteligente (PMDI) 2026-2035",
+     "enfoque": "ciudad",
+     "lectura": "Desde las ciudades de referencia: Curitiba sostuvo sus proyectos por décadas gracias a un instituto técnico de planeación que superó los ciclos electorales."
+    },
+    {
+     "informe_id": "plan-decenal-cti-2033",
+     "informe": "Plan Decenal de CTI de Medellín 2024-2033",
+     "enfoque": "agendas",
+     "lectura": "Desde el plan: el Plan Decenal exige coherencia entre plan decenal, cuatrienal y anual, con seis macroprocesos de gestión."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "mde-am",
+    "global"
+   ]
+  },
+  {
+   "id": "r-reconversion",
+   "titulo": "Reconversión del talento: cerrar la brecha de habilidades que frena a las empresas",
+   "tipo": "necesidad",
+   "eje_principal": "tecnología",
+   "vertical": null,
+   "horizonte": "Corto a mediano plazo (1-3 años)",
+   "pregunta": "¿Cómo logra Medellín que trabajadores y empresas desarrollen a tiempo las habilidades digitales y técnicas que ya piden los empleadores?",
+   "implicacion": "La brecha de habilidades es la primera barrera de transformación para los empleadores del mundo (63 %) y de Colombia (65 %). El WEF estima que el 39 % de las habilidades de un trabajador cambiarán o quedarán obsoletas entre 2025 y 2030, y que las de mayor crecimiento son IA y big data, redes y ciberseguridad y alfabetización tecnológica. En Antioquia la adopción digital de la empresa micro es de 35,7 sobre 100 y el PMDI se propone cerrar la brecha de talento digital a 2035. Nuevo (26-nov): Medellín Cómo Vamos reporta que en 2024 solo el 40 % de cerca de 2 millones de puestos ofertados en el Área Metropolitana encontró candidatos idóneos, y Antioquia Cómo Vamos registra que casi la mitad de las vacantes del Valle de Aburrá pide educación superior pero solo uno de cada cuatro buscadores la tiene.",
+   "hallazgos": [
+    "h-wef-1",
+    "h-wef-2",
+    "h-wef-3",
+    "h-wef-5",
+    "h-wef-6",
+    "h-wef-7",
+    "h-pm-12",
+    "h-gei-5",
+    "h-icc-5",
+    "h-idem-3",
+    "h-isem-9",
+    "h-pd-7",
+    "h-onu-3",
+    "h-onu-7",
+    "h-icc26-16",
+    "h-mcv26-capital-humano",
+    "h-acv26-valle-vacantes",
+    "h-acv26-uraba-vacantes",
+    "h-acv26-retos-tyt",
+    "h-ilia-6",
+    "h-oecdai-2",
+    "h-oecdai-8"
+   ],
+   "actores": [
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Formar a su personal en habilidades digitales y abrir rutas de movilidad interna"
+    },
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Programas cortos y formación continua en datos, IA y ciberseguridad"
+    },
+    {
+     "tipologia": "cajas",
+     "nombre": "Cajas de compensación",
+     "rol": "Microaprendizaje y formación continua para trabajadores y pequeñas empresas afiliadas"
+    },
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Cofinanciar reconversión y alinear la oferta formativa con la demanda"
+    },
+    {
+     "tipologia": "gremios",
+     "nombre": "Cámaras y agremiaciones",
+     "rol": "Mapear las competencias demandadas por sector"
+    },
+    {
+     "tipologia": "startups",
+     "nombre": "Startups y emprendedores",
+     "rol": "Plataformas de aprendizaje y empleo basadas en habilidades"
+    },
+    {
+     "tipologia": "financiadores",
+     "nombre": "Financiadores (inversionistas, banca, fondos)",
+     "rol": "Crédito educativo y fondos de reconversión laboral"
+    }
+   ],
+   "ideas_proyecto": [
+    "Mapa de habilidades demandadas por sector, con actualización anual",
+    "Programa de reconversión digital con empresas ancla como compradoras de talento",
+    "Microcredenciales en datos, IA y ciberseguridad reconocidas por las empresas"
+   ],
+   "senales_alerta": [
+    "Las vacantes de perfiles de datos e IA siguen sin cubrirse por más de un trimestre",
+    "La oferta de formación continua no crece al ritmo de la demanda"
+   ],
+   "preguntas_decidir": [
+    "¿Qué tres perfiles escasean más hoy en las empresas de la ciudad?",
+    "¿Quién paga la reconversión: la empresa, el trabajador o lo público?"
+   ],
+   "informes_ids": [
+    "acv-dinamica-laboral-2026",
+    "acv-retos-2026",
+    "geial-regional-2026",
+    "icc-2025",
+    "icc-2026",
+    "idem-2026",
+    "ilia-2026",
+    "isem-2025",
+    "mcv-retos-2026",
+    "ocde-ia-adopcion-2026",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033",
+    "pmdi-2035",
+    "wef-fow-2025"
+   ],
+   "n_informes": 10,
+   "alineado_marcos": [
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033"
+   ],
+   "alineado_agenda_2040": false,
+   "evidencia": "alta",
+   "enfoques": [
+    "ecosistema",
+    "competitividad",
+    "ciudad",
+    "talento",
+    "agendas"
+   ],
+   "n_enfoques": 5,
+   "ods": [
+    {
+     "meta": "4.4",
+     "ods": "ODS 4",
+     "texto": "Más jóvenes y adultos con competencias técnicas y profesionales para el empleo y el emprendimiento"
+    },
+    {
+     "meta": "8.2",
+     "ods": "ODS 8",
+     "texto": "Mayor productividad mediante diversificación, modernización tecnológica e innovación"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "wef-fow-2025",
+     "informe": "WEF Future of Jobs 2025",
+     "enfoque": "talento",
+     "lectura": "Desde el empleo global: de cada 100 trabajadores, 59 necesitarían formación a 2030 y 11 probablemente no la recibirían. El 85 % de los empleadores prioriza recapacitar a su personal."
+    },
+    {
+     "informe_id": "onu-agenda-2030",
+     "informe": "Agenda 2030 (ONU)",
+     "enfoque": "agendas",
+     "lectura": "Desde la Agenda 2030: la meta 4.4 apunta a más jóvenes y adultos con competencias técnicas para el empleo y el emprendimiento."
+    },
+    {
+     "informe_id": "ocde-ia-adopcion-2026",
+     "informe": "OCDE AI Adoption 2026 (OECD AI Papers n.º 71)",
+     "enfoque": "competitividad",
+     "lectura": "Referencia internacional (OCDE): usar IA no es lo mismo que integrarla al trabajo central. Aun entre trabajadores universitarios en empleos muy expuestos, solo 18 % a 24 % dice que la IA le ayuda en tareas centrales. En países de menores ingresos, la formación insuficiente es una barrera mayor."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "mde-am",
+    "antioquia",
+    "colombia",
+    "latam",
+    "global",
+    "sub-valle-aburra",
+    "sub-uraba"
+   ]
+  },
+  {
+   "id": "r-conversion",
+   "titulo": "De la intención a la empresa: acompañar al universitario que ya está emprendiendo",
+   "tipo": "reto",
+   "eje_principal": "emprendimiento",
+   "vertical": null,
+   "horizonte": "Corto plazo (0-2 años)",
+   "pregunta": "¿Cómo logra el ecosistema que la alta intención emprendedora de los universitarios se convierta en empresas registradas, financiadas y sostenibles?",
+   "implicacion": "En Colombia el 31,9 % de los universitarios quiere fundar su empresa al graduarse (14,5 % en la muestra internacional) y el 25,9 % ya está dando pasos para crearla. Pero solo el 10,7 % de esos nacientes ha registrado el negocio y el 9,3 % ha buscado financiamiento externo; a quienes ya operan les preocupa quedarse sin dinero. La intención no es el cuello de botella: lo es el tramo entre la idea validada y la empresa. Los autores de GUESSS proponen rutas por etapa, capital semilla por hitos y coinversión.",
+   "hallazgos": [
+    "h-gu-1",
+    "h-gu-2",
+    "h-gu-3",
+    "h-gu-4",
+    "h-gu-5",
+    "h-gu-8",
+    "h-gu-9",
+    "h-gu-11",
+    "h-gu-12",
+    "h-m23-1",
+    "h-gei-3",
+    "h-isem-9",
+    "h-onu-4",
+    "h-onu-7",
+    "h-pd-7"
+   ],
+   "actores": [
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Rutas de acompañamiento por etapa y continuidad después del grado"
+    },
+    {
+     "tipologia": "apoyo",
+     "nombre": "Organizaciones de apoyo (incubadoras, aceleradoras)",
+     "rol": "Acompañar la validación con clientes y preparar para la inversión"
+    },
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Capital semilla con desembolsos por hitos y menos trámites"
+    },
+    {
+     "tipologia": "financiadores",
+     "nombre": "Financiadores (inversionistas, banca, fondos)",
+     "rol": "Coinversión y ángeles para la primera ronda"
+    },
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Ser primeros clientes y mentores de los proyectos de estudiantes"
+    },
+    {
+     "tipologia": "cajas",
+     "nombre": "Cajas de compensación",
+     "rol": "Formación emprendedora y crédito inicial"
+    },
+    {
+     "tipologia": "centros",
+     "nombre": "Centros de investigación y desarrollo",
+     "rol": "Laboratorios y asesoría en propiedad intelectual para pruebas de concepto"
+    },
+    {
+     "tipologia": "startups",
+     "nombre": "Startups y emprendedores",
+     "rol": "Mentoría entre pares y casos de éxito recientes"
+    },
+    {
+     "tipologia": "gobierno_nacional",
+     "nombre": "Gobierno nacional",
+     "rol": "Convocatorias de semilla con requisitos por etapa"
+    }
+   ],
+   "ideas_proyecto": [
+    "Ruta única de acompañamiento por etapa (explorar, preparar, operar) compartida entre universidades",
+    "Fondo de pruebas de concepto con desembolso por hitos verificables",
+    "Programa de empresas ancla como primeros clientes de proyectos de estudiantes"
+   ],
+   "senales_alerta": [
+    "La proporción de nacientes que registra su negocio no mejora en la próxima edición de GUESSS",
+    "Sube la intención pero no el número de empresas activas"
+   ],
+   "preguntas_decidir": [
+    "¿En qué etapa se pierden más proyectos: antes de validar, antes de registrar o antes de vender?",
+    "¿Qué hitos verificables deben activar el capital semilla?"
+   ],
+   "informes_ids": [
+    "geial-regional-2026",
+    "guesss-2025",
+    "isem-2025",
+    "modelo-emprendimiento-2023",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033"
+   ],
+   "n_informes": 4,
+   "alineado_marcos": [
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033"
+   ],
+   "alineado_agenda_2040": false,
+   "evidencia": "alta",
+   "enfoques": [
+    "ecosistema",
+    "agendas"
+   ],
+   "n_enfoques": 2,
+   "ods": [
+    {
+     "meta": "4.4",
+     "ods": "ODS 4",
+     "texto": "Más jóvenes y adultos con competencias técnicas y profesionales para el empleo y el emprendimiento"
+    },
+    {
+     "meta": "8.3",
+     "ods": "ODS 8",
+     "texto": "Políticas que apoyen el emprendimiento, la innovación y la formalización de las mipymes, con acceso a servicios financieros"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "guesss-2025",
+     "informe": "GUESSS Colombia 2025-2026",
+     "enfoque": "ecosistema",
+     "lectura": "Desde el estudiante: los autores recomiendan rutas por etapa, pequeños fondos de prueba de concepto y capital semilla por hitos, con ejemplos de India, Chile y Brasil."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "mde-am",
+    "antioquia",
+    "colombia"
+   ]
+  },
+  {
+   "id": "r-entorno-macro",
+   "titulo": "Innovar y financiar en un entorno macroeconómico más exigente",
+   "tipo": "desafio",
+   "eje_principal": "emprendimiento",
+   "vertical": null,
+   "horizonte": "Corto plazo (0-2 años)",
+   "pregunta": "¿Cómo protege Medellín el flujo de capital y la inversión en innovación mientras el entorno macro sigue siendo caro e incierto?",
+   "implicacion": "La OCDE proyecta para Colombia un crecimiento de 2,4 % en 2026 y 2,1 % en 2027, inflación de 5,7 % en abril de 2026 y una tasa de política que subiría a cerca de 12,75 % en el tercer trimestre. La inversión sigue débil por costos de financiamiento e incertidumbre. En el ecosistema, el reporte de startups ya mostraba el colapso del preseed y la iliquidez; con tasas altas pesan más los instrumentos que reducen riesgo (coinversión, garantías, venture debt). Además, el 61 % de las empresas colombianas considera desactualizada o inflexible la regulación.",
+   "hallazgos": [
+    "h-oecd-1",
+    "h-oecd-2",
+    "h-oecd-3",
+    "h-oecd-4",
+    "h-ctr-1",
+    "h-ctr-5",
+    "h-inc-4",
+    "h-isem-4",
+    "h-wef-6",
+    "h-idem-5",
+    "h-pd-4",
+    "h-onu-4",
+    "h-ide-5"
+   ],
+   "actores": [
+    {
+     "tipologia": "gobierno_nacional",
+     "nombre": "Gobierno nacional",
+     "rol": "Credibilidad fiscal, menor costo de la formalidad y estabilidad regulatoria"
+    },
+    {
+     "tipologia": "financiadores",
+     "nombre": "Financiadores (inversionistas, banca, fondos)",
+     "rol": "Instrumentos que reduzcan riesgo: venture debt, coinversión y capital por hitos"
+    },
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Sostener el presupuesto de innovación y comprar a startups locales"
+    },
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Garantías, compras públicas y Fondo Distrital de CTI como ancla"
+    },
+    {
+     "tipologia": "gremios",
+     "nombre": "Cámaras y agremiaciones",
+     "rol": "Representar a las empresas ante la incertidumbre regulatoria"
+    },
+    {
+     "tipologia": "apoyo",
+     "nombre": "Organizaciones de apoyo (incubadoras, aceleradoras)",
+     "rol": "Preparar a las startups para ciclos con capital más selectivo"
+    },
+    {
+     "tipologia": "startups",
+     "nombre": "Startups y emprendedores",
+     "rol": "Priorizar ingresos y eficiencia sobre crecimiento a cualquier costo"
+    }
+   ],
+   "ideas_proyecto": [
+    "Mesa trimestral de seguimiento de las condiciones de financiamiento para startups y pymes",
+    "Línea de garantías para venture debt de startups con ingresos",
+    "Protocolo de resiliencia financiera en los programas de aceleración"
+   ],
+   "senales_alerta": [
+    "La tasa de política se mantiene alta más allá de mediados de 2027",
+    "Aumentan las rondas puente o los cierres de startups en el siguiente reporte del ecosistema"
+   ],
+   "preguntas_decidir": [
+    "¿Qué instrumento reduce más riesgo con el menor costo público?",
+    "¿Qué cambia si el ajuste fiscal se retrasa?"
+   ],
+   "informes_ids": [
+    "ctr-2026",
+    "ide-2026",
+    "idem-2026",
+    "inc-2026",
+    "isem-2025",
+    "ocde-2026",
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033",
+    "wef-fow-2025"
+   ],
+   "n_informes": 7,
+   "alineado_marcos": [
+    "onu-agenda-2030",
+    "plan-decenal-cti-2033"
+   ],
+   "alineado_agenda_2040": false,
+   "evidencia": "alta",
+   "enfoques": [
+    "ecosistema",
+    "competitividad",
+    "talento",
+    "agendas"
+   ],
+   "n_enfoques": 4,
+   "ods": [
+    {
+     "meta": "8.3",
+     "ods": "ODS 8",
+     "texto": "Políticas que apoyen el emprendimiento, la innovación y la formalización de las mipymes, con acceso a servicios financieros"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "ocde-2026",
+     "informe": "OCDE Perspectivas Económicas 2026 (Colombia)",
+     "enfoque": "competitividad",
+     "lectura": "Desde la macroeconomía: crecimiento moderado, tasas altas e incertidumbre regulatoria condicionan la inversión privada; la OCDE pide credibilidad fiscal y menor costo de la formalidad."
+    },
+    {
+     "informe_id": "wef-fow-2025",
+     "informe": "WEF Future of Jobs 2025",
+     "enfoque": "talento",
+     "lectura": "Desde el empleo global: el 61 % de las empresas colombianas considera desactualizado o inflexible el marco regulatorio."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "mde-am",
+    "antioquia",
+    "colombia",
+    "latam"
+   ]
+  },
+  {
+   "id": "r-corredor",
+   "titulo": "Que la competitividad de Medellín arrastre a su corredor metropolitano y al Oriente",
+   "tipo": "reto",
+   "eje_principal": "innovación",
+   "vertical": null,
+   "horizonte": "Mediano plazo (2-4 años)",
+   "pregunta": "¿Cómo logra Medellín que el conocimiento, el talento y la infraestructura que concentra se compartan con Bello, Itagüí, Envigado y Rionegro, y no solo con su núcleo?",
+   "implicacion": "El ICC 2026 permite ver por primera vez cada municipio por separado. Medellín es segunda del país, pero su corredor es desigual: Envigado (puesto 8) y Rionegro (10) compiten en la parte alta, mientras Itagüí (20) y Bello (24) están en el medio. La brecha más grande está en innovación (de 4,20 en Medellín a 0,81 en Bello) y en infraestructura. Rionegro es primera del país en instituciones y segunda en mercado laboral, pero sin patentes ni formación TIC suficiente; la Agenda Antioquia 2040 lo ubica en el nodo que debe ser corazón de la innovación del departamento. Los promedios metropolitanos ocultaban estas diferencias. Este reto tiene un solo informe de diagnóstico (el ICC 2026): es una señal fuerte por la calidad del dato, pero hay que cruzarla con otras fuentes municipales antes de concluir. Nuevo (26-nov): el IMCA 2024 llega a los 125 municipios de Antioquia y confirma la concentración: 110 municipios tienen 0,0 en innovación y solo 15 son positivos; el Valle de Aburrá (19,2) y el Oriente (4,2) son las únicas subregiones con puntaje.",
+   "hallazgos": [
+    "h-icc26-1",
+    "h-icc26-2",
+    "h-icc26-7",
+    "h-icc26-8",
+    "h-icc26-9",
+    "h-icc26-10",
+    "h-icc26-11",
+    "h-icc26-12",
+    "h-icc26-13",
+    "h-icc26-14",
+    "h-icc26-15",
+    "h-icc26-16",
+    "h-ag-4",
+    "h-imca24-1",
+    "h-imca24-2",
+    "h-imca24-3",
+    "h-imca24-4"
+   ],
+   "actores": [
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Alcaldías de Medellín, Bello, Itagüí, Envigado y Rionegro y el Área Metropolitana: acordar metas comunes de innovación e infraestructura y compartir datos municipales"
+    },
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Extender programas, grupos de investigación y formación TIC a los municipios con menos capacidades (Bello e Itagüí) y conectar a Rionegro con la red de Medellín"
+    },
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Abrir retos de innovación y compras a proveedores y talento de todo el corredor, no solo de Medellín"
+    },
+    {
+     "tipologia": "centros",
+     "nombre": "Centros de investigación y desarrollo",
+     "rol": "Puentes de transferencia de tecnología entre los centros de Medellín y las empresas de Itagüí, Envigado, Bello y Rionegro"
+    },
+    {
+     "tipologia": "gremios",
+     "nombre": "Cámaras y agremiaciones",
+     "rol": "Cámaras y agremiaciones: tablero común de competitividad y convocatoria de empresas medianas del corredor"
+    },
+    {
+     "tipologia": "gobierno_nacional",
+     "nombre": "Gobierno nacional",
+     "rol": "Ajustar la oferta de ciencia, tecnología e innovación a ciudades intermedias y no solo a capitales"
+    }
+   ],
+   "ideas_proyecto": [
+    "Tablero compartido de competitividad del corredor Medellín-Valle de Aburrá-Rionegro, actualizado cada año con el ICC",
+    "Programa de formación TIC y reconversión con cupos en Bello e Itagüí, donde la brecha de talento es mayor",
+    "Ruta de innovación Medellín-Rionegro: pilotos con patentes, transferencia y colaboración entre universidades y empresas"
+   ],
+   "senales_alerta": [
+    "Itagüí y Bello siguen en el último tercio de innovación en el próximo ICC",
+    "Rionegro sigue en cero en patentes y modelos de utilidad",
+    "Los programas de innovación se siguen midiendo solo en Medellín"
+   ],
+   "preguntas_decidir": [
+    "¿Qué municipio tiene hoy la demanda empresarial más lista para absorber innovación de Medellín?",
+    "¿Quién coordina el corredor: el Área Metropolitana, una alianza de alcaldías o un ente nuevo?"
+   ],
+   "informes_ids": [
+    "agenda-antioquia-2040",
+    "icc-2026",
+    "imca-2024"
+   ],
+   "n_informes": 2,
+   "alineado_marcos": [
+    "agenda-antioquia-2040"
+   ],
+   "alineado_agenda_2040": true,
+   "evidencia": "media",
+   "enfoques": [
+    "competitividad",
+    "agendas"
+   ],
+   "n_enfoques": 2,
+   "ods": [],
+   "otros_enfoques": [
+    {
+     "informe_id": "agenda-antioquia-2040",
+     "informe": "Agenda Antioquia 2040",
+     "enfoque": "agendas",
+     "lectura": "Desde la agenda del departamento: el eje territorial asigna al Oriente el rol de corazón de la innovación y al Valle de Aburrá el de equilibrio de oferta y servicios. El ICC 2026 muestra que hoy esa visión depende de que Rionegro construya capacidad de investigación y transferencia, y de que el Valle de Aburrá reparta mejor sus capacidades entre municipios."
+    }
+   ],
+   "territorios": [
+    "mde-ciudad",
+    "bello",
+    "itagui",
+    "envigado",
+    "rionegro",
+    "antioquia",
+    "colombia",
+    "sub-valle-aburra",
+    "sub-oriente"
+   ]
+  },
+  {
+   "id": "r-subregiones",
+   "titulo": "Que el talento, la conectividad y la innovación no se queden solo en el Valle de Aburrá",
+   "tipo": "reto",
+   "eje_principal": "ciencia",
+   "vertical": null,
+   "horizonte": "Largo plazo (5+ años) con acciones de corto plazo",
+   "pregunta": "¿Cómo logra Antioquia que las ocho subregiones fuera del Valle de Aburrá tengan acceso a talento superior, conectividad y capacidades de innovación, y no solo el centro?",
+   "implicacion": "Las cifras de la serie Antioquia Cómo Vamos 2026 y del IMCA 2024 dibujan un departamento en dos velocidades. En 2025 el Valle de Aburrá tiene cobertura bruta de educación superior de 98,1 % y 51,4 % de tránsito inmediato; Suroeste (1,9 %), Nordeste (3,6 %) y Occidente (5,4 %) están muy lejos, y solo Magdalena Medio (50,6 %) se acerca en tránsito. La oferta que existe fuera del centro es muy distinta: en Magdalena Medio el 86,5 % de la matrícula es técnica y tecnológica, mientras en Norte el 91,8 % es remota. En innovación, 110 de 125 municipios tienen 0,0 en el IMCA, y en adopción TIC el Nordeste (10,2) está a 40 puntos del Valle de Aburrá (50,5). El reto no es solo llevar cupos: es que la oferta técnica, la conectividad y las empresas lleguen a cada subregión con vocaciones propias, como propone la Agenda Antioquia 2040. Lectura de NODO Medellín: el informe ACV (nueve archivos) cuenta como una fuente; el IMCA es la segunda, por eso la evidencia es media y conviene cruzar con una fuente de conectividad por subregión (la gráfica de conectividad de la serie ACV no se pudo cargar).",
+   "hallazgos": [
+    "h-acv26-valle-aburra",
+    "h-acv26-bajo-cauca",
+    "h-acv26-magdalena-medio",
+    "h-acv26-nordeste",
+    "h-acv26-norte",
+    "h-acv26-occidente",
+    "h-acv26-oriente",
+    "h-acv26-suroeste",
+    "h-acv26-uraba",
+    "h-acv26-retos-tyt",
+    "h-imca24-1",
+    "h-imca24-2",
+    "h-imca24-3",
+    "h-ag-4"
+   ],
+   "actores": [
+    {
+     "tipologia": "gobierno_local",
+     "nombre": "Gobierno local y regional",
+     "rol": "Gobernación y alcaldías: priorizar conectividad y formación técnica en las subregiones con menor tránsito a educación superior"
+    },
+    {
+     "tipologia": "universidades",
+     "nombre": "Universidades e instituciones de educación superior",
+     "rol": "Llevar programas, sedes y modalidad remota de calidad a Suroeste, Nordeste y Occidente, con prácticas en empresas locales"
+    },
+    {
+     "tipologia": "cajas",
+     "nombre": "Cajas de compensación",
+     "rol": "Aliarse con las alcaldías en becas, formación para el trabajo y espacios de emprendimiento fuera del Valle de Aburrá"
+    },
+    {
+     "tipologia": "empresas",
+     "nombre": "Empresas (ancla y medianas)",
+     "rol": "Abrir vacantes remotas y prácticas en subregiones, y apoyar formación técnica con las competencias que piden"
+    },
+    {
+     "tipologia": "gobierno_nacional",
+     "nombre": "Gobierno nacional",
+     "rol": "Cerrar la brecha de ancho de banda y cobertura móvil que muestra el IMCA en los municipios más rezagados"
+    },
+    {
+     "tipologia": "gremios",
+     "nombre": "Cámaras y agremiaciones",
+     "rol": "Mapear la vocación productiva de cada subregión para orientar qué formación técnica y tecnológica abrir"
+    }
+   ],
+   "ideas_proyecto": [
+    "Tablero subregional de talento y conectividad que combine tránsito a educación superior (ACV) con adopción TIC (IMCA), actualizado cada año",
+    "Rutas de formación técnica y tecnológica con prácticas en empresas de cada subregión, empezando por Suroeste, Nordeste y Occidente",
+    "Pilotos de educación superior remota con acompañamiento presencial en municipios con baja cobertura"
+   ],
+   "senales_alerta": [
+    "El tránsito inmediato de Nordeste y Norte sigue bajando (cayó en 2025 frente a 2024 en ambas)",
+    "La matrícula técnica y tecnológica de Antioquia sigue cayendo",
+    "El ancho de banda y la cobertura LTE municipal siguen por debajo de 20 puntos en el próximo IMCA"
+   ],
+   "preguntas_decidir": [
+    "¿Qué subregión tiene hoy la mejor combinación de demanda empresarial y oferta técnica para empezar?",
+    "¿Quién sostiene la formación remota con acompañamiento: universidades, cajas o el SENA?"
+   ],
+   "informes_ids": [
+    "acv-dinamica-laboral-2026",
+    "acv-retos-2026",
+    "agenda-antioquia-2040",
+    "imca-2024"
+   ],
+   "n_informes": 2,
+   "alineado_marcos": [
+    "agenda-antioquia-2040"
+   ],
+   "alineado_agenda_2040": true,
+   "evidencia": "media",
+   "enfoques": [
+    "talento",
+    "competitividad",
+    "agendas"
+   ],
+   "n_enfoques": 3,
+   "ods": [
+    {
+     "meta": "4.4",
+     "ods": "ODS 4",
+     "texto": "Más jóvenes y adultos con competencias técnicas y profesionales para el empleo y el emprendimiento"
+    },
+    {
+     "meta": "9.c",
+     "ods": "ODS 9",
+     "texto": "Acceso a la tecnología de la información y las comunicaciones y acceso universal y asequible a internet"
+    }
+   ],
+   "otros_enfoques": [
+    {
+     "informe_id": "agenda-antioquia-2040",
+     "informe": "Agenda Antioquia 2040",
+     "enfoque": "agendas",
+     "lectura": "Desde la agenda del departamento: el eje territorial busca equilibrio entre subregiones con vocaciones propias. Las cifras de talento e innovación muestran cuánto falta para que esa visión se cumpla fuera del Valle de Aburrá."
+    }
+   ],
+   "territorios": [
+    "antioquia",
+    "sub-valle-aburra",
+    "sub-bajo-cauca",
+    "sub-magdalena-medio",
+    "sub-nordeste",
+    "sub-norte",
+    "sub-occidente",
+    "sub-oriente",
+    "sub-suroeste",
+    "sub-uraba",
+    "mde-am"
+   ]
+  }
+ ]
+}

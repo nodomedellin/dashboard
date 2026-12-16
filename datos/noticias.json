@@ -1,0 +1,328 @@
+{
+ "meta": {
+  "esquema": [
+   "id",
+   "titular",
+   "medio_o_institucion",
+   "fecha",
+   "url",
+   "eje_principal",
+   "vertical",
+   "nivel_fuente",
+   "resumen_propio",
+   "respaldo_oficial",
+   "relevancia",
+   "actualiza",
+   "estado"
+  ],
+  "estados_validos": [
+   "aprobada",
+   "pendiente",
+   "descartada"
+  ],
+  "etiqueta_publica": "Noticia, no es dato oficial",
+  "nota": "Lote del 2026-11-12 fusionado. Campo retos_relacionados = interpretación de NODO Medellín. Lote Pulso CTI (19-nov) aprobado por solicitud de Vanessa. 2026-11-28: se agrega la nota MinCiencias–CEPAL, aprobada por Vanessa; el resto del lote de alertas del 28-nov (ITM–Vélez, Épica, estudio inDrive/Aurora, StartupBlink CSAI) queda fuera por decisión suya. 2026-12-02: se agrega la nota MinCiencias–Cumbre CAUCE 2026, autorizada por Vanessa; del resto de la alerta del 2-dic (Onde/500 Global, Alegra Pulso Pymes LATAM, AWS Colombia, señal del Concejo) no se carga nada por decisión suya. 2026-12-03: se agrega la nota consolidada de MinCiencias (regalías, talento regional y Misión de Sabios), autorizada por Vanessa; la nota del GII 2026 queda fuera porque el informe original ya está en la base; la nota CSAI de Ruta N no se carga. retos_relacionados queda vacío hasta que Vanessa defina el vínculo con retos.",
+  "actualizado": "2026-12-09"
+ },
+ "noticias": [
+  {
+   "id": "noticia-2026-11-11-palomma-ronda-14m",
+   "titular": "Fintech de Medellín levanta US$14 millones para llevar la IA y los servicios financieros al sector inmobiliario",
+   "medio_o_institucion": "Ruta N",
+   "fecha": "2026-11-11",
+   "url": "https://rutanmedellin.org/noticias/fintech-de-medell%C3%ADn-levanta-us14-millones-para-llevar-la-ia-y-los-servicios-financieros-al-sector-inmobiliario",
+   "nivel_fuente": "A",
+   "eje_principal": "emprendimiento",
+   "vertical": "fintech",
+   "ambito": "local",
+   "resumen_propio": "Palomma, startup nacida en Medellín que combina IA y servicios financieros para arriendos, anunció US$14 M entre sus rondas pre-Serie A y Serie A para lanzar nuevos productos financieros y expandirse internacionalmente.",
+   "respaldo_oficial": true,
+   "fuentes_secundarias": [
+    {
+     "medio": "El Colombiano",
+     "nivel": "B",
+     "fecha": "2026-11-11",
+     "url": "https://www.elcolombiano.com/negocios/palomma-fintech-medellin-14-millones-expansion-america-latina-BF43465217"
+    }
+   ],
+   "relevancia": "alta",
+   "criterio_relevancia": "b",
+   "actualiza": [
+    "hitos.json",
+    "instituciones.json (startups/financiadores)",
+    "Radar de tendencias"
+   ],
+   "estado": "aprobada",
+   "fecha_verificacion": "2026-11-12",
+   "retos_relacionados": [
+    "r-capital",
+    "r-ia",
+    "r-global"
+   ]
+  },
+  {
+   "id": "noticia-2026-11-11-horasis-global-summit-medellin",
+   "titular": "Medellín recibe el Horasis Global Summit: agenda académica y detalles del encuentro internacional",
+   "medio_o_institucion": "Valora Analitik",
+   "fecha": "2026-11-11",
+   "url": "https://www.valoraanalitik.com/medellin-recibe-el-horasis-global-summit-2026-agenda-academica-y-detalles-del-encuentro-internacional/",
+   "nivel_fuente": "B",
+   "eje_principal": "innovación",
+   "vertical": null,
+   "ambito": "internacional",
+   "resumen_propio": "Medellín es sede por primera vez en Colombia de esta cumbre internacional (10 al 12 de noviembre), con la Universidad de Medellín como sede académica y apoyo de la Alcaldía, Comfama y Fenalco Solidario, entre otros.",
+   "respaldo_oficial": false,
+   "nota_verificacion": "sin respaldo oficial: pendiente comunicado de Alcaldía de Medellín o Horasis",
+   "relevancia": "alta",
+   "criterio_relevancia": "e",
+   "actualiza": [
+    "hitos.json",
+    "Radar de tendencias"
+   ],
+   "estado": "aprobada",
+   "fecha_verificacion": "2026-11-12",
+   "retos_relacionados": [
+    "r-global"
+   ]
+  },
+  {
+   "id": "noticia-2026-11-18-ranking-oficial-innovacion-distrito",
+   "titular": "Ruta N publica el 1.er Ranking Oficial de Innovación del Distrito (Pulso CTI)",
+   "medio_o_institucion": "Ruta N",
+   "fecha": "2026-11-18",
+   "url": "https://rutanmedellin.org/centro-pensamiento/rankings",
+   "nivel_fuente": "A",
+   "eje_principal": "innovación",
+   "vertical": null,
+   "ambito": "local",
+   "resumen_propio": "Ruta N publica el primer ranking oficial de innovación de Medellín con 59 organizaciones (Pulso CTI 2025) de ocho segmentos: grupos empresariales, empresas grandes, medianas y pequeñas, universidades, clínicas y hospitales, centros de investigación y conglomerado público. Se miden en inversión, talento e innovación, y se destacan hasta cinco organizaciones por lectura en orden alfabético: es un grupo, no un podio.",
+   "respaldo_oficial": true,
+   "relevancia": "alta",
+   "criterio_relevancia": "a, e",
+   "actualiza": [
+    "hitos.json",
+    "indicadores.json",
+    "Radar de tendencias"
+   ],
+   "estado": "aprobada",
+   "fecha_verificacion": "2026-11-19",
+   "retos_relacionados": [
+    "r-medicion",
+    "r-conocimiento"
+   ],
+   "nota": "Listado de destacadas por segmento no extraíble (filtros dinámicos): dato no disponible, se pedirá a Ruta N."
+  },
+  {
+   "id": "noticia-2026-11-06-pulso-cti-81-ia",
+   "titular": "Pulso CTI: el 81 % de las empresas de Medellín planea incorporar IA en los próximos tres años",
+   "medio_o_institucion": "Ruta N",
+   "fecha": "2026-11-06",
+   "url": "https://rutanmedellin.org/noticias/pulso-cti-el-81-de-las-empresas-de-medell%C3%ADn-planea-incorporar-inteligencia-artificial-en-los-pr%C3%B3ximos-tres-a%C3%B1os",
+   "nivel_fuente": "A",
+   "eje_principal": "tecnología",
+   "vertical": "inteligencia artificial",
+   "ambito": "local",
+   "resumen_propio": "Adelanto de la radiografía CTI: según el diagnóstico de C4IR Medellín, 81 % de las empresas planea adoptar IA en tres años, 38 % ya la usa y 14 instituciones de educación superior la integran en sus programas.",
+   "respaldo_oficial": true,
+   "relevancia": "normal",
+   "actualiza": [
+    "indicadores.json",
+    "retos.json (r-ia)"
+   ],
+   "estado": "aprobada",
+   "fecha_verificacion": "2026-11-19",
+   "retos_relacionados": [
+    "r-ia"
+   ]
+  },
+  {
+   "id": "noticia-2026-11-04-iasp-generacion-tech",
+   "titular": "Medellín recibe premio internacional IASP Inspiring Solutions por Generación Tech",
+   "medio_o_institucion": "Ruta N",
+   "fecha": "2026-11-04",
+   "url": "https://rutanmedellin.org/noticias/medell%C3%ADn-fue-reconocida-con-premio-internacional-en-francia-por-su-programa-generaci%C3%B3n-tech-de-ruta-n",
+   "nivel_fuente": "A",
+   "eje_principal": "ciencia",
+   "vertical": "edtech",
+   "ambito": "internacional",
+   "resumen_propio": "El programa Generación Tech de Ruta N obtuvo el primer lugar en los premios IASP Inspiring Solutions, de la Asociación Internacional de Parques Científicos y Áreas de Innovación.",
+   "respaldo_oficial": true,
+   "relevancia": "alta",
+   "criterio_relevancia": "e",
+   "nota_verificacion": "La nota de Ruta N dice primer lugar. La Radiografía PDF lo describe como una de las diez Soluciones Inspiradoras (consistente con ser finalista entre diez). Se usa la nota.",
+   "actualiza": [
+    "hitos.json"
+   ],
+   "estado": "aprobada",
+   "fecha_verificacion": "2026-11-19",
+   "retos_relacionados": [
+    "r-talento",
+    "r-global"
+   ]
+  },
+  {
+   "id": "noticia-2026-11-03-ruta-n-sp-ventures",
+   "titular": "Ruta N compromete USD 750.000 en el fondo SP Ventures",
+   "medio_o_institucion": "Ruta N",
+   "fecha": "2026-11-03",
+   "url": "https://rutanmedellin.org/noticias/ruta-n-conecta-a-medell%C3%ADn-con-nueva-york-para-abrir-oportunidades-de-inversi%C3%B3n-para-fondos-de-la-ciudad",
+   "nivel_fuente": "A",
+   "eje_principal": "emprendimiento",
+   "vertical": null,
+   "ambito": "local",
+   "resumen_propio": "Ruta N abre oportunidades de inversión para fondos de la ciudad en Nueva York y se compromete con USD 750.000 en SP Ventures, fondo de impacto que invierte en empresas colombianas.",
+   "respaldo_oficial": true,
+   "relevancia": "normal",
+   "nota_verificacion": "Nota leída completa. La nota cita >USD 300 M de capital en 2026 y un fondo de Bancóldex de USD 16 M; el PDF de Pulso CTI dice USD 216 M (startups) y USD 15 M. Esas cifras NO se cargan como indicador hasta que Ruta N las concilie.",
+   "actualiza": [
+    "Radar de tendencias"
+   ],
+   "estado": "aprobada",
+   "fecha_verificacion": "2026-11-19",
+   "retos_relacionados": [
+    "r-capital"
+   ]
+  },
+  {
+   "id": "noticia-2026-11-26-ide-2026-prodem-gen",
+   "titular": "Prodem y GEN publican el IDE 2026: condiciones para el emprendimiento dinámico y nuevos escenarios de IA",
+   "medio_o_institucion": "Prodem (Universidad Nacional de General Sarmiento)",
+   "fecha": "2026-11-26",
+   "url": "https://prodem.ungs.edu.ar/publicaciones_prodem/ide-2026/",
+   "nivel_fuente": "A",
+   "eje_principal": "emprendimiento",
+   "vertical": "inteligencia artificial",
+   "ambito": "internacional",
+   "resumen_propio": "Prodem, con la Global Entrepreneurship Network, publica la edición 2025/2026 del Índice de Emprendimiento Dinámico: evalúa las condiciones en 52 países (12 latinoamericanos) y las cruza con la preparación para adoptar inteligencia artificial. Colombia ocupa el puesto 44.",
+   "respaldo_oficial": true,
+   "relevancia": "normal",
+   "nota_verificacion": "Página oficial de Prodem verificada el 27-nov-2026 (título y contenido coinciden con el informe cargado). La página no muestra fecha: el 26-nov-2026 se tomó de la publicación de Prodem en LinkedIn (no se cita como fuente) y fue confirmada por Vanessa Calle el 27-nov-2026.",
+   "actualiza": [
+    "Radar de tendencias",
+    "Informes (ide-2026)"
+   ],
+   "estado": "aprobada",
+   "fecha_verificacion": "2026-11-27",
+   "retos_relacionados": [
+    "r-ia",
+    "r-capital"
+   ]
+  },
+  {
+   "id": "noticia-2026-11-24-minciencias-cepal-inversion-ciencia",
+   "titular": "Colombia presentó ante la CEPAL su apuesta para incrementar la inversión en ciencia y convertir el conocimiento en un motor de desarrollo",
+   "medio_o_institucion": "Ministerio de Ciencia, Tecnología e Innovación (MinCiencias)",
+   "fecha": "2026-11-24",
+   "url": "https://minciencias.gov.co/sala_de_prensa/colombia-presento-ante-la-cepal-su-apuesta-para-incrementar-la-inversion-en-ciencia-y",
+   "nivel_fuente": "A",
+   "eje_principal": "ciencia",
+   "vertical": null,
+   "ambito": "nacional",
+   "resumen_propio": "En la quinta reunión de la Conferencia de Ciencia, Innovación y TIC de la CEPAL (Brasilia, 24 y 25 de noviembre), la ministra de Ciencia expuso la meta de llevar la inversión en I+D al 0,7 % del PIB en 2030 y la estructuración del Plan 10X, que busca multiplicar por diez la inversión privada en CTI. Señaló como retos la baja inversión actual (cerca de 0,3 % del PIB), que solo 2,7 % de los investigadores trabaja en empresas y la caída de Colombia en el Índice Mundial de Innovación. Propuso cuatro ámbitos de cooperación regional para la agenda 2027-2028 y presentó ocho agendas de I+D+i (IA y tecnologías emergentes, transición energética, agroinnovación y bioeconomía, salud y biotecnología, riesgo y resiliencia, transición demográfica, defensa y desarrollo social).",
+   "respaldo_oficial": true,
+   "relevancia": "alta",
+   "criterio_relevancia": "c",
+   "presencia_actores": "por confirmar: nota nacional, no menciona Medellín ni Antioquia",
+   "nota_verificacion": "Nota leída completa en el sitio de MinCiencias el 2026-11-28. El puesto 78 de Colombia en el GII 2026 coincide con el indicador vigente gii2026-colombia-posicion (sin conflicto). Los puestos 61 (2024) y 71 (2025), la meta de 0,7 % del PIB, el 0,3 % actual, los 25.800 investigadores y el 2,7 % en empresas son declaraciones del Ministerio en un comunicado: NO se cargan como indicador hasta tener informe de respaldo (p. ej. OMPI para el GII histórico).",
+   "actualiza": [
+    "Radar de tendencias"
+   ],
+   "estado": "aprobada",
+   "fecha_verificacion": "2026-11-28",
+   "retos_relacionados": [
+    "r-capital",
+    "r-conocimiento",
+    "r-global"
+   ]
+  },
+  {
+   "id": "noticia-2026-11-25-innpacta-2026",
+   "titular": "Cotecmar, Alpina, Postobón y Tincadia, entre los ganadores del Premio Innovación que INNpacta 2026",
+   "medio_o_institucion": "Portafolio",
+   "fecha": "2026-11-25",
+   "url": "https://www.portafolio.co/negocios/empresas/cotecmar-alpina-postobon-y-tincadia-entre-los-ganadores-del-premio-innovacion-que-innpacta-507063",
+   "nivel_fuente": "B",
+   "eje_principal": "innovación",
+   "vertical": null,
+   "ambito": "nacional",
+   "resumen_propio": "Connect, la red de innovación de Bogotá Región, entregó el 25 de noviembre la segunda edición del Premio de Innovación INNpacta, con 448 postulaciones de 327 organizaciones en nueve categorías. Ganaron, entre otros, Postobón (gran empresa), Fluvia (mipyme), Tincadia (startup), Monet (scaleup), la Universidad de La Sabana (institución de educación superior) y David Orrego López, de Alpina (investigador). En la categoría nueva de innovación abierta, Comfama, de Antioquia, ganó en gran empresa. Connect reporta que las organizaciones participantes declararon US$1.210 millones en ingresos por innovación en 2025 y que la proporción de iniciativas desarrolladas con aliados externos subió de 37 % a 56 %.",
+   "respaldo_oficial": "parcial",
+   "respaldo_detalle": "La página oficial de Connect (organizador) confirma el premio y sus categorías (landing.connectbogota.org/en/premioinnpacta/), pero las cifras de esta edición solo aparecen en la prensa. Connect no está en la lista de fuentes Nivel A del proyecto.",
+   "fuentes_secundarias": [
+    {
+     "medio": "El Nuevo Siglo (medio no listado en Nivel B)",
+     "nivel": "no listado",
+     "fecha": "2026-12-01",
+     "url": "https://www.elnuevosiglo.com.co/nacion/empresas-colombianas-lograron-us1210-millones-por-innovacion"
+    }
+   ],
+   "relevancia": "normal",
+   "nota_verificacion": "Notas leídas completas el 2026-12-01. Las cifras (US$1.210 millones, 448 postulaciones, 56 % con aliados) son declaraciones de Connect reproducidas por la prensa: NO se cargan como indicador. El Nuevo Siglo agrega que Antioquia concentró el 18 % de las postulaciones y Bogotá y Cundinamarca el 58 %; ese medio no es Nivel B, por eso no se usa como dato. El premio se llama INNpacta (Vanessa Calle lo mencionó como Impacta).",
+   "actualiza": [
+    "Radar de tendencias"
+   ],
+   "estado": "aprobada",
+   "fecha_verificacion": "2026-12-01",
+   "retos_relacionados": [
+    "r-innovacion-abierta",
+    "r-conocimiento"
+   ]
+  },
+  {
+   "id": "noticia-2026-12-01-minciencias-cumbre-cauce-2026",
+   "titular": "Colombia trazará una nueva ruta para la ciencia, la tecnología y la innovación en la Cumbre CAUCE 2026",
+   "medio_o_institucion": "Ministerio de Ciencia, Tecnología e Innovación (MinCiencias)",
+   "fecha": "2026-12-01",
+   "url": "https://minciencias.gov.co/sala_de_prensa/colombia-nueva-ruta-ciencia-cumbre-cauce-2026",
+   "nivel_fuente": "A",
+   "eje_principal": "ciencia",
+   "vertical": null,
+   "ambito": "nacional",
+   "resumen_propio": "MinCiencias anuncia que, en la Cumbre CAUCE 2026 (2 al 4 de diciembre, Villamaría, Caldas), la ministra Claudia Benavides Salazar presentará el Direccionamiento Estratégico Institucional 2026-2030 del sector, organizado en cuatro principios: Convocar, Conectar, Habilitar y Medir.",
+   "respaldo_oficial": true,
+   "relevancia": "alta",
+   "criterio_relevancia": "c",
+   "presencia_actores": "por confirmar: nota nacional, no menciona Medellín ni Antioquia",
+   "nota_verificacion": "Nota leída completa en el sitio de MinCiencias (01/12/2026). Es un anuncio previo a la presentación: no incluye cifras ni metas, por lo que no se carga ningún indicador. Pendiente revisar el documento del Direccionamiento Estratégico 2026-2030 cuando MinCiencias lo publique, para confirmar cómo toca a Medellín y Antioquia.",
+   "actualiza": [
+    "Radar de tendencias"
+   ],
+   "estado": "aprobada",
+   "fecha_verificacion": "2026-12-02",
+   "retos_relacionados": [
+    "r-conocimiento",
+    "r-global"
+   ]
+  },
+  {
+   "id": "noticia-2026-12-02-minciencias-regalias-talento-sabios",
+   "titular": "MinCiencias propone reorientar las regalías hacia la transferencia tecnológica, muestra la fuga de talento científico regional y retoma la Misión de Sabios",
+   "medio_o_institucion": "Ministerio de Ciencia, Tecnología e Innovación (MinCiencias)",
+   "fecha": "2026-12-02",
+   "url": "https://minciencias.gov.co/sala_de_prensa/minciencias-regalias-transferencia-tecnologica",
+   "urls_adicionales": [
+    "https://minciencias.gov.co/sala_de_prensa/talento-cientifico-regiones-colombia",
+    "https://minciencias.gov.co/sala_de_prensa/minciencias-retoma-el-legado-la-mision-sabios-para-hacer-del-conocimiento-el-motor"
+   ],
+   "nivel_fuente": "A",
+   "eje_principal": "ciencia",
+   "vertical": null,
+   "ambito": "nacional",
+   "resumen_propio": "En tres notas de prensa (2 y 3 de diciembre) el Ministerio de Ciencia plantea que solo el 3,3 % de los recursos de regalías analizados con corte a junio de 2026 llegó a transferencia tecnológica y propone subirlo a $20 de cada $100 en 2027-2028; muestra que 24 de 33 departamentos pierden talento científico en términos netos y que el 70,4 % de los doctorados se concentra en Bogotá, Antioquia y Valle del Cauca; y retoma la Misión de Sabios con la meta de 0,7 % del PIB en I+D a 2030.",
+   "respaldo_oficial": true,
+   "relevancia": "alta",
+   "criterio_relevancia": "c",
+   "presencia_actores": "Antioquia aparece dentro de los conjuntos de mayor atracción de talento y de mayor concentración de doctorados; las notas no dan cifras de Antioquia sola ni mencionan Medellín.",
+   "nota_verificacion": "Tres notas leídas completas en el sitio de MinCiencias. Cifras cargadas en indicadores.json (cauce2026-*) y en el reporte consolidado minciencias-cauce-2026 por decisión de Vanessa Calle (03-dic-2026). Conflictos marcados: seis agendas (esta nota) frente a ocho (nota ante la CEPAL, 24-nov); 25.850 investigadores frente a cerca de 25.800; la nota de la Misión de Sabios está fechada 30-nov y se publicó el 03-dic. La nota del GII 2026 de MinCiencias no se carga porque el informe original ya está en la base. Pendiente: documento completo del Direccionamiento Estratégico 2026-2030.",
+   "actualiza": [
+    "indicadores.json",
+    "hallazgos.json",
+    "informes.json",
+    "Radar de tendencias"
+   ],
+   "estado": "aprobada",
+   "fecha_verificacion": "2026-12-03",
+   "retos_relacionados": []
+  }
+ ]
+}

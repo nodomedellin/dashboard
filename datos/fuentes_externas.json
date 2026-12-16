@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "actualizado": "2026-12-10",
+  "nota": "Instituciones de Nivel A de la lista del proyecto, para orientar al visitante hacia dónde ampliar información FUERA del dashboard. No son datos del dashboard. El campo 'orientacion' es una guía general de qué suele publicar cada institución y debe verificarse en su sitio oficial; el campo 'url' solo se llena donde el dominio ya está verificado.",
+  "aprobado_por": "pendiente de revisión de Vanessa Calle"
+ },
+ "instituciones": [
+  {"id":"dane","nombre":"DANE","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Estadísticas oficiales del país: población, empleo, cuentas y producción por departamento."},
+  {"id":"mincit","nombre":"MinCIT (Ministerio de Comercio, Industria y Turismo)","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Perfiles económicos y de comercio por departamento, y política de industria y comercio."},
+  {"id":"minciencias","nombre":"MinCiencias","nivel":"A","url":"https://minciencias.gov.co","estado":"verificada","orientacion":"Política, convocatorias y medición de ciencia, tecnología e innovación."},
+  {"id":"mintic","nombre":"MinTIC","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Conectividad, transformación digital y talento digital."},
+  {"id":"innpulsa","nombre":"iNNpulsa","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Programas y convocatorias de emprendimiento e innovación empresarial."},
+  {"id":"supersociedades","nombre":"Superintendencia de Sociedades","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Información financiera y empresarial de las sociedades del país."},
+  {"id":"confecamaras","nombre":"Confecámaras","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Dinámica de creación y cierre de empresas y registros mercantiles."},
+  {"id":"procolombia","nombre":"ProColombia","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Exportaciones, inversión extranjera y turismo internacional."},
+  {"id":"analdex","nombre":"Analdex","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Comercio exterior y exportadores."},
+  {"id":"ascun","nombre":"ASCUN","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Educación superior y universidades del país."},
+  {"id":"ocde","nombre":"OCDE","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Comparaciones internacionales de política económica y de innovación."},
+  {"id":"ruta-n","nombre":"Ruta N","nivel":"A","url":"https://rutanmedellin.org","estado":"verificada","orientacion":"Innovación y CTI del Distrito de Medellín: ranking, Pulso CTI y radiografía."},
+  {"id":"aci","nombre":"ACI Medellín","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Cooperación e inversión internacional de Medellín y la región."},
+  {"id":"alcaldia","nombre":"Alcaldía de Medellín y sus secretarías","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Políticas, programas y cifras del gobierno de la ciudad."},
+  {"id":"gobernacion","nombre":"Gobernación de Antioquia","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Políticas, programas y cifras del departamento."},
+  {"id":"ccma","nombre":"Cámara de Comercio de Medellín para Antioquia (CCMA)","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Empresas, emprendimiento y programas empresariales en Medellín y Antioquia."},
+  {"id":"proantioquia","nombre":"Proantioquia","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Desarrollo regional y agendas público-privadas de Antioquia."},
+  {"id":"mcv","nombre":"Medellín Cómo Vamos","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Seguimiento a la calidad de vida y retos de la ciudad."},
+  {"id":"acv","nombre":"Antioquia Cómo Vamos","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Seguimiento a la calidad de vida y retos de las subregiones de Antioquia."},
+  {"id":"andi","nombre":"ANDI","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Industria y gremios empresariales: informes publicados."},
+  {"id":"fenalco","nombre":"Fenalco","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Comercio y servicios: solo informes publicados."},
+  {"id":"comfama","nombre":"Comfama","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Programas y servicios de una caja de compensación en Antioquia."},
+  {"id":"comfenalco","nombre":"Comfenalco Antioquia","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Programas y servicios de una caja de compensación en Antioquia."},
+  {"id":"buro","nombre":"Buró de Convenciones y Visitantes de Medellín","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Eventos y turismo de negocios en Medellín."},
+  {"id":"universidades","nombre":"Universidades y centros de investigación (informes propios)","nivel":"A","url":null,"estado":"por_verificar","orientacion":"Investigación, observatorios y estudios publicados por las propias instituciones."}
+ ]
+}

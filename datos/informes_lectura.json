@@ -1,0 +1,1013 @@
+{
+ "meta": {
+  "actualizado": "2026-12-14",
+  "desglose": {
+   "informes": 35,
+   "modelos": 1,
+   "instrumentos": 1,
+   "total": 37
+  },
+  "nota_tipo_documento": "tipo_documento: 'informe' (publicación de diagnóstico, índice o marco de política), 'modelo' (propuesta metodológica, no es un informe) o 'instrumento' (herramienta de medición con datos propios, no es un informe). El conteo público de informes usa solo tipo_documento='informe'.",
+  "nota_categoria": "categoria: año de edición (2024, 2025, 2026) o 'marco' para marcos de política y modelos (Agenda 2030 de la ONU, Agenda Antioquia 2040 y el modelo de emprendimiento universitario 2023). Lo usa el filtro de año de la base de conocimiento."
+ },
+ "informes": [
+  {
+   "id": "ctr-2026",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "Colombia Tech Report 2025-2026",
+   "entidad": "Colombia Tech Report (organización editora por confirmar en el documento)",
+   "edicion": "5.ª edición, datos 2025",
+   "cobertura": "nacional con desagregación por ciudades",
+   "territorios_id": [
+    "colombia",
+    "mde-ciudad"
+   ],
+   "aborda": "Quinta edición del reporte del ecosistema de startups de Colombia: capital, sectores, ciudades, inversionistas y brechas estructurales.",
+   "por_que_estudiarlo": "Para inversionistas, startups y diseñadores de programas que necesiten entender el capital y la liquidez.",
+   "util_para": [
+    "financiadores",
+    "startups",
+    "apoyo",
+    "empresas"
+   ],
+   "n_hallazgos": 6,
+   "archivo": "informes/Colombia Tech Report CTR 2026.txt",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2025"
+  },
+  {
+   "id": "geial-2025",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "Reporte GEIAL 2025: Emprendimiento dinámico en América Latina",
+   "entidad": "Ecosistemas GEIAL (Hugo Kantis, Juan Federico)",
+   "edicion": "2025",
+   "cobertura": "regional (América Latina)",
+   "territorios_id": [
+    "latam"
+   ],
+   "aborda": "Compara cerca de 40 ecosistemas de emprendimiento dinámico de América Latina y explica cómo se construyen ecosistemas de alto desempeño.",
+   "por_que_estudiarlo": "Para posicionar a Medellín frente a otras ciudades de la región.",
+   "util_para": [
+    "apoyo",
+    "gobierno_local",
+    "universidades"
+   ],
+   "n_hallazgos": 1,
+   "archivo": "informes/GEIAL 2025.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2025"
+  },
+  {
+   "id": "geial-regional-2026",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "GPS GEIAL 2026",
+   "entidad": "Ecosistemas GEIAL (Hugo Kantis, Juan Federico)",
+   "edicion": "2026",
+   "cobertura": "regional (América Latina) con ciudades",
+   "territorios_id": [
+    "latam",
+    "mde-ciudad"
+   ],
+   "aborda": "Diagnóstico detallado por dimensiones de los ecosistemas latinoamericanos, con foco en universidades, financiamiento, regulaciones e inteligencia artificial.",
+   "por_que_estudiarlo": "Para decidir qué dimensión del ecosistema fortalecer primero y aprender de otras ciudades.",
+   "util_para": [
+    "apoyo",
+    "universidades",
+    "gobierno_local",
+    "financiadores"
+   ],
+   "n_hallazgos": 7,
+   "archivo": "informes/GEIAL Regional 2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2026"
+  },
+  {
+   "id": "gem-2025",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "GEM 2025/2026 Global Report",
+   "entidad": "Global Entrepreneurship Monitor (GEM)",
+   "edicion": "2025/2026",
+   "cobertura": "global (por país)",
+   "territorios_id": [
+    "global"
+   ],
+   "aborda": "Informe global del Global Entrepreneurship Monitor sobre actitudes y actividad emprendedora por economía.",
+   "por_que_estudiarlo": "Aún sin datos de Colombia en el documento cargado. Se usará cuando se agregue el informe nacional.",
+   "util_para": [
+    "gobierno_nacional",
+    "universidades"
+   ],
+   "n_hallazgos": 0,
+   "archivo": "informes/GEM 2025 2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2026"
+  },
+  {
+   "id": "gii-2026",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "Global Innovation Index 2026",
+   "entidad": "WIPO (OMPI)",
+   "edicion": "2026",
+   "cobertura": "global (por país)",
+   "territorios_id": [
+    "global",
+    "colombia"
+   ],
+   "aborda": "Ranking mundial de capacidades y resultados de innovación por país, con análisis regional de América Latina.",
+   "por_que_estudiarlo": "Para ubicar a Colombia frente al mundo y entender las debilidades regionales de innovación.",
+   "util_para": [
+    "gobierno_nacional",
+    "centros",
+    "universidades"
+   ],
+   "n_hallazgos": 2,
+   "archivo": "informes/Global Innovation Index GII 2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2026"
+  },
+  {
+   "id": "icc-2025",
+   "enfoque": "competitividad",
+   "enfoque_nombre": "Competitividad y economía",
+   "rol": "diagnostico",
+   "titulo": "Índice de Competitividad de Ciudades (ICC) 2025",
+   "entidad": "Consejo Privado de Competitividad",
+   "edicion": "2025",
+   "cobertura": "nacional (ciudades y áreas metropolitanas)",
+   "territorios_id": [
+    "mde-am"
+   ],
+   "aborda": "Compara la competitividad de ciudades colombianas en 13 pilares: instituciones, infraestructura, talento, mercados e innovación.",
+   "por_que_estudiarlo": "Para argumentar inversiones y priorizar brechas urbanas con datos comparables.",
+   "util_para": [
+    "gobierno_local",
+    "gremios",
+    "empresas"
+   ],
+   "n_hallazgos": 7,
+   "archivo": "informes/ICC_2025_Informe.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2025"
+  },
+  {
+   "id": "idc-2026",
+   "enfoque": "competitividad",
+   "enfoque_nombre": "Competitividad y economía",
+   "rol": "diagnostico",
+   "titulo": "Índice Departamental de Competitividad (IDC) 2026",
+   "entidad": "Consejo Privado de Competitividad",
+   "edicion": "2026",
+   "cobertura": "nacional (departamentos)",
+   "territorios_id": [
+    "antioquia"
+   ],
+   "aborda": "Compara la competitividad de los departamentos del país en los mismos 13 pilares del índice de ciudades.",
+   "por_que_estudiarlo": "Para ubicar a Antioquia frente a otros departamentos y a sus regiones.",
+   "util_para": [
+    "gobierno_local",
+    "gobierno_nacional",
+    "gremios"
+   ],
+   "n_hallazgos": 4,
+   "archivo": "informes/IDC_2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2026"
+  },
+  {
+   "id": "iese-2026",
+   "enfoque": "ciudad",
+   "enfoque_nombre": "Ciudad inteligente y sostenible",
+   "rol": "diagnostico",
+   "titulo": "Índice IESE Cities in Motion 2026",
+   "entidad": "IESE Business School",
+   "edicion": "2026",
+   "cobertura": "global (ciudades)",
+   "territorios_id": [
+    "mde-ciudad"
+   ],
+   "aborda": "Ranking mundial de ciudades con mirada de sostenibilidad y calidad de vida en nueve dimensiones.",
+   "por_que_estudiarlo": "Para evaluar planificación urbana y proyección internacional.",
+   "util_para": [
+    "gobierno_local",
+    "empresas"
+   ],
+   "n_hallazgos": 1,
+   "archivo": "informes/IESE 2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2026"
+  },
+  {
+   "id": "inc-2026",
+   "enfoque": "competitividad",
+   "enfoque_nombre": "Competitividad y economía",
+   "rol": "diagnostico",
+   "titulo": "Informe Nacional de Competitividad 2026-2027",
+   "entidad": "Consejo Privado de Competitividad",
+   "edicion": "2026-2027",
+   "cobertura": "nacional",
+   "territorios_id": [
+    "colombia"
+   ],
+   "aborda": "Balance de 20 años de competitividad del país con prioridades de política para 2026-2030, incluidos ciencia, tecnología, innovación, financiamiento y crecimiento verde.",
+   "por_que_estudiarlo": "Para entender las prioridades nacionales con las que deben alinearse proyectos y propuestas.",
+   "util_para": [
+    "gobierno_nacional",
+    "gremios",
+    "empresas",
+    "centros"
+   ],
+   "n_hallazgos": 5,
+   "archivo": "informes/INC-2026_Informe.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2026"
+  },
+  {
+   "id": "isem-2025",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "Índice Subnacional de Emprendimiento (ISEM) 2025",
+   "entidad": "Fundación Bolívar Davivienda y Universidad del Rosario (SCORE)",
+   "edicion": "2025",
+   "cobertura": "nacional (ciudades y áreas metropolitanas)",
+   "territorios_id": [
+    "mde-am"
+   ],
+   "aborda": "Mide el emprendimiento en 23 ciudades y áreas metropolitanas de Colombia con 58 indicadores y 8 pilares. Incluye recomendaciones de política sobre información, inversión de impacto y formación emprendedora.",
+   "por_que_estudiarlo": "Si tu institución diseña programas de emprendimiento o busca comparar a Medellín con otras ciudades del país.",
+   "util_para": [
+    "gobierno_local",
+    "apoyo",
+    "financiadores",
+    "universidades"
+   ],
+   "n_hallazgos": 9,
+   "archivo": "informes/ISEM_2025.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2025"
+  },
+  {
+   "id": "lavca-2025",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "Startup Ecosystem Insights 2025",
+   "entidad": "LAVCA",
+   "edicion": "2025",
+   "cobertura": "regional (América Latina) con ciudades",
+   "territorios_id": [
+    "latam",
+    "mde-ciudad"
+   ],
+   "aborda": "Panorama del capital de riesgo y los ecosistemas de startups de América Latina, con ranking de ciudades por rondas.",
+   "por_que_estudiarlo": "Para entender dónde está el capital de la región.",
+   "util_para": [
+    "financiadores",
+    "startups"
+   ],
+   "n_hallazgos": 1,
+   "archivo": "informes/LAVCA_Startup-Ecosystem-Insights_2025.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2025"
+  },
+  {
+   "id": "brechas-genero-2026",
+   "enfoque": "competitividad",
+   "enfoque_nombre": "Competitividad y economía",
+   "rol": "diagnostico",
+   "titulo": "Medición Subregional de Brechas de Género 2026",
+   "entidad": "Universidad del Rosario (SCORE)",
+   "edicion": "2026",
+   "cobertura": "nacional (departamentos)",
+   "territorios_id": [
+    "antioquia"
+   ],
+   "aborda": "Mide las brechas de género por departamento en 6 pilares y 70 indicadores, entre ellos mercados, liderazgo y educación.",
+   "por_que_estudiarlo": "Para incorporar enfoque de género en programas de emprendimiento y educación.",
+   "util_para": [
+    "gobierno_local",
+    "cajas",
+    "apoyo",
+    "universidades"
+   ],
+   "n_hallazgos": 4,
+   "archivo": "informes/Medicion-Subregional-de-Brechas-de-Genero-2026-1.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2026"
+  },
+  {
+   "id": "modelo-emprendimiento-2023",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "Modelo para el fortalecimiento del emprendimiento universitario mediante la articulación entre IES y la estrategia local de desarrollo",
+   "entidad": "Alcaldía de Medellín e IES participantes (entidad editora por confirmar en el documento)",
+   "edicion": "2023",
+   "cobertura": "local (Medellín / Valle de Aburrá)",
+   "territorios_id": [
+    "mde-am"
+   ],
+   "aborda": "Modelo para fortalecer el emprendimiento universitario en Medellín, construido con instituciones de educación superior de la ciudad.",
+   "por_que_estudiarlo": "Para universidades y entidades que quieran articular emprendimiento con la ciudad.",
+   "util_para": [
+    "universidades",
+    "gobierno_local",
+    "apoyo"
+   ],
+   "n_hallazgos": 2,
+   "archivo": "informes/Modelo_de_emprendimiento_2023_digital.md",
+   "tipo_documento": "modelo",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "marco"
+  },
+  {
+   "id": "oxford-gci-2026",
+   "enfoque": "ciudad",
+   "enfoque_nombre": "Ciudad inteligente y sostenible",
+   "rol": "diagnostico",
+   "titulo": "Global Cities Index 2026",
+   "entidad": "Oxford Economics",
+   "edicion": "2026",
+   "cobertura": "global (ciudades)",
+   "territorios_id": [
+    "mde-ciudad"
+   ],
+   "aborda": "Ranking mundial de ciudades en cinco dimensiones: economía, capital humano, calidad de vida, ambiente y gobernanza.",
+   "por_que_estudiarlo": "Para ver la competitividad global de la ciudad en visión integral.",
+   "util_para": [
+    "gobierno_local",
+    "gremios",
+    "empresas"
+   ],
+   "n_hallazgos": 1,
+   "archivo": "informes/Oxford_Economics_2026_Global_Cities Index.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2026"
+  },
+  {
+   "id": "imd-smartcity-2026",
+   "enfoque": "ciudad",
+   "enfoque_nombre": "Ciudad inteligente y sostenible",
+   "rol": "diagnostico",
+   "titulo": "IMD Smart City Index 2026",
+   "entidad": "IMD World Competitiveness Center",
+   "edicion": "2026",
+   "cobertura": "global (ciudades)",
+   "territorios_id": [
+    "mde-ciudad"
+   ],
+   "aborda": "Ranking mundial de ciudades inteligentes según percepción de sus habitantes sobre tecnología y calidad de vida.",
+   "por_que_estudiarlo": "Para evaluar agenda de ciudad inteligente y servicios digitales.",
+   "util_para": [
+    "gobierno_local",
+    "empresas"
+   ],
+   "n_hallazgos": 1,
+   "archivo": "informes/SmartCityIndex-2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2026"
+  },
+  {
+   "id": "startupblink-2026",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "Global Startup Ecosystem Index 2026",
+   "entidad": "StartupBlink",
+   "edicion": "2026",
+   "cobertura": "global (ciudades)",
+   "territorios_id": [
+    "mde-ciudad"
+   ],
+   "aborda": "Ranking mundial de ecosistemas de startups por país y ciudad, con estudios de caso de Colombia.",
+   "por_que_estudiarlo": "Para visibilidad internacional y atracción de inversión.",
+   "util_para": [
+    "gobierno_local",
+    "startups",
+    "apoyo"
+   ],
+   "n_hallazgos": 3,
+   "archivo": "informes/StartupBlink 2026_GSEI.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-10",
+   "categoria": "2026"
+  },
+  {
+   "id": "idem-2026",
+   "enfoque": "competitividad",
+   "enfoque_nombre": "Competitividad y economía",
+   "rol": "diagnostico",
+   "titulo": "Índice de Desempeño de la Empresa Micro (IDEM) 2026",
+   "entidad": "Centro de Estudios de la Empresa Micro (CEM), con Cámara de Comercio Aburrá Sur, Cámara de Comercio de Medellín para Antioquia, Comfama, Interactuar, FGA y Universidad Pontificia Bolivariana",
+   "edicion": "noviembre de 2026 (Encuesta de la Empresa Micro Antioquia 2025)",
+   "cobertura": "Antioquia (nueve subregiones)",
+   "territorios_id": [
+    "antioquia"
+   ],
+   "aborda": "Mide el desempeño de la empresa micro de Antioquia en cinco pilares (operación, adopción digital, formalización, acceso financiero y entorno institucional) a partir de la Encuesta de la Empresa Micro 2025, con recomendaciones de política.",
+   "por_que_estudiarlo": "Si tu institución trabaja con microempresas o diseña programas de formalización, digitalización o crédito. Es la mirada de la base del tejido empresarial, que los demás informes casi no cubren.",
+   "util_para": [
+    "cajas",
+    "gremios",
+    "gobierno_local",
+    "financiadores",
+    "apoyo"
+   ],
+   "n_hallazgos": 8,
+   "archivo": "informes/IDEM-2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-12",
+   "categoria": "2026"
+  },
+  {
+   "id": "agenda-antioquia-2040",
+   "enfoque": "agendas",
+   "enfoque_nombre": "Planes y agendas de desarrollo",
+   "rol": "marco",
+   "titulo": "Agenda Antioquia 2040: Plan Estratégico",
+   "entidad": "Gobernación de Antioquia, Departamento Administrativo de Planeación (Agenda Antioquia 2040)",
+   "edicion": "por confirmar en el documento",
+   "cobertura": "Antioquia (departamental, con nodos territoriales)",
+   "territorios_id": [
+    "antioquia"
+   ],
+   "aborda": "Plan estratégico de largo plazo del departamento: seis pilares, 25 movilizadores y 115 rutas, con ciencia, tecnología e innovación, emprendimiento, educación y acción climática como apuestas.",
+   "por_que_estudiarlo": "Para alinear proyectos con la visión del departamento y los roles de cada nodo territorial. Es un plan, no un informe de cifras: el detalle de las rutas de CTI está fuera del documento.",
+   "util_para": [
+    "gobierno_local",
+    "gobierno_nacional",
+    "universidades",
+    "empresas",
+    "gremios"
+   ],
+   "n_hallazgos": 7,
+   "archivo": "informes/Agenda-Antioquia-2040.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-12",
+   "categoria": "marco"
+  },
+  {
+   "id": "ocde-2026",
+   "enfoque": "competitividad",
+   "enfoque_nombre": "Competitividad y economía",
+   "rol": "diagnostico",
+   "titulo": "Perspectivas Económicas de la OCDE: Colombia",
+   "entidad": "OCDE (Perspectivas Económicas, base de datos EO 119)",
+   "edicion": "2026",
+   "cobertura": "Colombia (nacional)",
+   "territorios_id": [
+    "colombia"
+   ],
+   "aborda": "Capítulo de Colombia de las Perspectivas Económicas de la OCDE: proyecciones de crecimiento, inflación, tasa de política, inversión y recomendaciones para 2026 y 2027.",
+   "por_que_estudiarlo": "Para entender el entorno macroeconómico que condiciona el costo del capital, la inversión privada y la formalización. Es una proyección, no un balance de ciencia y tecnología.",
+   "util_para": [
+    "gobierno_nacional",
+    "financiadores",
+    "gremios",
+    "empresas"
+   ],
+   "n_hallazgos": 5,
+   "archivo": "informes/Colombia_OCDE_2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-12",
+   "categoria": "2026"
+  },
+  {
+   "id": "guesss-2025",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "El espíritu emprendedor de los estudiantes universitarios en Colombia: GUESSS Colombia 2025-2026",
+   "entidad": "Universidad EAFIT, proyecto GUESSS Colombia (Martins, Pérez y López)",
+   "edicion": "Quinta edición, 2026",
+   "cobertura": "Colombia (nueve regiones, incluida Antioquia) con comparación internacional",
+   "territorios_id": [
+    "colombia",
+    "antioquia",
+    "global"
+   ],
+   "aborda": "Encuesta a 9.835 estudiantes de 49 instituciones de educación superior de nueve regiones sobre intención y actividad emprendedora, entorno universitario, orientación emprendedora y brechas de género, con comparación frente a 65 países.",
+   "por_que_estudiarlo": "Para diseñar rutas de acompañamiento al emprendimiento universitario y ver dónde se pierde el paso de la idea a la empresa. Es la mirada de la demanda: el estudiante.",
+   "util_para": [
+    "universidades",
+    "apoyo",
+    "gobierno_local",
+    "financiadores",
+    "cajas"
+   ],
+   "n_hallazgos": 12,
+   "archivo": "informes/GUESSS_Report_2025_Colombia_es.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-12",
+   "categoria": "2026"
+  },
+  {
+   "id": "onu-agenda-2030",
+   "enfoque": "agendas",
+   "enfoque_nombre": "Planes y agendas de desarrollo",
+   "rol": "marco",
+   "titulo": "Transformar nuestro mundo: la Agenda 2030 para el Desarrollo Sostenible",
+   "entidad": "Naciones Unidas, Asamblea General (A/70/L.1)",
+   "edicion": "Septiembre de 2015",
+   "cobertura": "Global",
+   "territorios_id": [
+    "global"
+   ],
+   "aborda": "Resolución de la Asamblea General de la ONU que adopta los 17 Objetivos de Desarrollo Sostenible y sus 169 metas a 2030, con metas sobre innovación, emprendimiento, talento y cooperación en ciencia, tecnología e innovación.",
+   "por_que_estudiarlo": "Para alinear proyectos y propuestas con el lenguaje global que usan cooperantes y banca multilateral. Es un marco, no un informe de cifras: no suma al nivel de evidencia de los retos.",
+   "util_para": [
+    "gobierno_local",
+    "gobierno_nacional",
+    "universidades",
+    "empresas",
+    "gremios"
+   ],
+   "n_hallazgos": 11,
+   "archivo": "informes/ONU-Agenda-2030.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-12",
+   "categoria": "marco"
+  },
+  {
+   "id": "plan-decenal-cti-2033",
+   "enfoque": "agendas",
+   "enfoque_nombre": "Planes y agendas de desarrollo",
+   "rol": "marco",
+   "titulo": "Plan del Sistema Distrital de Ciencia, Tecnología e Innovación para la Sostenibilidad 2024-2033 (Plan Decenal de CTI)",
+   "entidad": "Distrito de CTI de Medellín, Secretaría de Desarrollo Económico (con apoyo del Centro de Ciencia y Tecnología de Antioquia)",
+   "edicion": "Horizonte 2024-2033 (fecha de edición no visible en el documento)",
+   "cobertura": "Medellín (Distrito Especial de CTI)",
+   "territorios_id": [
+    "mde-ciudad"
+   ],
+   "aborda": "Plan del Sistema Distrital de CTI para la Sostenibilidad 2024-2033: visión, cuatro áreas estratégicas, 20 trayectorias de cambio, indicadores y gestión del plan en el Distrito Especial de CTI de Medellín.",
+   "por_que_estudiarlo": "Para alinear proyectos con la política de CTI de la ciudad y saber qué trayectoria atiende cada iniciativa. Es un plan, no un informe de cifras: no suma al nivel de evidencia de los retos.",
+   "util_para": [
+    "gobierno_local",
+    "centros",
+    "universidades",
+    "apoyo",
+    "empresas"
+   ],
+   "n_hallazgos": 9,
+   "archivo": "informes/Plan Decenal CTI_MDE 2024 2033.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-12",
+   "categoria": "2024"
+  },
+  {
+   "id": "pmdi-2035",
+   "enfoque": "ciudad",
+   "enfoque_nombre": "Ciudad inteligente y sostenible",
+   "rol": "diagnostico",
+   "titulo": "Plan Maestro de Distrito Inteligente (PMDI) 2026-2035",
+   "entidad": "Distrito Especial de CTI de Medellín (la entidad autora no aparece explícita en el documento cargado)",
+   "edicion": "2026",
+   "cobertura": "Medellín (Distrito)",
+   "territorios_id": [
+    "mde-ciudad",
+    "global"
+   ],
+   "aborda": "Plan Maestro de Distrito Inteligente 2026-2035: diagnóstico de 180 proyectos tecnológicos del Distrito, seis misiones, modelo de gobernanza, infraestructura de datos y estrategia de financiación.",
+   "por_que_estudiarlo": "Para entender cómo se organiza la ciudad para ejecutar su agenda de CTI y dónde están sus cuellos de botella: datos, duplicidades, sostenibilidad financiera y medición. Mezcla diagnóstico con plan.",
+   "util_para": [
+    "gobierno_local",
+    "centros",
+    "universidades",
+    "startups",
+    "empresas"
+   ],
+   "n_hallazgos": 13,
+   "archivo": "informes/PMDI 2026-2035.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-12",
+   "categoria": "2026"
+  },
+  {
+   "id": "wef-fow-2025",
+   "enfoque": "talento",
+   "enfoque_nombre": "Talento y futuro del trabajo",
+   "rol": "diagnostico",
+   "titulo": "The Future of Jobs Report 2025",
+   "entidad": "World Economic Forum",
+   "edicion": "Enero de 2025",
+   "cobertura": "Global (55 economías), con perfiles de Colombia y de América Latina",
+   "territorios_id": [
+    "global",
+    "latam",
+    "colombia"
+   ],
+   "aborda": "Encuesta global del Foro Económico Mundial a empleadores sobre empleos y habilidades a 2030, con perfiles de 55 economías, entre ellas Colombia y la región de América Latina.",
+   "por_que_estudiarlo": "Para anticipar qué habilidades pedirán las empresas y diseñar formación continua. Son percepciones de empleadores encuestados, no mediciones del mercado laboral de Medellín.",
+   "util_para": [
+    "empresas",
+    "universidades",
+    "cajas",
+    "gobierno_local",
+    "gremios"
+   ],
+   "n_hallazgos": 8,
+   "archivo": "informes/WEF_Future_of_Jobs_Report_2025.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-12",
+   "categoria": "2025"
+  },
+  {
+   "id": "icc-2026",
+   "enfoque": "competitividad",
+   "enfoque_nombre": "Competitividad y economía",
+   "rol": "diagnostico",
+   "titulo": "Índice de Competitividad de Ciudades (ICC) 2026",
+   "entidad": "Colombia Compite (antes Consejo Privado de Competitividad) y Universidad del Rosario (SCORE)",
+   "edicion": "2026",
+   "cobertura": "44 ciudades de Colombia, con Medellín, Bello, Itagüí, Envigado y Rionegro medidos de forma individual",
+   "territorios_id": [
+    "mde-ciudad",
+    "bello",
+    "itagui",
+    "envigado",
+    "rionegro",
+    "colombia"
+   ],
+   "aborda": "Compara la competitividad de 44 ciudades colombianas en 13 pilares con 76 indicadores. Nueva edición: mide por separado Medellín, Bello, Itagüí, Envigado y Rionegro, y no es comparable con ediciones anteriores.",
+   "por_que_estudiarlo": "Para ver las brechas entre Medellín y su corredor, y entre municipios que antes se promediaban. Úsalo para priorizar inversión municipal y alianzas con Rionegro.",
+   "util_para": [
+    "gobierno_local",
+    "gremios",
+    "empresas",
+    "universidades"
+   ],
+   "n_hallazgos": 17,
+   "archivo": "informes/ICC-2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-12",
+   "categoria": "2026"
+  },
+  {
+   "id": "pulso-cti-2026",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "Radiografía del Distrito CTI de Medellín (Pulso CTI)",
+   "entidad": "Ruta N (Pulso CTI)",
+   "edicion": "2026",
+   "cobertura": "Medellín (Distrito CTI): 59 organizaciones en ocho segmentos",
+   "territorios_id": [
+    "mde-ciudad"
+   ],
+   "aborda": "Resume inversión, talento e innovación del Distrito: capital de startups, empleos, ventas, investigadores, IA y DeepTech, y publica el primer ranking oficial de innovación.",
+   "por_que_estudiarlo": "Para tener la foto oficial más reciente de las startups de Medellín con la fuente única StartIA y ver adopción de IA en las empresas.",
+   "util_para": [
+    "financiadores",
+    "startups",
+    "apoyo",
+    "empresas"
+   ],
+   "n_hallazgos": 0,
+   "archivo": "https://rutanmedellin.org/hubfs/Pulso%20CTI%20de%20Medell%C3%ADn/Radiografia_Distrito_CTI_Medellin_v3_Pulso.pdf",
+   "tipo_documento": "instrumento",
+   "fecha_incorporacion": "2026-11-19",
+   "categoria": "2026"
+  },
+  {
+   "id": "acv-dinamica-laboral-2026",
+   "enfoque": "talento",
+   "enfoque_nombre": "Talento y futuro del trabajo",
+   "rol": "diagnostico",
+   "titulo": "Dinámica laboral de las subregiones de Antioquia 2026",
+   "entidad": "Antioquia Cómo Vamos",
+   "edicion": "2026",
+   "cobertura": "Las 9 subregiones de Antioquia (un informe en nueve archivos)",
+   "territorios_id": [
+    "sub-valle-aburra",
+    "sub-bajo-cauca",
+    "sub-magdalena-medio",
+    "sub-nordeste",
+    "sub-norte",
+    "sub-occidente",
+    "sub-oriente",
+    "sub-suroeste",
+    "sub-uraba",
+    "antioquia"
+   ],
+   "aborda": "Radiografía laboral y educativa de cada subregión de Antioquia: población, educación, empleo, empresas y calidad de vida frente al promedio del departamento. Es un solo informe partido por subregión para profundizar. Para CTI+E interesa el paso a la educación superior, la formación técnica y tecnológica y los emprendedores.",
+   "por_que_estudiarlo": "Para ver el talento de cada subregión con cifras propias y no con el promedio departamental, y decidir dónde llevar formación, conectividad o programas de emprendimiento.",
+   "util_para": [
+    "gobierno_local",
+    "universidades",
+    "cajas",
+    "empresas"
+   ],
+   "n_hallazgos": 11,
+   "archivo": "informes/ACV_*_2026*.md (9 archivos)",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-26",
+   "categoria": "2026"
+  },
+  {
+   "id": "acv-retos-2026",
+   "enfoque": "talento",
+   "enfoque_nombre": "Talento y futuro del trabajo",
+   "rol": "diagnostico",
+   "titulo": "Retos de Antioquia 2026",
+   "entidad": "Antioquia Cómo Vamos",
+   "edicion": "2026",
+   "cobertura": "Antioquia (departamento y subregiones)",
+   "territorios_id": [
+    "antioquia"
+   ],
+   "aborda": "Prioriza los problemas públicos de Antioquia para 2026. Para CTI+E interesa su reto de pertinencia en educación superior y la caída de la matrícula técnica y tecnológica.",
+   "por_que_estudiarlo": "Para tener la lectura departamental del talento técnico y citarla junto con los informes subregionales.",
+   "util_para": [
+    "gobierno_local",
+    "gobierno_nacional",
+    "universidades"
+   ],
+   "n_hallazgos": 1,
+   "archivo": "informes/ACV_RETOS_2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-26",
+   "categoria": "2026"
+  },
+  {
+   "id": "imca-2024",
+   "enfoque": "competitividad",
+   "enfoque_nombre": "Competitividad y economía",
+   "rol": "diagnostico",
+   "titulo": "Índice Municipal de Competitividad de Antioquia (IMCA) 2024",
+   "entidad": "Gobernación de Antioquia, U. de Antioquia (GMA), Comfenalco y Davivienda",
+   "edicion": "2024 (publicado en noviembre de 2025)",
+   "cobertura": "125 municipios de Antioquia en 9 subregiones",
+   "territorios_id": [
+    "antioquia",
+    "sub-valle-aburra",
+    "sub-oriente",
+    "mde-ciudad",
+    "envigado",
+    "rionegro"
+   ],
+   "aborda": "Mide la competitividad de los 125 municipios de Antioquia en 11 pilares, con puntajes de 0 a 100. Aquí se leen tres: innovación, adopción TIC y cultura emprendedora.",
+   "por_que_estudiarlo": "Para ver qué municipios y subregiones concentran innovación y conectividad, y dónde están los vacíos. Es el único informe del proyecto que baja a los 125 municipios.",
+   "util_para": [
+    "gobierno_local",
+    "gremios",
+    "universidades",
+    "empresas"
+   ],
+   "n_hallazgos": 4,
+   "archivo": "informes/IMCA-2024-Antioquia.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-26",
+   "categoria": "2025"
+  },
+  {
+   "id": "mcv-retos-2026",
+   "enfoque": "ciudad",
+   "enfoque_nombre": "Ciudad inteligente y sostenible",
+   "rol": "diagnostico",
+   "titulo": "Retos de Medellín 2026",
+   "entidad": "Medellín Cómo Vamos",
+   "edicion": "2026",
+   "cobertura": "Medellín y su Área Metropolitana",
+   "territorios_id": [
+    "mde-ciudad",
+    "mde-am"
+   ],
+   "aborda": "Prioriza los problemas públicos que debe atender Medellín en 2026. Para CTI+E interesa su reto de capital humano: vacantes sin candidatos, matrícula técnica y tecnológica y cursos STEM.",
+   "por_que_estudiarlo": "Para sustentar con una fuente de ciudad que el talento disponible no alcanza las vacantes del Área Metropolitana.",
+   "util_para": [
+    "gobierno_local",
+    "universidades",
+    "empresas",
+    "cajas"
+   ],
+   "n_hallazgos": 2,
+   "archivo": "informes/MCV_RETOS_2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-26",
+   "categoria": "2026"
+  },
+  {
+   "id": "ide-2026",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "Conditions for Dynamic Entrepreneurship and the New AI Scenarios (IDE 2025/2026)",
+   "entidad": "Prodem (Universidad Nacional de General Sarmiento) con Global Entrepreneurship Network (GEN)",
+   "edicion": "2025/2026",
+   "cobertura": "global (52 países, 12 latinoamericanos)",
+   "territorios_id": [
+    "global",
+    "latam",
+    "colombia"
+   ],
+   "aborda": "Índice de condiciones sistémicas para el emprendimiento dinámico en 52 países, esta vez cruzado con el Índice de Preparación para la IA del FMI para ver si los países mejor preparados para emprender lo están también para adoptar IA.",
+   "por_que_estudiarlo": "Para ubicar a Colombia frente a la región y entender por qué financiamiento, plataforma de ciencia y tecnología y capital social son los pilares rezagados. Es de nivel país: no mide Medellín.",
+   "util_para": [
+    "gobierno_nacional",
+    "gobierno_local",
+    "apoyo",
+    "universidades",
+    "financiadores"
+   ],
+   "n_hallazgos": 5,
+   "archivo": "informes/IDE_2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-11-27",
+   "categoria": "2026"
+  },
+  {
+   "id": "lavca-2026",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "2026 LAVCA Startup Ecosystem Insights",
+   "entidad": "LAVCA (Association for Private Capital Investment in Latin America)",
+   "edicion": "4.ª edición, datos a 30-jun-2026",
+   "cobertura": "regional (América Latina) con países y ciudades",
+   "territorios_id": [
+    "latam",
+    "colombia",
+    "mde-ciudad"
+   ],
+   "aborda": "Cuarta edición del panorama de startups de América Latina: capital de riesgo por semestre y país, auge de la IA entre las startups nuevas, selectividad de los inversionistas, ranking de ciudades, brecha de género y fundadores con experiencia.",
+   "por_que_estudiarlo": "Para entender el mercado de capital de riesgo de la región y ver cómo se compara Colombia y Medellín con otros hubs.",
+   "util_para": [
+    "financiadores",
+    "startups",
+    "apoyo",
+    "gobierno_local"
+   ],
+   "n_hallazgos": 5,
+   "archivo": "informes/LAVCA_Startup-Ecosystem-Insights_2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-12-01",
+   "categoria": "2026"
+  },
+  {
+   "id": "mapa-emprendimiento-2026",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "Mapa del Emprendimiento 2026",
+   "entidad": "South Summit",
+   "edicion": "2026",
+   "cobertura": "global (2.753 startups analizadas; 35 % de América Latina)",
+   "territorios_id": [
+    "global",
+    "latam"
+   ],
+   "aborda": "Perfil del emprendedor, de la startup y del ecosistema a partir de las startups que aplicaron a South Summit: género, rentabilidad, internacionalización, uso de IA, búsqueda de inversión y el caso de Madrid.",
+   "por_que_estudiarlo": "Para comparar a América Latina con otras regiones: la región es la más rentable pero la menos internacionalizada.",
+   "util_para": [
+    "startups",
+    "apoyo",
+    "financiadores",
+    "gobierno_local"
+   ],
+   "n_hallazgos": 4,
+   "archivo": "informes/Mapa_del_Emprendimiento_2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-12-01",
+   "categoria": "2026"
+  },
+  {
+   "id": "ilia-2026",
+   "enfoque": "competitividad",
+   "enfoque_nombre": "Competitividad y economía",
+   "rol": "diagnostico",
+   "titulo": "Índice Latinoamericano de Inteligencia Artificial (ILIA) 2026",
+   "entidad": "CEPAL y Centro Nacional de Inteligencia Artificial (CENIA) de Chile, con apoyo de la Alianza Digital Unión Europea-América Latina y el Caribe",
+   "edicion": "4.ª edición, 2026",
+   "cobertura": "regional (20 países de América Latina y el Caribe)",
+   "territorios_id": [
+    "latam",
+    "colombia",
+    "mde-ciudad"
+   ],
+   "aborda": "Mide la madurez de 20 países de la región en inteligencia artificial: factores habilitantes, investigación, desarrollo y adopción, y gobernanza. Esta edición suma comparación con Alemania, España, Estonia, Portugal y Singapur.",
+   "por_que_estudiarlo": "Para ubicar a Colombia en IA frente a la región: es el primer país del grupo de adoptantes, con gobernanza fuerte y factores habilitantes débiles.",
+   "util_para": [
+    "gobierno_nacional",
+    "gobierno_local",
+    "universidades",
+    "empresas",
+    "centros"
+   ],
+   "n_hallazgos": 9,
+   "archivo": "informes/ILIA_2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-12-01",
+   "categoria": "2026"
+  },
+  {
+   "id": "minciencias-cauce-2026",
+   "enfoque": "competitividad",
+   "enfoque_nombre": "Competitividad y economía",
+   "rol": "diagnostico",
+   "titulo": "Reporte consolidado de MinCiencias: regalías y transferencia tecnológica, talento científico regional y Misión de Sabios",
+   "entidad": "Ministerio de Ciencia, Tecnología e Innovación (MinCiencias)",
+   "edicion": "2026",
+   "cobertura": "Colombia (nacional) con lectura por departamentos",
+   "territorios_id": [
+    "colombia",
+    "antioquia"
+   ],
+   "aborda": "Reúne tres notas oficiales de MinCiencias de diciembre de 2026: cuánto de las regalías llega a I+D y a transferencia tecnológica (y la propuesta para 2027-2028), qué departamentos ganan y pierden talento científico, y el retorno a la Misión de Sabios con la meta de 0,7 % del PIB en I+D a 2030.",
+   "por_que_estudiarlo": "Para argumentar con fuente oficial dónde está el cuello de botella de la innovación en Colombia: poca transferencia tecnológica, poca investigación dentro de las empresas y talento concentrado en tres regiones. Son comunicados de prensa del Ministerio: sus cifras son declaraciones, no un informe técnico.",
+   "util_para": [
+    "gobierno_nacional",
+    "gobierno_local",
+    "universidades",
+    "empresas",
+    "centros"
+   ],
+   "n_hallazgos": 11,
+   "archivo": "https://minciencias.gov.co/sala_de_prensa/minciencias-regalias-transferencia-tecnologica",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-12-03",
+   "categoria": "2026"
+  },
+  {
+   "id": "csai-2026",
+   "enfoque": "ecosistema",
+   "enfoque_nombre": "Ecosistema de emprendimiento e innovación",
+   "rol": "diagnostico",
+   "titulo": "Corporate Startup Activity Index (CSAI) 2026",
+   "entidad": "StartupBlink",
+   "edicion": "2026",
+   "cobertura": "global (más de 70 países, más de 280 ciudades y 1.156 corporaciones)",
+   "territorios_id": [
+    "global",
+    "latam",
+    "colombia",
+    "mde-ciudad"
+   ],
+   "aborda": "Mide cuánto se involucran las grandes corporaciones con startups (programas, inversión, adquisiciones y apoyo): ranking de 1.156 corporaciones y, por primera vez, de más de 70 países y 280 ciudades, con perfil de Colombia y posición de Medellín.",
+   "por_que_estudiarlo": "Para ver si las empresas ancla de Medellín abren sus puertas a las startups: es la ciudad colombiana con más corporaciones en el top 1.000 mundial. Mide la oferta corporativa, no la de las startups.",
+   "util_para": [
+    "empresas",
+    "startups",
+    "apoyo",
+    "gobierno_local"
+   ],
+   "n_hallazgos": 5,
+   "archivo": "informes/CSAI_2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-12-03",
+   "categoria": "2026"
+  },
+  {
+   "id": "ocde-ia-adopcion-2026",
+   "enfoque": "competitividad",
+   "enfoque_nombre": "Competitividad y economía",
+   "rol": "diagnostico",
+   "titulo": "La adopción de la IA es amplia pero aún superficial (OECD AI Papers n.º 71)",
+   "entidad": "OCDE (Departamento de Economía), con Google e Ipsos",
+   "edicion": "2026",
+   "cobertura": "global (62 países; Colombia solo en la tabla de cobertura)",
+   "territorios_id": [
+    "global",
+    "latam",
+    "colombia"
+   ],
+   "aborda": "Resultados de la nueva Encuesta Económica Global sobre IA (más de 70.000 personas en 62 países): cuánta gente usa IA generativa, con qué intensidad, qué barreras la frenan y qué sienten frente a ella, y qué margen de productividad abre la adopción actual.",
+   "por_que_estudiarlo": "Para tener una vara internacional sobre qué tan profundo es el uso de IA en el trabajo y qué frena a quienes ya la usan. No mide Medellín ni Colombia: sirve de referencia, no de diagnóstico local. Es un documento de trabajo con resultados preliminares.",
+   "util_para": [
+    "empresas",
+    "gobierno_local",
+    "gremios",
+    "apoyo"
+   ],
+   "n_hallazgos": 13,
+   "archivo": "informes/OCDE_AI Adoption_2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-12-14",
+   "categoria": "2026"
+  }
+ ]
+}

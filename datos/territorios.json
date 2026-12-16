@@ -1,0 +1,215 @@
+{
+ "meta": {
+  "descripcion": "Jerarquía territorial para trazabilidad micro-macro. Nunca sumar ni promediar entre niveles; cada dato conserva el territorio tal como lo nombra su informe.",
+  "aprobado_por": "Vanessa Calle",
+  "fecha_aprobacion": "2026-11-09",
+  "ultima_ampliacion": "2026-11-26: se agregan las 9 subregiones de Antioquia (serie Antioquia Cómo Vamos e IMCA 2024). Aprobado por Vanessa Calle el 26-nov-2026: las subregiones solo se muestran al elegir Antioquia."
+ },
+ "territorios": [
+  {
+   "id": "mde-ciudad",
+   "nombre": "Medellín (ciudad)",
+   "nivel": 1,
+   "tipo": "ciudad",
+   "parent_id": "mde-am",
+   "alias": [
+    "Medellín",
+    "Medellin",
+    "Medellín, Colombia"
+   ]
+  },
+  {
+   "id": "mde-am",
+   "nombre": "Medellín Área Metropolitana (Valle de Aburrá)",
+   "nivel": 2,
+   "tipo": "area_metropolitana",
+   "parent_id": "antioquia",
+   "alias": [
+    "Medellín A.M.",
+    "Medellín AM",
+    "A. M. de Medellín",
+    "Área Metropolitana del Valle de Aburrá"
+   ],
+   "notas": "La composición de municipios depende de cada informe; verificar en el informe de origen antes de comparar."
+  },
+  {
+   "id": "antioquia",
+   "nombre": "Antioquia",
+   "nivel": 3,
+   "tipo": "departamento",
+   "parent_id": "colombia",
+   "alias": []
+  },
+  {
+   "id": "colombia",
+   "nombre": "Colombia",
+   "nivel": 4,
+   "tipo": "pais",
+   "parent_id": "latam",
+   "alias": []
+  },
+  {
+   "id": "latam",
+   "nombre": "Latinoamérica",
+   "nivel": 5,
+   "tipo": "region",
+   "parent_id": "global",
+   "alias": [
+    "América Latina",
+    "LATAM",
+    "LAC"
+   ]
+  },
+  {
+   "id": "global",
+   "nombre": "Global",
+   "nivel": 6,
+   "tipo": "mundo",
+   "parent_id": null,
+   "alias": [
+    "Mundo"
+   ]
+  },
+  {
+   "id": "bello",
+   "nombre": "Bello",
+   "nivel": 1,
+   "tipo": "municipio",
+   "parent_id": "mde-am",
+   "alias": [
+    "Bello, Antioquia"
+   ],
+   "notas": "Municipio del Valle de Aburrá. Antes del ICC 2026 se reportaba dentro de Medellín A.M. Se muestra dentro del filtro \"Área Metropolitana\", como análisis adicional de municipios fuera de Medellín."
+  },
+  {
+   "id": "itagui",
+   "nombre": "Itagüí",
+   "nivel": 1,
+   "tipo": "municipio",
+   "parent_id": "mde-am",
+   "alias": [
+    "Itagui"
+   ],
+   "notas": "Municipio del Valle de Aburrá. Antes del ICC 2026 se reportaba dentro de Medellín A.M. Se muestra dentro del filtro \"Área Metropolitana\", como análisis adicional de municipios fuera de Medellín."
+  },
+  {
+   "id": "envigado",
+   "nombre": "Envigado",
+   "nivel": 1,
+   "tipo": "municipio",
+   "parent_id": "mde-am",
+   "alias": [],
+   "notas": "Municipio del Valle de Aburrá. Antes del ICC 2026 se reportaba dentro de Medellín A.M. Se muestra dentro del filtro \"Área Metropolitana\", como análisis adicional de municipios fuera de Medellín."
+  },
+  {
+   "id": "rionegro",
+   "nombre": "Rionegro",
+   "nivel": 1,
+   "tipo": "municipio",
+   "parent_id": "mde-am",
+   "alias": [
+    "Rionegro, Antioquia"
+   ],
+   "notas": "Municipio del Oriente antioqueño; no pertenece al Valle de Aburrá. Se agrupa bajo \"Área Metropolitana\" como análisis adicional por su conexión estratégica con Medellín (decisión de Vanessa Calle, 17-nov-2026). Nuevo en el ICC 2026."
+  },
+  {
+   "id": "sub-valle-aburra",
+   "nombre": "Valle de Aburrá",
+   "nivel": 2,
+   "tipo": "subregion",
+   "parent_id": "antioquia",
+   "alias": [
+    "Valle de Aburrá (Antioquia)"
+   ],
+   "notas": "Subregión de Antioquia. Son los mismos diez municipios del Área Metropolitana, pero se conserva como \"Valle de Aburrá\" porque así la nombra la serie Antioquia Cómo Vamos y el IMCA. No se suma ni se mezcla con \"Área Metropolitana\" de otros informes."
+  },
+  {
+   "id": "sub-bajo-cauca",
+   "nombre": "Bajo Cauca",
+   "nivel": 2,
+   "tipo": "subregion",
+   "parent_id": "antioquia",
+   "alias": [
+    "Bajo Cauca (Antioquia)"
+   ],
+   "notas": "Subregión de Antioquia."
+  },
+  {
+   "id": "sub-magdalena-medio",
+   "nombre": "Magdalena Medio",
+   "nivel": 2,
+   "tipo": "subregion",
+   "parent_id": "antioquia",
+   "alias": [
+    "Magdalena Medio (Antioquia)"
+   ],
+   "notas": "Subregión de Antioquia."
+  },
+  {
+   "id": "sub-nordeste",
+   "nombre": "Nordeste",
+   "nivel": 2,
+   "tipo": "subregion",
+   "parent_id": "antioquia",
+   "alias": [
+    "Nordeste (Antioquia)"
+   ],
+   "notas": "Subregión de Antioquia."
+  },
+  {
+   "id": "sub-norte",
+   "nombre": "Norte",
+   "nivel": 2,
+   "tipo": "subregion",
+   "parent_id": "antioquia",
+   "alias": [
+    "Norte (Antioquia)"
+   ],
+   "notas": "Subregión de Antioquia."
+  },
+  {
+   "id": "sub-occidente",
+   "nombre": "Occidente",
+   "nivel": 2,
+   "tipo": "subregion",
+   "parent_id": "antioquia",
+   "alias": [
+    "Occidente (Antioquia)"
+   ],
+   "notas": "Subregión de Antioquia."
+  },
+  {
+   "id": "sub-oriente",
+   "nombre": "Oriente",
+   "nivel": 2,
+   "tipo": "subregion",
+   "parent_id": "antioquia",
+   "alias": [
+    "Oriente (Antioquia)"
+   ],
+   "notas": "Subregión de Antioquia. Incluye a Rionegro."
+  },
+  {
+   "id": "sub-suroeste",
+   "nombre": "Suroeste",
+   "nivel": 2,
+   "tipo": "subregion",
+   "parent_id": "antioquia",
+   "alias": [
+    "Suroeste (Antioquia)"
+   ],
+   "notas": "Subregión de Antioquia."
+  },
+  {
+   "id": "sub-uraba",
+   "nombre": "Urabá",
+   "nivel": 2,
+   "tipo": "subregion",
+   "parent_id": "antioquia",
+   "alias": [
+    "Urabá (Antioquia)"
+   ],
+   "notas": "Subregión de Antioquia."
+  }
+ ]
+}
