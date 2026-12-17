@@ -1,13 +1,13 @@
 {
  "meta": {
-  "actualizado": "2026-12-14",
-  "total": 37,
+  "actualizado": "2026-12-17",
+  "total": 39,
   "nota": "nivel_fuente 'informe_base' = documentos de la carpeta /informes (fuente primaria del proyecto). Los niveles A/B del proyecto no clasifican a emisores como WIPO, IESE, IMD, Oxford Economics, StartupBlink, GEM o LAVCA.",
   "desglose": {
-   "informes": 35,
+   "informes": 37,
    "modelos": 1,
    "instrumentos": 1,
-   "total": 37
+   "total": 39
   },
   "nota_tipo_documento": "tipo_documento: 'informe' (publicación de diagnóstico, índice o marco de política), 'modelo' (propuesta metodológica, no es un informe) o 'instrumento' (herramienta de medición con datos propios, no es un informe). El conteo público de informes usa solo tipo_documento='informe'."
  },
@@ -1072,6 +1072,71 @@
    "observaciones": "Documento de trabajo de la OCDE con resultados preliminares (líneas 21-27). Es una publicación distinta de «Perspectivas Económicas de la OCDE: Colombia» (ocde-2026) y no la reemplaza: aquella trae proyecciones macro de Colombia; esta mide el uso de IA en 62 países. Colombia solo figura en la tabla de cobertura; no hay resultados por país ni por ciudad. Mide uso deliberado de IA generativa por personas, no adopción empresarial: no es comparable con la medición de adopción empresarial de ILIA 2026.",
    "tipo_documento": "informe",
    "fecha_incorporacion": "2026-12-14"
+  },
+  {
+   "id": "wipo-gii-clusters-lac-2026",
+   "archivo": "https://www.wipo.int/en/web/global-innovation-index/w/blogs/2026/beyond-the-global-top-100-latin-america-s-innovation-clusters-extend-beyond-sao-paulo-and-mexico-city",
+   "urls": [
+    "https://www.wipo.int/en/web/global-innovation-index/w/blogs/2026/beyond-the-global-top-100-latin-america-s-innovation-clusters-extend-beyond-sao-paulo-and-mexico-city",
+    "https://www.wipo.int/web-publications/global-innovation-index-2026/en/index.html",
+    "https://www.wipo.int/gii-ranking/en/regions/latin-america",
+    "https://www.wipo.int/edocs/gii-ranking/2026/co.pdf",
+    "https://www.wipo.int/en/web/global-innovation-index/2026/innovation-clusters",
+    "https://www.wipo.int/web-publications/global-innovation-index-2026/en/appendix-iv-global-innovation-index-innovation-cluster-methodology.html"
+   ],
+   "entidad": "WIPO (OMPI)",
+   "titulo": "Beyond the Global Top 100: Latin America's Innovation Clusters Extend Beyond São Paulo and Mexico City (análisis de clusters regionales del GII 2026)",
+   "edicion": "2026 (blog publicado hacia el 14-dic-2026; fecha por confirmar: se dedujo de la marca de tiempo de la imagen de la página)",
+   "nivel_fuente": "no listado (emisor primario; mismo tratamiento que gii-2026)",
+   "cobertura_territorial": "regional (América Latina y el Caribe: 52 clusters en 10 economías), con Medellín y Bogotá medidos como clusters",
+   "territorios_id": [
+    "latam",
+    "colombia",
+    "mde-ciudad"
+   ],
+   "nombre_territorio_medellin_en_informe": "Medellín",
+   "indicadores_ids": [
+    "wipo26-clusters-mde-publicaciones",
+    "wipo26-clusters-mde-pct",
+    "wipo26-clusters-mde-vc",
+    "wipo26-clusters-mde-total",
+    "wipo26-clusters-mde-participacion-regional",
+    "wipo26-clusters-colombia-numero"
+   ],
+   "estado_extraccion": "leído completo el 2026-12-17 (texto, Tabla 1 con la fila de Medellín, metodología y fuentes de datos). Idioma original: inglés; los resúmenes son paráfrasis propia en español.",
+   "observaciones": "Presencia de actores: sí. Medellín está entre los 15 primeros clusters de la región tanto en patentes como en capital de riesgo (sin posición exacta en el texto); el principal solicitante PCT del cluster es Cementos Argos S.A. y la organización líder en la tabla es la Universidad de Antioquia. Ruta N, la Alcaldía de Medellín y otras instituciones del ecosistema no aparecen. Colombia tiene 3 clusters (Bogotá, Medellín y Cali); Bogotá integra el núcleo de nueve clusters que están en el top 15 en las tres métricas y concentra 2,7 % del capital de riesgo regional. Medellín no figura en el Top 100 global de clusters (solo São Paulo y Ciudad de México representan a la región). Datos de WIPO Statistics Database a junio de 2026: artículos científicos (Web of Science) 2020-2024, solicitudes PCT 2021-2025 y operaciones de VC (PitchBook) 2020-2024. Descargas: informe GII 2026 completo (web-publications), datos y ranking de clusters (página Innovation Cluster Ranking 2026), explorador de datos del GII (gii-ranking) y ficha de Colombia en PDF (edocs/gii-ranking/2026/co.pdf). Es un análisis del GII 2026 ya cargado (gii-2026); aporta un nivel de ciudad que el informe por país no tiene.",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-12-17"
+  },
+  {
+   "id": "capital57-city100-2026",
+   "archivo": "https://www.capital57.com/city-index",
+   "urls": [
+    "https://www.capital57.com/city-index",
+    "https://colombiaone.com/2026/12/16/bogota-startup-ecosystem-ranking-funding-challenges/"
+   ],
+   "entidad": "Capital57 (firma de capital de riesgo con sede en Abu Dhabi, grupo Abeer)",
+   "titulo": "City 100 Index 2026",
+   "edicion": "2026 (fecha de lanzamiento por confirmar: la página oficial dice «Launching on 01.10.26»; ColombiaOne menciona julio de 2026 y una presentación el 9-dic en GITEX)",
+   "nivel_fuente": "no listado (índice propietario de una firma de VC; cifras de Medellín vistas vía ColombiaOne, medio no listado en Nivel B)",
+   "cobertura_territorial": "global (100 ciudades)",
+   "territorios_id": [
+    "global",
+    "latam",
+    "mde-ciudad"
+   ],
+   "nombre_territorio_medellin_en_informe": "Medellín",
+   "indicadores_ids": [
+    "capital57-city100-2026-mde-posicion-global",
+    "capital57-city100-2026-mde-posicion-latam",
+    "capital57-city100-2026-mde-puntaje",
+    "capital57-city100-2026-mde-madurez",
+    "capital57-city100-2026-mde-frontera"
+   ],
+   "estado_extraccion": "página oficial leída (metodología y ejemplo de otra ciudad); la lista completa de 100 ciudades es de acceso restringido (formulario). Las cifras de Medellín salen de la nota de ColombiaOne del 16-dic-2026: no se pudieron verificar en el documento primario. Idioma original: inglés; resúmenes en paráfrasis propia.",
+   "observaciones": "Presencia de actores: Medellín sí (según ColombiaOne: puesto 46 global, 10 en América Latina, nivel «Pioneer»); Bogotá puesto 35 («Accelerator»); São Paulo 14. Ruta N, Alcaldía y demás actores no se pueden confirmar sin el informe completo. Es un índice propietario de una firma inversora que mide hacia dónde va el crecimiento del capital de riesgo (madurez actual + señales de frontera), no dónde están hoy los ecosistemas: no es comparable con StartupBlink, GII ni IMD. Pendiente: solicitar a Capital57 el informe completo (formulario en la página oficial) para verificar la ficha de Medellín.",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-12-17"
   }
  ]
 }

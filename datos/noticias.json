@@ -21,8 +21,8 @@
    "descartada"
   ],
   "etiqueta_publica": "Noticia, no es dato oficial",
-  "nota": "Lote del 2026-11-12 fusionado. Campo retos_relacionados = interpretación de NODO Medellín. Lote Pulso CTI (19-nov) aprobado por solicitud de Vanessa. 2026-11-28: se agrega la nota MinCiencias–CEPAL, aprobada por Vanessa; el resto del lote de alertas del 28-nov (ITM–Vélez, Épica, estudio inDrive/Aurora, StartupBlink CSAI) queda fuera por decisión suya. 2026-12-02: se agrega la nota MinCiencias–Cumbre CAUCE 2026, autorizada por Vanessa; del resto de la alerta del 2-dic (Onde/500 Global, Alegra Pulso Pymes LATAM, AWS Colombia, señal del Concejo) no se carga nada por decisión suya. 2026-12-03: se agrega la nota consolidada de MinCiencias (regalías, talento regional y Misión de Sabios), autorizada por Vanessa; la nota del GII 2026 queda fuera porque el informe original ya está en la base; la nota CSAI de Ruta N no se carga. retos_relacionados queda vacío hasta que Vanessa defina el vínculo con retos.",
-  "actualizado": "2026-12-09"
+  "nota": "Lote del 2026-11-12 fusionado. Campo retos_relacionados = interpretación de NODO Medellín. Lote Pulso CTI (19-nov) aprobado por solicitud de Vanessa. 2026-11-28: se agrega la nota MinCiencias–CEPAL, aprobada por Vanessa; el resto del lote de alertas del 28-nov (ITM–Vélez, Épica, estudio inDrive/Aurora, StartupBlink CSAI) queda fuera por decisión suya. 2026-12-02: se agrega la nota MinCiencias–Cumbre CAUCE 2026, autorizada por Vanessa; del resto de la alerta del 2-dic (Onde/500 Global, Alegra Pulso Pymes LATAM, AWS Colombia, señal del Concejo) no se carga nada por decisión suya. 2026-12-03: se agrega la nota consolidada de MinCiencias (regalías, talento regional y Misión de Sabios), autorizada por Vanessa; la nota del GII 2026 queda fuera porque el informe original ya está en la base; la nota CSAI de Ruta N no se carga. retos_relacionados queda vacío hasta que Vanessa defina el vínculo con retos. 2026-12-17: se agregan, por autorización de Vanessa, el análisis de clusters de innovación de LatAm del GII 2026 (WIPO) y el City 100 Index 2026 (Capital57); Invest in Bogotá se descarta por decisión suya y el resto de la alerta del 17-dic no se carga. Las cifras de Ruta N y Forbes sobre inversión en ACTI se cargan como indicadores en conflicto (ver indicadores.json).",
+  "actualizado": "2026-12-17"
  },
  "noticias": [
   {
@@ -322,6 +322,60 @@
    ],
    "estado": "aprobada",
    "fecha_verificacion": "2026-12-03",
+   "retos_relacionados": []
+  },
+  {
+   "id": "noticia-2026-12-14-wipo-gii-clusters-latam",
+   "titular": "WIPO mapea 52 clusters de innovación en América Latina y el Caribe: Medellín entra al top 15 regional en patentes y capital de riesgo",
+   "medio_o_institucion": "WIPO (OMPI), blog del Global Innovation Index 2026",
+   "fecha": "2026-12-14",
+   "url": "https://www.wipo.int/en/web/global-innovation-index/w/blogs/2026/beyond-the-global-top-100-latin-america-s-innovation-clusters-extend-beyond-sao-paulo-and-mexico-city",
+   "nivel_fuente": "no listado (emisor primario del GII)",
+   "eje_principal": "innovación",
+   "vertical": null,
+   "ambito": "regional",
+   "idioma_original": "inglés",
+   "resumen_propio": "WIPO aplica al GII 2026 su método de clusters a América Latina y el Caribe y identifica 52 clusters en 10 economías, más allá de São Paulo y Ciudad de México, únicas de la región en el Top 100 global. Medellín figura entre los 15 primeros de la región tanto en patentes como en capital de riesgo: su fila de la Tabla 1 muestra 3.730 artículos científicos, 77 solicitudes PCT y 88 operaciones de VC; Cementos Argos es la principal solicitante y la Universidad de Antioquia la organización líder. Colombia aporta tres clusters y Bogotá está en el núcleo de nueve que lideran las tres métricas. Resumen en español: paráfrasis propia del texto original en inglés.",
+   "respaldo_oficial": true,
+   "presencia_actores": "sí: Medellín (cluster, Tabla 1, Cementos Argos y Universidad de Antioquia), Bogotá y Colombia (3 clusters). No aparecen Ruta N, Alcaldía de Medellín ni otras instituciones locales.",
+   "relevancia": "alta",
+   "criterio_relevancia": "a, e",
+   "nota_verificacion": "Página oficial de WIPO leída completa el 2026-12-17 (texto, Tabla 1, metodología). Fecha de publicación por confirmar: 14-dic-2026 se dedujo de la marca de tiempo de la imagen principal, la página no la muestra. La posición exacta de Medellín en la Tabla 1 no está en el texto; solo «top 15 en patentes y VC». Periodos: artículos 2020-2024, PCT 2021-2025, VC 2020-2024. Descargas oficiales: informe GII 2026 (wipo.int/web-publications/global-innovation-index-2026), datos de clusters y explorador (wipo.int/gii-ranking) y ficha de Colombia en PDF (wipo.int/edocs/gii-ranking/2026/co.pdf).",
+   "actualiza": [
+    "informes.json (wipo-gii-clusters-lac-2026)",
+    "indicadores.json (wipo26-clusters-*)",
+    "Radar de tendencias"
+   ],
+   "estado": "aprobada",
+   "fecha_verificacion": "2026-12-17",
+   "retos_relacionados": []
+  },
+  {
+   "id": "noticia-2026-12-16-capital57-city100-index",
+   "titular": "Capital57 publica el City 100 Index 2026: Medellín queda 46.ª del mundo y 10.ª de América Latina",
+   "medio_o_institucion": "Capital57 (índice); cifras de Medellín vistas en ColombiaOne",
+   "fecha": "2026-12-16",
+   "url": "https://colombiaone.com/2026/12/16/bogota-startup-ecosystem-ranking-funding-challenges/",
+   "url_primaria": "https://www.capital57.com/city-index",
+   "nivel_fuente": "B parcial (ColombiaOne no está en la lista de medios Nivel B; el índice es de una firma de VC)",
+   "eje_principal": "emprendimiento",
+   "vertical": null,
+   "ambito": "internacional",
+   "idioma_original": "inglés",
+   "resumen_propio": "Capital57, una firma de capital de riesgo con sede en Abu Dhabi, ordena 100 ciudades según hacia dónde se dirige el próximo crecimiento del VC, combinando un puntaje de madurez actual y otro de señales de frontera. Según ColombiaOne, Medellín ocupa el puesto 46 global y el 10 de América Latina, con 52,6 puntos combinados y nivel «Pioneer»; Bogotá está en el 35 («Accelerator»). La lista completa es de acceso restringido. Resumen en español: paráfrasis propia de contenido en inglés.",
+   "respaldo_oficial": "parcial",
+   "respaldo_detalle": "La página oficial de Capital57 describe el índice y su metodología, pero no muestra la fila de Medellín: la lista completa está tras un formulario. La posición y el puntaje de Medellín solo se vieron en ColombiaOne.",
+   "presencia_actores": "Medellín y Bogotá sí (según ColombiaOne); Ruta N, Alcaldía y demás actores: por confirmar sin el informe completo.",
+   "relevancia": "alta",
+   "criterio_relevancia": "e",
+   "nota_verificacion": "Página oficial leída el 2026-12-17 y nota de ColombiaOne del 16-dic. Fecha del índice por confirmar: la página oficial dice «Launching on 01.10.26» (formato ambiguo), ColombiaOne habla de julio de 2026 y de una presentación el 9-dic en GITEX. Es un índice propietario de un inversor: mide hacia dónde va el capital, no dónde están hoy los ecosistemas; no es comparable con otros rankings del dashboard. Pendiente: pedir el informe completo a Capital57.",
+   "actualiza": [
+    "informes.json (capital57-city100-2026)",
+    "indicadores.json (capital57-city100-2026-*)",
+    "Radar de tendencias"
+   ],
+   "estado": "aprobada",
+   "fecha_verificacion": "2026-12-17",
    "retos_relacionados": []
   }
  ]
