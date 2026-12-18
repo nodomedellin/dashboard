@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-18",
   "nota": "Hallazgos parafraseados con ubicación en el informe. No se transcriben textos. Territorio como lo nombra cada informe."
  },
  "hallazgos": [
@@ -3220,6 +3220,81 @@
    "ubicacion": "líneas 2142-2152, 2192, 2200, 1278-1282",
    "tipo": "calculo_propio",
    "fecha_verificacion": "2026-12-14"
+  },
+  {
+   "id": "h-ibei-1",
+   "informe_id": "ibei-2026",
+   "informe": "IBEI 2026 (StartupBlink)",
+   "archivo": "IBEI_Innovators_Business_Environment_Index_2026.md",
+   "territorio_id": "colombia",
+   "eje_principal": "emprendimiento",
+   "tema": "posición general",
+   "hallazgo": "Colombia ocupa el puesto 47 de 125 países en el IBEI 2026, con 59,337 puntos, y es cuarta de América Latina y el Caribe, detrás de Brasil (61,776), Uruguay (61,232) y Puerto Rico (60,606). Perú es quinto (54,910).",
+   "valor": 47,
+   "unidad": "puesto de 125",
+   "ubicacion": "líneas 427-428, 785, 970-979",
+   "tipo": "dato_del_informe",
+   "fecha_verificacion": "2026-12-18"
+  },
+  {
+   "id": "h-ibei-2",
+   "informe_id": "ibei-2026",
+   "informe": "IBEI 2026 (StartupBlink)",
+   "archivo": "IBEI_Innovators_Business_Environment_Index_2026.md",
+   "territorio_id": "colombia",
+   "eje_principal": "emprendimiento",
+   "tema": "pilares",
+   "hallazgo": "Por pilares, Colombia obtiene 71,327 en Facilidad para operar un negocio (puesto 47), 46,298 en Incentivos empresariales (puesto 72) y 39,455 en Percepción de mercado (puesto 70). Su fortaleza es operar; su rezago está en incentivos y en cómo la percibe el mundo.",
+   "valor": 71.327,
+   "unidad": "puntaje del pilar Facilidad para operar",
+   "ubicacion": "líneas 6452-6470",
+   "tipo": "dato_del_informe",
+   "fecha_verificacion": "2026-12-18"
+  },
+  {
+   "id": "h-ibei-3",
+   "informe_id": "ibei-2026",
+   "informe": "IBEI 2026 (StartupBlink)",
+   "archivo": "IBEI_Innovators_Business_Environment_Index_2026.md",
+   "territorio_id": "colombia",
+   "eje_principal": "emprendimiento",
+   "tema": "fortalezas y áreas de mejora",
+   "hallazgo": "Colombia es tercera de Suramérica en Facilidad para operar un negocio y en Acceso a capital e infraestructura financiera, y quinta del mundo (junto con Corea del Sur) en el mecanismo de Recompensas y Penalizaciones. Está en el 25 % superior del índice en Resolución de insolvencia, Costo de vida y Tamaño de mercado. La tributación es la categoría con más margen de mejora, y el informe nota que en los últimos años hubo menos reformas de gran escala.",
+   "valor": 5,
+   "unidad": "puesto mundial en Recompensas y Penalizaciones",
+   "ubicacion": "líneas 6428-6446, 6490-6492, 6522-6524",
+   "tipo": "dato_del_informe",
+   "fecha_verificacion": "2026-12-18"
+  },
+  {
+   "id": "h-ibei-4",
+   "informe_id": "ibei-2026",
+   "informe": "IBEI 2026 (StartupBlink)",
+   "archivo": "IBEI_Innovators_Business_Environment_Index_2026.md",
+   "territorio_id": "mde-ciudad",
+   "eje_principal": "innovación",
+   "tema": "Ciudad del Año",
+   "hallazgo": "StartupBlink distingue a Medellín como Ciudad del Año por construir competitividad a escala de ciudad y no solo de país: registro de empresa en 24 horas, incentivos tributarios progresivos, garantías públicas de crédito para startups y pymes, sandboxes regulatorios, más de US$100 millones comprometidos en conectividad, talento y centros de innovación, y sistemas de ciudad inteligente. Es una valoración de StartupBlink: el informe no cita fuente oficial para esas medidas.",
+   "valor": null,
+   "unidad": null,
+   "ubicacion": "líneas 15132-15160; págs. 301-303",
+   "tipo": "dato_del_informe",
+   "fecha_verificacion": "2026-12-18"
+  },
+  {
+   "id": "h-ibei-5",
+   "informe_id": "ibei-2026",
+   "informe": "IBEI 2026 (StartupBlink)",
+   "archivo": "IBEI_Innovators_Business_Environment_Index_2026.md",
+   "territorio_id": "mde-ciudad",
+   "eje_principal": "emprendimiento",
+   "tema": "cifras citadas de Medellín",
+   "hallazgo": "Al justificar la distinción, StartupBlink cita un crecimiento de más de 40 % del ecosistema de startups de Medellín en el GSEI 2025 y más de US$400 millones en inversión nacional y extranjera facilitada en 2025, y nombra a Ruta N como operador (con C4IR Medellín, FutuMed y StartIA). Son cifras sin fuente primaria en el informe: no se cargan como indicador. Ojo: el GSEI 2026 ya cargado muestra +31,1 % y 15 puestos de ascenso, es otra edición y otra medición.",
+   "valor": null,
+   "unidad": null,
+   "ubicacion": "líneas 15146-15153",
+   "tipo": "dato_del_informe",
+   "fecha_verificacion": "2026-12-18"
   }
  ]
 }

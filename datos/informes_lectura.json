@@ -1,11 +1,11 @@
 {
  "meta": {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-18",
   "desglose": {
-   "informes": 35,
+   "informes": 36,
    "modelos": 1,
    "instrumentos": 1,
-   "total": 37
+   "total": 38
   },
   "nota_tipo_documento": "tipo_documento: 'informe' (publicación de diagnóstico, índice o marco de política), 'modelo' (propuesta metodológica, no es un informe) o 'instrumento' (herramienta de medición con datos propios, no es un informe). El conteo público de informes usa solo tipo_documento='informe'.",
   "nota_categoria": "categoria: año de edición (2024, 2025, 2026) o 'marco' para marcos de política y modelos (Agenda 2030 de la ONU, Agenda Antioquia 2040 y el modelo de emprendimiento universitario 2023). Lo usa el filtro de año de la base de conocimiento."
@@ -1007,6 +1007,36 @@
    "archivo": "informes/OCDE_AI Adoption_2026.md",
    "tipo_documento": "informe",
    "fecha_incorporacion": "2026-12-14",
+   "categoria": "2026"
+  },
+  {
+   "id": "ibei-2026",
+   "enfoque": "competitividad",
+   "enfoque_nombre": "Competitividad y economía",
+   "rol": "diagnostico",
+   "titulo": "Innovators Business Environment Index (IBEI) 2026",
+   "entidad": "StartupBlink",
+   "edicion": "2026 (primera edición)",
+   "cobertura": "global (125 países) con Medellín como Ciudad del Año",
+   "territorios_id": [
+    "global",
+    "latam",
+    "colombia",
+    "mde-ciudad"
+   ],
+   "aborda": "Mide cuánta fricción enfrentan los innovadores para empezar y operar un negocio en 125 países, con tres pilares (facilidad para operar, incentivos empresariales y percepción de mercado). Colombia ocupa el puesto 47 y Medellín recibe la distinción Ciudad del Año por su modelo de competitividad local.",
+   "por_que_estudiarlo": "Para ver el entorno de negocios que enfrentan las startups desde su punto de partida y no por sus resultados: Colombia es fuerte en facilidad para operar y en acceso a capital, y débil en incentivos y percepción de mercado. Es medición por país: no puntúa a Medellín.",
+   "util_para": [
+    "gobierno_local",
+    "gobierno_nacional",
+    "empresas",
+    "gremios",
+    "financiadores"
+   ],
+   "n_hallazgos": 5,
+   "archivo": "informes/IBEI_Innovators_Business_Environment_Index_2026.md",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-12-18",
    "categoria": "2026"
   }
  ]

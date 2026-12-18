@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-18",
   "nota": "Retos, oportunidades y necesidades: interpretación de NODO Medellín a partir del cruce de informes. No son datos oficiales. Cada reto referencia hallazgos con ubicación en el informe.",
   "tipologias": {
    "universidades": "Universidades e instituciones de educación superior",
@@ -484,7 +484,10 @@
     "h-lav26-6",
     "h-ilia-7",
     "h-csai-2",
-    "h-csai-3"
+    "h-csai-3",
+    "h-ibei-1",
+    "h-ibei-4",
+    "h-ibei-5"
    ],
    "actores": [
     {
@@ -535,6 +538,7 @@
     "csai-2026",
     "ctr-2026",
     "geial-regional-2026",
+    "ibei-2026",
     "icc-2025",
     "icc-2026",
     "ide-2026",
@@ -548,7 +552,7 @@
     "pmdi-2035",
     "startupblink-2026"
    ],
-   "n_informes": 12,
+   "n_informes": 13,
    "alineado_marcos": [
     "onu-agenda-2030"
    ],
@@ -2130,7 +2134,10 @@
     "h-idem-5",
     "h-pd-4",
     "h-onu-4",
-    "h-ide-5"
+    "h-ide-5",
+    "h-ibei-1",
+    "h-ibei-2",
+    "h-ibei-3"
    ],
    "actores": [
     {
@@ -2184,6 +2191,7 @@
    ],
    "informes_ids": [
     "ctr-2026",
+    "ibei-2026",
     "ide-2026",
     "idem-2026",
     "inc-2026",
@@ -2193,7 +2201,7 @@
     "plan-decenal-cti-2033",
     "wef-fow-2025"
    ],
-   "n_informes": 7,
+   "n_informes": 8,
    "alineado_marcos": [
     "onu-agenda-2030",
     "plan-decenal-cti-2033"

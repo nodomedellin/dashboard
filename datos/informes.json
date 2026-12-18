@@ -1,13 +1,13 @@
 {
  "meta": {
-  "actualizado": "2026-12-17",
-  "total": 39,
+  "actualizado": "2026-12-18",
+  "total": 40,
   "nota": "nivel_fuente 'informe_base' = documentos de la carpeta /informes (fuente primaria del proyecto). Los niveles A/B del proyecto no clasifican a emisores como WIPO, IESE, IMD, Oxford Economics, StartupBlink, GEM o LAVCA.",
   "desglose": {
-   "informes": 37,
+   "informes": 38,
    "modelos": 1,
    "instrumentos": 1,
-   "total": 39
+   "total": 40
   },
   "nota_tipo_documento": "tipo_documento: 'informe' (publicación de diagnóstico, índice o marco de política), 'modelo' (propuesta metodológica, no es un informe) o 'instrumento' (herramienta de medición con datos propios, no es un informe). El conteo público de informes usa solo tipo_documento='informe'."
  },
@@ -1137,6 +1137,35 @@
    "observaciones": "Presencia de actores: Medellín sí (según ColombiaOne: puesto 46 global, 10 en América Latina, nivel «Pioneer»); Bogotá puesto 35 («Accelerator»); São Paulo 14. Ruta N, Alcaldía y demás actores no se pueden confirmar sin el informe completo. Es un índice propietario de una firma inversora que mide hacia dónde va el crecimiento del capital de riesgo (madurez actual + señales de frontera), no dónde están hoy los ecosistemas: no es comparable con StartupBlink, GII ni IMD. Pendiente: solicitar a Capital57 el informe completo (formulario en la página oficial) para verificar la ficha de Medellín.",
    "tipo_documento": "informe",
    "fecha_incorporacion": "2026-12-17"
+  },
+  {
+   "id": "ibei-2026",
+   "archivo": "informes/IBEI_Innovators_Business_Environment_Index_2026.md",
+   "entidad": "StartupBlink",
+   "titulo": "Innovators Business Environment Index (IBEI) 2026",
+   "edicion": "2026 (primera edición del índice)",
+   "nivel_fuente": "informe_base",
+   "cobertura_territorial": "global (125 países en cinco regiones), con la distinción Ciudad del Año para Medellín",
+   "territorios_id": [
+    "global",
+    "latam",
+    "colombia",
+    "mde-ciudad"
+   ],
+   "nombre_territorio_medellin_en_informe": "Medellín",
+   "indicadores_ids": [
+    "ibei26-col-posicion",
+    "ibei26-col-puntaje",
+    "ibei26-col-lac",
+    "ibei26-col-pilar-operar",
+    "ibei26-col-pilar-incentivos",
+    "ibei26-col-pilar-percepcion",
+    "ibei26-col-rewards-penalties"
+   ],
+   "estado_extraccion": "leído; cifras de Colombia verificadas contra líneas del Markdown. Medellín solo aparece en la distinción Ciudad del Año (texto, sin cifras propias del índice). NO se cargan como indicadores los parámetros individuales de Colombia (Costo de vida, Resolución de insolvencia, Tamaño de mercado) porque en la conversión a texto la gráfica no deja claro qué valor es el del país y cuál el promedio mundial.",
+   "observaciones": "Mide la fricción que enfrentan los innovadores para empezar y operar un negocio (tres pilares: Facilidad para operar, Incentivos empresariales y Percepción de mercado; más de 30 parámetros). No mide resultados de innovación: esos los mide el GSEI 2026 de la misma entidad, ya cargado (startupblink-2026), y el CSAI 2026 (csai-2026). Cuenta como fuente propia. La región se rankea por país: Medellín no tiene puntaje IBEI. Las afirmaciones de la Ciudad del Año (registro de empresa en 24 horas, más de US$100 millones comprometidos, más de US$400 millones en inversión facilitada en 2025, crecimiento de más de 40 % del ecosistema en el GSEI 2025) son valoraciones y cifras de StartupBlink sin fuente oficial citada: se registran como hallazgo, no como indicador.",
+   "tipo_documento": "informe",
+   "fecha_incorporacion": "2026-12-18"
   }
  ]
 }
