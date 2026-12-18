@@ -1,5 +1,5 @@
 # Guía para el CTO · "Medellín en cifras" (NODO Medellín)
-**Versión 16-dic-2026.** Reemplaza cualquier guía anterior (incluida la del 1-dic, que describía datos en GitHub raw + Apps Script).
+**Versión 18-dic-2026.** Reemplaza cualquier guía anterior (incluida la del 1-dic, que describía datos en GitHub raw + Apps Script).
 
 ## 1. Qué es
 Sitio estático (HTML + JSON). Sin build, sin dependencias externas de scripts. `index.html` lee las cifras de `datos/*.json` con `fetch` (ruta relativa: `NODO_CONFIG.dataBase = "datos/"`). Para actualizar datos basta reemplazar los JSON.
@@ -9,7 +9,7 @@ Sitio estático (HTML + JSON). Sin build, sin dependencias externas de scripts. 
 - `datos/` (9 JSON + `fuentes_externas.json`) — **sí se sube**: la página los lee de la misma carpeta
 - `marca/` (logos, key visual) · `.nojekyll` · este archivo
 
-Cifras esperadas al abrir: 19 retos · 37 informes en el catálogo (la página muestra "35 informes" analizados, el resto son modelo/instrumento) · 214 hallazgos · 422 indicadores · 19 territorios · Última actualización: 14 de diciembre de 2026.
+Cifras esperadas al abrir: 19 retos · 38 fichas en el catálogo (la página muestra "36 informes" analizados, el resto son modelo/instrumento) · 219 hallazgos · 446 indicadores · 19 territorios · Última actualización: 18 de diciembre de 2026.
 
 ## 3. Publicar
 **GitHub Pages:** subir todo a la raíz del repo → Settings → Pages → `main` / root. Con dominio propio, agregar `CNAME`.
@@ -33,3 +33,10 @@ Si el sitio tiene CSP: la página no carga scripts externos; solo necesita `conn
 5. Descargar un CSV.
 6. Celular: sin desplazamiento horizontal (verificado en local a 1280 px; confirmar en el servidor).
 7. Probar agente y correo según la decisión de los puntos 1 y 2.
+
+
+## Cambios desde la versión del 16-dic
+- 17-dic: clústeres WIPO (GII 2026), City 100 Index (Capital57), inversión en ACTI de Ruta N y Forbes (en conflicto) y 2 noticias.
+- 18-dic: IBEI 2026 (StartupBlink): 7 indicadores, 5 hallazgos, ficha de lectura y 2 retos actualizados.
+- Solo cambian los JSON de /datos; index.html es el mismo del commit f27ae4e.
+- Pendiente: WIPO y Capital57 aún no tienen ficha en informes_lectura.json, por eso no suman al contador de informes de la página.
